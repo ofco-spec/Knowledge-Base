@@ -1,0 +1,2104 @@
+{
+ "rule": {
+  "est": "עובדה מבוססת היטב",
+  "pre": "ממצא ראשוני",
+  "hyp": "השערה"
+ },
+ "reg": {
+  "https://doi.org/10.3390/molecules30091891": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3390/molecules30091891",
+   "c": "Díaz-Guerrero P., Panzani S., Sanmartin C. ואחרים (24 באפריל 2025). “Pepper”: Different Spices, One Name—Analysis of Sensory and Biological Aspects. Molecules, 30(9):1891. הוצאה: MDPI AG.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/foods12173198": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/foods12173198",
+   "c": "Šumić Z., Tepić Horecki A., Kašiković V. ואחרים (25 באוגוסט 2023). Prototype of an Innovative Vacuum Dryer with an Ejector System: Comparative Drying Analysis with a Vacuum Dryer with a Vacuum Pump on Selected Fruits. Foods, 12(17):3198. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1111/1750-3841.13702": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1111/1750-3841.13702",
+   "c": "Duncan S.E., Moberg K., Amin K.N. ואחרים (מאי 2017). Processes to Preserve Spice and Herb Quality and Sensory Integrity During Pathogen Inactivation. Journal of Food Science, 82(5):1208-1215. הוצאה: Wiley.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1002/cbic.202100183": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1002/cbic.202100183",
+   "c": "Krahe N., Berger R.G., Kahlert L. ואחרים (אוקטובר 2021). Co‐Oxidative Transformation of Piperine to Piperonal and 3,4‐Methylenedioxycinnamaldehyde by a Lipoxygenase from Pleurotus sapidus. ChemBioChem, 22(19):2857-2861. הוצאה: Wiley.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1016/j.heliyon.2025.e42585": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1016/j.heliyon.2025.e42585",
+   "c": "Sarker S., Hossain M.S., Bhuiyan M.N.H. ואחרים (פברואר 2025). Effect of sodium alginate edible coating on drying behavior and quality characteristics of ripe pineapple slices. Heliyon, 11(4):e42585. הוצאה: Elsevier BV.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/foods14244327": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/foods14244327",
+   "c": "Liang Y., Wu Q., Xiong Q. ואחרים (15 בדצמבר 2025). A Comparative Study of Vacuum-Freeze-Dried and Hot-Air-Dried Gannan Navel Orange Slices: Physical Characteristics, Volatile/Non-Volatile Compounds, Antioxidant Activity, and Sensory Attributes. Foods, 14(24):4327. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1186/s40064-016-2229-y": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1186/s40064-016-2229-y",
+   "c": "Wang C., Lv S., Wu Y. ואחרים (דצמבר 2016). Oolong tea made from tea plants from different locations in Yunnan and Fujian, China showed similar aroma but different taste characteristics. SpringerPlus, 5(1):576. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/foods13091338": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/foods13091338",
+   "c": "Teng R., Ao C., Huang H. ואחרים (26 באפריל 2024). Research of Processing Technology of Longjing Tea with ‘Baiye 1’ Based on Non-Targeted Aroma Metabolomics. Foods, 13(9):1338. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/foods11223628": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/foods11223628",
+   "c": "Zhang C., Zhou C., Xu K. ואחרים (14 בנובמבר 2022). A Comprehensive Investigation of Macro-Composition and Volatile Compounds in Spring-Picked and Autumn-Picked White Tea. Foods, 11(22):3628. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/molecules27030940": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/molecules27030940",
+   "c": "Fan F., Zhou S., Qian H. ואחרים (29 בינואר 2022). Effect of Yellowing Duration on the Chemical Profile of Yellow Tea and the Associations with Sensory Traits. Molecules, 27(3):940. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1016/j.fochx.2021.100178": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1016/j.fochx.2021.100178",
+   "c": "Cao Q., Fu Y., Wang J. ואחרים (דצמבר 2021). Sensory and chemical characteristics of Tieguanyin oolong tea after roasting. Food Chemistry: X, 12:100178. הוצאה: Elsevier BV.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1016/j.fochx.2024.101234": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1016/j.fochx.2024.101234",
+   "c": "Huang D., Chen X., Tan R. ואחרים (מרץ 2024). A comprehensive metabolomics analysis of volatile and non-volatile compounds in matcha processed from different tea varieties. Food Chemistry: X, 21:101234. הוצאה: Elsevier BV.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/antiox10111700": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3390/antiox10111700",
+   "c": "Becerril-Sánchez A.L., Quintero-Salazar B., Dublán-García O. ואחרים (27 באוקטובר 2021). Phenolic Compounds in Honey and Their Relationship with Antioxidant Activity, Botanical Origin, and Color. Antioxidants, 10(11):1700. הוצאה: MDPI AG.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/foods12244467": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3390/foods12244467",
+   "c": "Aaqil M., Peng C., Kamal A. ואחרים (13 בדצמבר 2023). Tea Harvesting and Processing Techniques and Its Effect on Phytochemical Profile and Final Quality of Black Tea: A Review. Foods, 12(24):4467. הוצאה: MDPI AG.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/molecules27030942": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3390/molecules27030942",
+   "c": "Abudureheman B., Yu X., Fang D. ואחרים (29 בינואר 2022). Enzymatic Oxidation of Tea Catechins and Its Mechanism. Molecules, 27(3):942. הוצאה: MDPI AG.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/foods11111582": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/foods11111582",
+   "c": "Li M., Guo L., Zhu R. ואחרים (28 במאי 2022). Effect of Fixation Methods on Biochemical Characteristics of Green Teas and Their Lipid-Lowering Effects in a Zebrafish Larvae Model. Foods, 11(11):1582. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1016/j.fochx.2023.100943": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1016/j.fochx.2023.100943",
+   "c": "Xue J., Liu P., Feng L. ואחרים (דצמבר 2023). Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea and dynamic changes of key taste metabolites by widely targeted metabolomic analysis. Food Chemistry: X, 20:100943. הוצאה: Elsevier BV.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.5650/jos.ess23111": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.5650/jos.ess23111",
+   "c": "Chew L.Y., Teng S.K., Neo Y.P. ואחרים (2024). The Potential of Roselle (Hibiscus sabdariffa) Plant in Industrial Applications: A Promising Source of Functional Compounds. Journal of Oleo Science, 73(3):275-292. הוצאה: Japan Oil Chemists' Society.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1080/08998280.2020.1847935": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1080/08998280.2020.1847935",
+   "c": "Partin C. (4 במרץ 2021). Peace, love, music, health care, and irony at the 1969 Woodstock Music Festival. Baylor University Medical Center Proceedings, 34(2):327-333. הוצאה: Informa UK Limited.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1080/14769948.2021.1897097": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1080/14769948.2021.1897097",
+   "c": "Powell J. (2 בינואר 2021). Ital Hermeneutics: The Innovative Theological Grounding of Rastafari Dietary (Ietary) Practices. Black Theology, 19(1):32-52. הוצאה: Informa UK Limited.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1098/rsos.150081": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1098/rsos.150081",
+   "c": "Mauch M., MacCallum R.M., Levy M. ואחרים (מאי 2015). The evolution of popular music: USA 1960–2010. Royal Society Open Science, 2(5):150081. הוצאה: The Royal Society.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/27538702251362061": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/27538702251362061",
+   "c": "Edwards C. (דצמבר 2025). ‘Hit that perfect beat, boy’: Queer dance, Hi-NRG, and ephemerality in the AIDS crisis in Thatcher's Britain. DIY, Alternative Cultures & Society, 3(3):312-325. הוצאה: SAGE Publications.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.2105/AJPH.2017.303983": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.2105/AJPH.2017.303983",
+   "c": "Samet J.M. (ספטמבר 2017). Public Health and All That Jazz. American Journal of Public Health, 107(9):1352-1353. הוצאה: American Public Health Association.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/27538702231216190": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/27538702231216190",
+   "c": "McKay G. (אפריל 2024). Was punk DIY? Is DIY punk? Interrogating the DIY/punk nexus, with particular reference to the early UK punk scene,\n                    c\n                    . 1976–1984. DIY, Alternative Cultures & Society, 2(1):94-109. הוצאה: SAGE Publications.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1007/s10964-020-01294-y": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1007/s10964-020-01294-y",
+   "c": "ter Bogt T., Hale W.W., Canale N. ואחרים (ספטמבר 2021). Goth Music and Depressive Symptoms among Adolescents: A Longitudinal Study. Journal of Youth and Adolescence, 50(9):1925-1936. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/13678779251330915": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/13678779251330915",
+   "c": "Soares M.P. (יולי 2025). Revisiting the subcultural/post-subcultural debate: Assessing the relevance of Hodkinson's subcultural substance in contemporary Goth culture. International Journal of Cultural Studies, 28(4):852-869. הוצאה: SAGE Publications.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1007/s40615-017-0389-2": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1007/s40615-017-0389-2",
+   "c": "Robinson C., Seaman E.L., Montgomery L. ואחרים (יוני 2018). A Review of Hip Hop-Based Interventions for Health Literacy, Health Behaviors, and Mental Health. Journal of Racial and Ethnic Health Disparities, 5(3):468-484. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fspor.2024.1226233": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3389/fspor.2024.1226233",
+   "c": "Harrison C.K., Saunders R., Griffin W. ואחרים (15 בפברואר 2024). Rethinking the MBA through Hip Hop innovation and Hip Hop innovators: Fat Joe and DJ Khaled pair with two sport × entertainment faculty. Frontiers in Sports and Active Living, 6:1226233. הוצאה: Frontiers Media SA.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/13607804231178628": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/13607804231178628",
+   "c": "Wang Y. (יוני 2024). Keeping It Real in Chinese Hip-Hop: Everyday Authenticity and Coming From the Street. Sociological Research Online, 29(2):438-453. הוצאה: SAGE Publications.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2017.00431": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3389/fpsyg.2017.00431",
+   "c": "Krumhansl C.L. (5 באפריל 2017). Listening Niches across a Century of Popular Music. Frontiers in Psychology, 8. הוצאה: Frontiers Media SA.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.1979653": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1979653",
+   "c": "Kızıltan Y., Dolunay A., Güngör S. (21 באוקטובר 2026). Gendered affective representations in AI-assisted music videos: a qualitative multimethod study. Frontiers in Psychology, 17:1979653. הוצאה: Frontiers Media SA.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/socsci8060176": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/socsci8060176",
+   "c": "Pruitt C. (7 ביוני 2019). “Boys ‘Round Here”: Masculine Life-Course Narratives in Contemporary Country Music. Social Sciences, 8(6):176. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2025.1605110": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3389/fpsyg.2025.1605110",
+   "c": "Spence C., Di Stefano N. (14 ביולי 2025). Augmenting art crossmodally: possibilities and pitfalls. Frontiers in Psychology, 16:1605110. הוצאה: Frontiers Media SA.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1057/s41599-022-01431-x": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1057/s41599-022-01431-x",
+   "c": "Liu F., Jiang S., Kang J. ואחרים (8 בנובמבר 2022). On the definition of noise. Humanities and Social Sciences Communications, 9(1):406. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1007/s44213-022-00005-6": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1007/s44213-022-00005-6",
+   "c": "Kang J. (12 בינואר 2023). Soundscape in city and built environment: current developments and design potentials. City and Built Environment, 1(1):1. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2024.1408073": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3389/fpsyg.2024.1408073",
+   "c": "Carlini A., Bordeau C., Ambard M. (10 ביולי 2024). Auditory localization: a comprehensive practical review. Frontiers in Psychology, 15:1408073. הוצאה: Frontiers Media SA.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1371/journal.pone.0082491": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1371/journal.pone.0082491",
+   "c": "Dubus G., Bresin R. (17 בדצמבר 2013). A Systematic Review of Mapping Strategies for the Sonification of Physical Quantities. PLoS ONE, 8(12):e82491. הוצאה: Public Library of Science (PLoS).",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1037/a0029333": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1037/a0029333",
+   "c": "Wagemans J., Elder J.H., Kubovy M. ואחרים (2012). A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization.. Psychological Bulletin, 138(6):1172-1217. הוצאה: American Psychological Association (APA).",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1093/chemse/bjw007": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1093/chemse/bjw007",
+   "c": "Wang Q.J., Wang S., Spence C. (מאי 2016). “Turn Up the Taste”: Assessing the Role of Taste Intensity and Emotion in Mediating Crossmodal Correspondences between Basic Tastes and Pitch. Chemical Senses, 41(4):345-356. הוצאה: Oxford University Press (OUP).",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2021.740354": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3389/fpsyg.2021.740354",
+   "c": "Spence C., Wang Q.J., Reinoso-Carvalho F. ואחרים (30 בספטמבר 2021). Commercializing Sonic Seasoning in Multisensory Offline Experiential Events and Online Tasting Experiences. Frontiers in Psychology, 12:740354. הוצאה: Frontiers Media SA.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2014.01096": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3389/fpsyg.2014.01096",
+   "c": "Tarr B., Launay J., Dunbar R.I.M. (30 בספטמבר 2014). Music and social bonding: “self-other” merging and neurohormonal mechanisms. Frontiers in Psychology, 5. הוצאה: Frontiers Media SA.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2014.01365": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3389/fpsyg.2014.01365",
+   "c": "Wan X., Woods A.T., van den Bosch J.J.F. ואחרים (8 בדצמבר 2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology, 5. הוצאה: Frontiers Media SA.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/bs14121136": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/bs14121136",
+   "c": "Choi H. (26 בנובמבר 2024). Do K-Pop Consumers’ Fandom Activities Affect Their Happiness, Listening Intention, and Loyalty?. Behavioral Sciences, 14(12):1136. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2023.1238272": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3389/fpsyg.2023.1238272",
+   "c": "Orianne J., Eustache F. (12 באוקטובר 2023). Collective memory: between individual systems of consciousness and social systems. Frontiers in Psychology, 14:1238272. הוצאה: Frontiers Media SA.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/ijerph17041172": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/ijerph17041172",
+   "c": "Tu J., Lin K., Chen H. (12 בפברואר 2020). Investigating the Relationship between the Third Places and the Level of Happiness for Seniors in Taiwan. International Journal of Environmental Research and Public Health, 17(4):1172. הוצאה: MDPI AG.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1057/s41290-022-00151-8": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1057/s41290-022-00151-8",
+   "c": "Picaud M. (יוני 2022). Framing performance and fusion: how music venues’ materiality and intermediaries shape music scenes. American Journal of Cultural Sociology, 10(2):285-315. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/20563051221122448": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/20563051221122448",
+   "c": "Mannell K., Smith E.T. (יולי 2022). Alternative Social Media and the Complexities of a More Participatory Culture: A View From Scuttlebutt. Social Media + Society, 8(3):20563051221122448. הוצאה: SAGE Publications.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1136/bmj.317.7166.1162a": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1136/bmj.317.7166.1162a",
+   "c": "Spence S.A. (24 באוקטובר 1998). Book: Thelonious Monk: His Life and Music; Book: Straight, No Chaser. The Life and Genius of Thelonious Monk. BMJ, 317(7166):1162. הוצאה: BMJ.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1186/1746-4269-9-58": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1186/1746-4269-9-58",
+   "c": "Sõukand R., Quave C.L., Pieroni A. ואחרים (דצמבר 2013). Plants used for making recreational tea in Europe: a review based on specific research sites. Journal of Ethnobiology and Ethnomedicine, 9(1):58. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1186/1746-4269-4-13": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1186/1746-4269-4-13",
+   "c": "Ali-Shtayeh M.S., Jamous R.M., Al-Shafie' J.H. ואחרים (דצמבר 2008). Traditional knowledge of wild edible plants used in Palestine (Northern West Bank): A comparative study. Journal of Ethnobiology and Ethnomedicine, 4(1):13. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1038/s41597-021-00997-6": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1038/s41597-021-00997-6",
+   "c": "Govaerts R., Nic Lughadha E., Black N. ואחרים (13 באוגוסט 2021). The World Checklist of Vascular Plants, a continuously updated resource for exploring global plant diversity. Scientific Data, 8(1):215. הוצאה: Springer Science and Business Media LLC.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fnut.2021.706770": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3389/fnut.2021.706770",
+   "c": "Wambulwa M.C., Meegahakumbura M.K., Kamunya S. ואחרים (6 באוגוסט 2021). From the Wild to the Cup: Tracking Footprints of the Tea Species in Time and Space. Frontiers in Nutrition, 8:706770. הוצאה: Frontiers Media SA.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/reggae": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/reggae",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Carolyn J. Cooper (עודכן 2026-11-27). Reggae. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/science/Munsell-color-system": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/science/Munsell-color-system",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). Munsell colour system. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/hybridity": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/hybridity",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "The Information Architects of Encyclopaedia Britannica (ללא תאריך עדכון בדף). hybridity. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/science/reverberation": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/science/reverberation",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "The Information Architects of Encyclopaedia Britannica (ללא תאריך עדכון בדף). reverberation. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/Art-Nouveau": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/Art-Nouveau",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-23). Art Nouveau. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/International-Typographic-Style": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/International-Typographic-Style",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "The Information Architects of Encyclopaedia Britannica (ללא תאריך עדכון בדף). International Typographic Style. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/rhythm-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/rhythm-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Peter Crossley-Holland (ללא תאריך עדכון בדף). Rhythm. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/K-pop": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/K-pop",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Suzan Colón (עודכן 2026-11-15). K-pop. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/tea-ceremony": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/tea-ceremony",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). Tea ceremony. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/biography/Pierre-Bourdieu": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/biography/Pierre-Bourdieu",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-24). Pierre Bourdieu. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/Bauhaus": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/Bauhaus",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-30). Bauhaus. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/De-Stijl-art": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/De-Stijl-art",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). De Stijl. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/samovar": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/samovar",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). Samovar. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/hip-hop": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/hip-hop",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Greg Tate (עודכן 2026-11-01). Hip-hop. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/blues-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/blues-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-28). Blues. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/science/sound-physics": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/science/sound-physics",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Richard E. Berg (עודכן 2026-10-23). Sound. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/science/nostalgia": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/science/nostalgia",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Laura Payne (ללא תאריך עדכון בדף). Nostalgia. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/jazz": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/jazz",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Gunther Schuller (עודכן 2026-12-03). Jazz. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/industrial-design/Postmodern-design-and-its-aftermath": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/industrial-design/Postmodern-design-and-its-aftermath",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "John Zukowsky (עודכן 2026-11-08). Industrial design: Postmodern design and its aftermath. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/tea-beverage": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/tea-beverage",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Sinnathurai Sivasubramaniam (עודכן 2026-11-29). Tea. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/subculture": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/subculture",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "The Information Architects of Encyclopaedia Britannica (ללא תאריך עדכון בדף). subculture. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/event/Arts-and-Crafts-movement": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/event/Arts-and-Crafts-movement",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). Arts and Crafts movement. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/Pop-art": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/Pop-art",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). Pop art. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/disco": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/disco",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Reebee Garofalo (עודכן 2026-10-29). Disco. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/punk": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/punk",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Jon Savage (עודכן 2026-11-17). Punk. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/biography/Pauline-Oliveros": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/biography/Pauline-Oliveros",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-20). Pauline Oliveros. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/International-Style-architecture": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/International-Style-architecture",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). International Style. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/rock-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/rock-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Simon Frith (ללא תאריך עדכון בדף). Rock. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/biography/Raymond-Loewy": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/biography/Raymond-Loewy",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-01). Raymond Loewy. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/timbre": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/timbre",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (ללא תאריך עדכון בדף). Timbre. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/industrial-design/Modern-design-in-the-United-States": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/industrial-design/Modern-design-in-the-United-States",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "John Zukowsky (עודכן 2026-11-08). Industrial design: Modern design in the United States. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/diaspora-social-science": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/diaspora-social-science",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-26). Diaspora. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/science/resonance-vibration": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/science/resonance-vibration",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-12). Resonance. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/rap": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/rap",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-21). Rap. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/event/Industrial-Revolution": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/event/Industrial-Revolution",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-30). Industrial Revolution. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/country-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/country-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-16). Country music. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/Art-Deco": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/Art-Deco",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-10-22). Art Deco. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/Modernism-art": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/Modernism-art",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Kathleen Kuiper (עודכן 2026-11-13). Modernism. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/musical-notation": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/musical-notation",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Ian D. Bent (ללא תאריך עדכון בדף). Musical notation. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/the-Beatles": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/the-Beatles",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "James E. Miller (עודכן 2026-12-05). The Beatles. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/Rococo": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/Rococo",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-24). Rococo. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf",
+   "c": "THIE Inventory List of Herbals Considered as Food, 22.6.2023, עמ' 3.",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://iris.who.int/handle/10665/42052": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://iris.who.int/handle/10665/42052",
+   "c": "WHO monographs on selected medicinal plants, Vol. 1 (1999), Aloe Vera Gel, Organoleptic properties, עמ׳ 50 בקובץ.",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://thie-online.eu/wp-content/uploads/THIE-Compendium-herbal-infusions.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Compendium-herbal-infusions.pdf",
+   "c": "THIE Compendium of Guidelines for Herbal and Fruit Infusions, Issue 6, 22.6.2018, Annex 3.",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://thie-online.eu/wp-content/uploads/THIE-Compendium-tea.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Compendium-tea.pdf",
+   "c": "ISO 20715:2023; THIE Compendium of Guidelines for Tea, Issue 5, 21.6.2018.",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.din.de/de/mitwirken/normenausschuesse/nal/veroeffentlichungen/wdc-beuth:din21:366277374/toc-3428113/download": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.din.de/de/mitwirken/normenausschuesse/nal/veroeffentlichungen/wdc-beuth:din21:366277374/toc-3428113/download",
+   "c": "https://www.din.de/de/mitwirken/normenausschuesse/nal/veroeffentlichungen/wdc-beuth:din21:366277374/toc-3428113/download",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://cdn.standards.iteh.ai/samples/8250/088c17772ea24732bed3f071408968ef/ISO-3103-1980.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://cdn.standards.iteh.ai/samples/8250/088c17772ea24732bed3f071408968ef/ISO-3103-1980.pdf",
+   "c": "https://cdn.standards.iteh.ai/samples/8250/088c17772ea24732bed3f071408968ef/ISO-3103-1980.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-species-digestivae_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-species-digestivae_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-species-digestivae_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-monograph/draft-european-union-herbal-monograph-mentha-x-piperita-l-folium-revision-1_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/draft-european-union-herbal-monograph-mentha-x-piperita-l-folium-revision-1_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-monograph/draft-european-union-herbal-monograph-mentha-x-piperita-l-folium-revision-1_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/64210": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/64210",
+   "c": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/64210",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf",
+   "c": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf",
+   "why": "תקן, מונוגרפיה רשמית או רשימה רגולטורית",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O1175977/poster-moscoso-victor/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O1175977/poster-moscoso-victor/",
+   "c": "V&A, Poster (Victor Moscoso, 1967), O1175977.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://www.metmuseum.org/press-releases/birock-styleib-is-theme-for-metropolitan-museums-december-costume-institute-exhibition-1999-exhibitions": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.metmuseum.org/press-releases/birock-styleib-is-theme-for-metropolitan-museums-december-costume-institute-exhibition-1999-exhibitions",
+   "c": "The Metropolitan Museum of Art, press release for the Costume Institute exhibition \"Rock Style\" (1999).",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://journals.openedition.org/etudescaribeennes/3665": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://journals.openedition.org/etudescaribeennes/3665",
+   "c": "Kroubo Dagnini J. (2009). Rastafari: Alternative Religion and Resistance against \"White\" Christianity. Études caribéennes 12. גישה פתוחה. OpenEdition Journals.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://anacostia.si.edu/collection/object/acm_1991.5111.0001": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://anacostia.si.edu/collection/object/acm_1991.5111.0001",
+   "c": "Anacostia Community Museum (Smithsonian), \"Crocheted Rasta Hat\", acm_1991.5111.0001.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://journals.openedition.org/transatlantica/5325": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://journals.openedition.org/transatlantica/5325",
+   "c": "“Key to the highway”: blues records and the great migration (2011). Transatlantica 1/2011. גישה פתוחה. OpenEdition Journals.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://msbluestrail.org/blues-trail-markers/po-monkeys": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://msbluestrail.org/blues-trail-markers/po-monkeys",
+   "c": "Mississippi Blues Trail (Mississippi Blues Commission), סימני הדרך Po' Monkey's ו־Muddy Waters's Cabin. מוסד מורשת רשמי.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.si.edu/spotlight/american-folk-music/musicians": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.si.edu/spotlight/american-folk-music/musicians",
+   "c": "Smithsonian Institution, American Folk Music spotlight, \"Folk Revival\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://journals.openedition.org/lisa/2992": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://journals.openedition.org/lisa/2992",
+   "c": "“Most likely you go your way and I’ll go mine”: A Rock Star’s Guide to Abandoning your Audience (2004). Revue LISA. גישה פתוחה. OpenEdition Journals.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://www.si.edu/spotlight/american-folk-music/politics-and-american-folk-music": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.si.edu/spotlight/american-folk-music/politics-and-american-folk-music",
+   "c": "Smithsonian Institution, American Folk Music spotlight, \"Politics and Protest\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.si.edu/spotlight/american-folk-music/instruments": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.si.edu/spotlight/american-folk-music/instruments",
+   "c": "Smithsonian Institution, American Folk Music spotlight, \"Instruments\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://folkways.si.edu/feature/look-of-the-listen/story/visual-identity.html": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://folkways.si.edu/feature/look-of-the-listen/story/visual-identity.html",
+   "c": "Smithsonian Folkways, \"The Look of the Listen: Visual Identity\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://journals.openedition.org/volume/4842": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://journals.openedition.org/volume/4842",
+   "c": "Inglis I. & Wilkins C. (2016). L’histoire, l’endroit et le moment : le déclenchement de la British Invasion. Volume ! Recherches sur les musiques populaires. גישה פתוחה (בצרפתית). OpenEdition Journals.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://www.vam.ac.uk/articles/the-peacock-revolution-1960s-menswear": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.vam.ac.uk/articles/the-peacock-revolution-1960s-menswear",
+   "c": "V&A, \"The peacock revolution: 1960s UK menswear\".",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.metmuseum.org/art/collection/search/158277": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://www.metmuseum.org/art/collection/search/158277",
+   "c": "The Metropolitan Museum of Art, David Evins, Boots (c. 1965), 158277.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/club-kids-queer-pioneers-dance-music/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/club-kids-queer-pioneers-dance-music/",
+   "c": "Museum of Youth Culture, \"Club Kids & The Queer Pioneers of Electronic Dance Music\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.metmuseum.org/art/collection/search/159557": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://www.metmuseum.org/art/collection/search/159557",
+   "c": "The Metropolitan Museum of Art, Halston, Evening pantsuit, 159557.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O138270/suit-chris-ruocco/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O138270/suit-chris-ruocco/",
+   "c": "V&A, Suit (Chris Ruocco, 1994), O138270, Streetstyle Exhibition.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://journals.openedition.org/etudesirlandaises/5162": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://journals.openedition.org/etudesirlandaises/5162",
+   "c": "Heron T.A. (2017). “We’re Only Monsters”: Punk Bodies and the Grotesque in 1970s Northern Ireland. Études irlandaises. גישה פתוחה. OpenEdition Journals.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://www.vam.ac.uk/articles/vivienne-westwood-punk-new-romantic-and-beyond": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.vam.ac.uk/articles/vivienne-westwood-punk-new-romantic-and-beyond",
+   "c": "V&A, \"Vivienne Westwood: punk, new romantic and beyond\".",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/goth/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/goth/",
+   "c": "Museum of Youth Culture, \"Goth\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://nmaahc.si.edu/explore/stories/women-hip-hop": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://nmaahc.si.edu/explore/stories/women-hip-hop",
+   "c": "National Museum of African American History and Culture (Smithsonian), \"Fashioning Power and Gender in Hip-Hop\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://nmaahc.si.edu/explore/stories/five-things-see-fashion-hip-hop": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://nmaahc.si.edu/explore/stories/five-things-see-fashion-hip-hop",
+   "c": "National Museum of African American History and Culture (Smithsonian), \"Five Things to See: The Fashion of Hip-Hop\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.mdpi.com/2077-1444/7/3/24": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://www.mdpi.com/2077-1444/7/3/24",
+   "c": "Motley C. (2016). Hell Hounds, Hillbillies, and Hedonists: The Evangelical Roots of Rock n’ Roll. Religions 7(3):24. גישה פתוחה. MDPI.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://music.si.edu/feature/rock-and-roll": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://music.si.edu/feature/rock-and-roll",
+   "c": "Smithsonian Music, \"Rock and Roll\" collections sampler.",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://countrymusichalloffame.org/exhibit/suiting-the-sound/nudie-cohn-the-original-rhinestone-cowboy/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://countrymusichalloffame.org/exhibit/suiting-the-sound/nudie-cohn-the-original-rhinestone-cowboy/",
+   "c": "Country Music Hall of Fame and Museum, \"Nudie Cohn: The Original Rhinestone Cowboy\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/mods/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/mods/",
+   "c": "Museum of Youth Culture, \"We Are the Mods\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/northern-soul/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/northern-soul/",
+   "c": "Museum of Youth Culture, \"Northern Soul\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/new-romantics/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/new-romantics/",
+   "c": "Museum of Youth Culture, \"New Romantics\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/acid-house/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/acid-house/",
+   "c": "Museum of Youth Culture, \"Acid House\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://www.museumofyouthculture.com/90s-rave/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.museumofyouthculture.com/90s-rave/",
+   "c": "Museum of Youth Culture, \"90s Rave Culture\".",
+   "why": "כתבה או תערוכה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "https://journals.openedition.org/rhc/1009": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://journals.openedition.org/rhc/1009",
+   "c": "Francfort D. (2021). Musiques orientales et questions nationales en Israël de 1948 aux années 2000. Revue d’histoire culturelle. גישה פתוחה (בצרפתית). OpenEdition Journals.",
+   "why": "מאמר מחקר יחיד",
+   "o": "ext"
+  },
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+   "c": "J. Paul Getty Museum, Education, \"Understanding Formal Analysis: Elements of Art\" (חומר הדרכה של מוזיאון).",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+   "c": "J. Paul Getty Museum, Education, \"Understanding Formal Analysis: Principles of Design\" (חומר הדרכה של מוזיאון).",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+   "c": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011).",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction",
+   "c": "V&A, Arts and Crafts: an introduction.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.moma.org/collection/terms/de-stijl": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.moma.org/collection/terms/de-stijl",
+   "c": "MoMA, Art terms: de Stijl.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.moma.org/collection/terms/international-style": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.moma.org/collection/terms/international-style",
+   "c": "MoMA, Art terms: International Style.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.youtube.com/watch?v=WkMuZGM0WZM": {
+   "k": "primary",
+   "ev": "est",
+   "url": "https://www.youtube.com/watch?v=WkMuZGM0WZM",
+   "c": "הקליפ ביוטיוב, הקישור מהתרגיל שלך.",
+   "why": "היצירה עצמה, מקור ראשוני למה שרואים בה",
+   "o": "ext"
+  },
+  "https://www.metmuseum.org/toah/hd/dsgn4/hd_dsgn4.htm": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.metmuseum.org/toah/hd/dsgn4/hd_dsgn4.htm",
+   "c": "The Metropolitan Museum of Art, Heilbrunn Timeline: \"Design, 1975–2000\".",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.metmuseum.org/essays/the-japanese-tea-ceremony": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.metmuseum.org/essays/the-japanese-tea-ceremony",
+   "c": "The Met, \"The Japanese Tea Ceremony\", Anna Willmann, 2011.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.metmuseum.org/art/collection/search/752041": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://www.metmuseum.org/art/collection/search/752041",
+   "c": "The Met, רשומת אוסף 752041.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O77915/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O77915/",
+   "c": "V&A, Yixing stoneware teapot, O77915.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O133234/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O133234/",
+   "c": "V&A, Bowl, Jian ware, O133234.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O125805/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O125805/",
+   "c": "V&A, Bowl stand, O125805.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O370830/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O370830/",
+   "c": "V&A, Tea caddy, O370830.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O295927/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O295927/",
+   "c": "V&A, Caddy spoon, O295927.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O283260/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O283260/",
+   "c": "V&A, Bowl from a tea service, O283260.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O111555/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O111555/",
+   "c": "V&A, Tea urn, O111555.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O56609/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O56609/",
+   "c": "V&A, Tea-making churn, O56609.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O56618/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O56618/",
+   "c": "V&A, Brick-tea, O56618.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O157360/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O157360/",
+   "c": "V&A, Teapot and cover, O157360.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+   "c": "UNESCO, Intangible Cultural Heritage: Traditional tea processing techniques and associated social practices in China (נרשם 2022).",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "thie_inv": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf",
+   "c": "THIE, Tea & Herbal Infusions Europe (22 ביוני 2023). THIE Inventory List of Herbals Considered as Food. בריסל: THIE.",
+   "why": "רשימה מקצועית רשמית של התעשייה האירופית",
+   "o": "ext"
+  },
+  "thie_alloc": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Allocation-List.pdf",
+   "c": "THIE (22 ביוני 2023). THIE Allocation List, לפי תקנה (EU) 2018/62. בריסל: THIE.",
+   "why": "רשימה רגולטורית",
+   "o": "ext"
+  },
+  "thie_hfi": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Compendium-herbal-infusions.pdf",
+   "c": "THIE (22 ביוני 2018). Compendium of Guidelines for Herbal and Fruit Infusions, Issue 6. בריסל: THIE.",
+   "why": "מסמך הנחיות רשמי",
+   "o": "ext"
+  },
+  "thie_tea": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://thie-online.eu/wp-content/uploads/THIE-Compendium-tea.pdf",
+   "c": "THIE (21 ביוני 2018). Compendium of Guidelines for Tea, Issue 5. בריסל: THIE.",
+   "why": "מסמך הנחיות רשמי",
+   "o": "ext"
+  },
+  "iso20715": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.din.de/de/mitwirken/normenausschuesse/nal/veroeffentlichungen/wdc-beuth:din21:366277374/toc-342811",
+   "c": "ISO (2023). ISO 20715:2023, Tea — Classification of tea types. ז׳נבה: International Organization for Standardization. נקרא תוכן העניינים בלבד.",
+   "why": "תקן בינלאומי",
+   "o": "ext"
+  },
+  "wcvp": {
+   "k": "database",
+   "ev": "est",
+   "url": "https://sftp.kew.org/pub/data-repositories/WCVP/",
+   "c": "Royal Botanic Gardens, Kew (4 ביוני 2026). World Checklist of Vascular Plants (WCVP), גרסת נתונים. מתואר אצל Govaerts R. ואחרים (2021), Scientific Data 8:215.",
+   "why": "מאגר בוטני מדעי",
+   "o": "ext"
+  },
+  "who": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://iris.who.int/handle/10665/42052",
+   "c": "World Health Organization (1999–2009). WHO monographs on selected medicinal plants, כרכים 1–4. ז׳נבה: WHO.",
+   "why": "מונוגרפיה רשמית",
+   "o": "ext"
+  },
+  "ema": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products",
+   "c": "European Medicines Agency, HMPC (2022). EMA/HMPC/765220/2022. אמסטרדם: EMA.",
+   "why": "מונוגרפיה רשמית",
+   "o": "ext"
+  },
+  "academy": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://www.kalanit.org.il/wp-content/uploads/2015/06/academy.pdf",
+   "c": "האקדמיה ללשון העברית. שמות צמחי ארץ ישראל. ירושלים: האקדמיה ללשון העברית.",
+   "why": "גוף רשמי לשמות בעברית",
+   "o": "ext"
+  },
+  "wikidata": {
+   "k": "database",
+   "ev": "hyp",
+   "url": "https://www.wikidata.org",
+   "c": "Wikidata, מאגר שיתופי. לא משמש עוד כמקור באתר.",
+   "why": "מאגר שכל אחד יכול לערוך, דורש בדיקה",
+   "o": "ext"
+  },
+  "photo": {
+   "k": "observation",
+   "ev": "pre",
+   "url": "",
+   "c": "תצפית שלי על תמונה אחת מ־Wikimedia Commons. הקישור לתמונה בכרטיס.",
+   "why": "תצפית על תמונה אחת",
+   "o": "ext"
+  },
+  "mine": {
+   "k": "suggestion",
+   "ev": "hyp",
+   "url": "",
+   "c": "הצעה שלי, לא ממקור.",
+   "why": "הנחת עבודה",
+   "o": "ext"
+  },
+  "her_list": {
+   "k": "her_file",
+   "ev": "pre",
+   "o": "int",
+   "url": "",
+   "c": "הרשימה והחלוקה לקטגוריות שנתת בתחילת העבודה.",
+   "why": "ההחלטה שלך, בלי מקור חיצוני"
+  },
+  "her_added": {
+   "k": "her_file",
+   "ev": "hyp",
+   "o": "int",
+   "url": "",
+   "c": "פריט שהוספת לרשימה, לא מופיע ברשימות המקצועיות (THIE, EU).",
+   "why": "בלי מקור מקצועי"
+  },
+  "her_genres": {
+   "k": "her_file",
+   "ev": "pre",
+   "o": "int",
+   "url": "",
+   "c": "הפרויקט שלי (שנה ד׳). מחקר ז׳אנרים במוזיקה. קובץ מתוך תיקיית הקורס.",
+   "why": "הטקסט שלך, נבדק מול מקורות בנפרד"
+  },
+  "her_ex7": {
+   "k": "her_file",
+   "ev": "pre",
+   "o": "int",
+   "url": "",
+   "c": "הפרויקט שלי (שנה ג׳). תרגיל 7, מקורות. קובץ מתוך התיקייה שלך.",
+   "why": "הטקסט שלך"
+  },
+  "her_ex3": {
+   "k": "her_file",
+   "ev": "pre",
+   "o": "int",
+   "url": "",
+   "c": "הפרויקט שלי (שנה ד׳). מחקר תרגיל מס׳ 3. קובץ מתוך תיקיית הקורס.",
+   "why": "הטקסט שלך"
+  },
+  "her_history": {
+   "k": "her_file",
+   "ev": "pre",
+   "o": "int",
+   "url": "",
+   "c": "הפרויקט שלי (שנה א׳, סמסטר ב׳). תולדות העיצוב, תרגילים 1–14. מצגות מתוך התיקייה שלך.",
+   "why": "הטקסט שלך, נבדק מול מקורות בנפרד"
+  },
+  "anderson": {
+   "k": "book",
+   "ev": "est",
+   "o": "int",
+   "url": "",
+   "c": "Anderson B. (1983, מהדורה 2006). Imagined Communities, פרק המבוא. לונדון: Verso. הקובץ Benedict Anderson.pdf מהתיקייה שלך.",
+   "why": "הטקסט המקורי שטבע את המושג"
+  },
+  "denora": {
+   "k": "book",
+   "ev": "est",
+   "o": "int",
+   "url": "",
+   "c": "DeNora T. (2000). Music in Everyday Life. קיימברידג׳: Cambridge University Press. הקובץ music in everyday life.pdf מהתיקייה שלך.",
+   "why": "הטקסט המקורי"
+  },
+  "negus": {
+   "k": "article",
+   "ev": "pre",
+   "o": "int",
+   "url": "https://doi.org/10.1016/S0304-422X(02)00004-1",
+   "c": "Negus K. & Román Velázquez P. (2002). Belonging and detachment: musical experience and the limits of identity. Poetics 30(1–2):133–145. הוצאה: Elsevier. הקובץ מהתיקייה שלך.",
+   "why": "מאמר יחיד"
+  },
+  "pdo": {
+   "k": "standard",
+   "ev": "est",
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/64210",
+   "c": "European Commission, eAmbrosia (2018). Rooibos / Red Bush, מסמך PDO. בריסל: הנציבות האירופית.",
+   "why": "מסמך רישום רשמי",
+   "o": "ext"
+  },
+  "added_ext": {
+   "k": "note",
+   "ev": "pre",
+   "url": "",
+   "c": "ז׳אנר שהוספתי ממקורות חיצוניים, לא מהמחקר שלך. המקורות בכל שדה.",
+   "why": "לפי המקורות בשדות",
+   "o": "ext"
+  },
+  "https://ich.unesco.org/en/RL/tango-00258": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://ich.unesco.org/en/RL/tango-00258",
+   "c": "UNESCO, Intangible Cultural Heritage: Tango (נרשם 2009).",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.memoriachilena.gob.cl/602/w3-article-702.html": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.memoriachilena.gob.cl/602/w3-article-702.html",
+   "c": "Memoria Chilena, הספרייה הלאומית של צ׳ילה. La Nueva Canción Chilena.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://festival.si.edu/2017/on-the-move/los-pleneros-de-la-21/smithsonian": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://festival.si.edu/2017/on-the-move/los-pleneros-de-la-21/smithsonian",
+   "c": "Smithsonian Folklife Festival 2017. On the Move: Los Pleneros de la 21.",
+   "why": "טקסט עיון של מוסד מוכר",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/techno-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/techno-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Simon C.W. Reynolds (עודכן 2026-11-09). Techno. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/house-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/house-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Simon C.W. Reynolds (ללא תאריך עדכון בדף). House. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/electronic-dance-music": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/electronic-dance-music",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Michaelangelo Matos (עודכן 2026-10-30). Electronic dance music. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/biography/Brian-Eno": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/biography/Brian-Eno",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Britannica Editors (עודכן 2026-11-20). Brian Eno. Encyclopaedia Britannica.",
+   "o": "ext"
+  },
+  "vam": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/",
+   "why": "רשומת קטלוג של מוזיאון על הפריט עצמו",
+   "c": "Victoria and Albert Museum, Explore the Collections.",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/White-Stripes": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/White-Stripes",
+   "c": "Encyclopaedia Britannica, The White Stripes.",
+   "why": "אנציקלופדיה עם עורכים מקצועיים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1002/agf2.70001": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1002/agf2.70001",
+   "c": "Liu Y., Luo L., Zeng L. (23 באוקטובר 2025). Guidelines for Sensory Evaluation of Tea: Traditional Chinese Method and Quantitative Descriptive Analysis. AgriFood: Journal of Agricultural Products for Food, 1(1). הוצאה: Wiley. CC BY 4.0.",
+   "why": "מאמר סקירה שמסכם שיטות מבוססות",
+   "o": "ext"
+  },
+  "https://doi.org/10.3746/pnf.2018.23.4.364": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3746/pnf.2018.23.4.364",
+   "c": "Kim J.H., Lee J.H., Choi Y.K., Chun S.S. (31 בדצמבר 2018). A Lexicon for Descriptive Sensory Evaluation of Blended Tea. Preventive Nutrition and Food Science, 23(4):364-373. CC BY-NC 4.0.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3758/s13414-010-0073-7": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.3758/s13414-010-0073-7",
+   "c": "Spence C. (19 בינואר 2011). Crossmodal correspondences: A tutorial review. Attention, Perception, & Psychophysics, 73:971-995. הוצאה: Springer.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://doi.org/10.1016/j.appet.2023.107107": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1016/j.appet.2023.107107",
+   "c": "Lin X., Liu Y., Huang J. (1 בינואר 2024). Reducing sweetness expectation in milk tea by crossmodal visuo-auditory interaction. Appetite, 192:107107. הוצאה: Elsevier. נקרא התקציר בלבד.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://www.itsnicethat.com/articles/eric-timothy-carlson-bon-iver-22-a-million-graphic-design-101126": {
+   "k": "press",
+   "ev": "pre",
+   "url": "https://www.itsnicethat.com/articles/eric-timothy-carlson-bon-iver-22-a-million-graphic-design-101126",
+   "c": "Moore P. (10 בנובמבר 2026). Decoding 22, A Million: Eric Timothy Carlson on carving Bon Iver’s iconic visual universe ten years later. It’s Nice That.",
+   "why": "ריאיון עם המעצב במגזין עיצוב, לא מקור מדעי",
+   "o": "ext"
+  },
+  "https://www.vam.ac.uk/articles/teapots-through-time": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.vam.ac.uk/articles/teapots-through-time",
+   "c": "V&A (עודכן 3 בנובמבר 2025). Teapot design through time. Victoria and Albert Museum.",
+   "why": "מאמר של מוזיאון, מבוסס על פריטי האוסף",
+   "o": "ext"
+  },
+  "https://www.britannica.com/place/Sri-Lanka/British-Ceylon-1796-1900": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/place/Sri-Lanka/British-Ceylon-1796-1900",
+   "c": "Encyclopaedia Britannica. Sri Lanka, British Ceylon (1796–1900). עודכן 7 בדצמבר 2026.",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "o": "ext"
+  },
+  "https://www.britannica.com/topic/mate-beverage": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/topic/mate-beverage",
+   "c": "Encyclopaedia Britannica. Mate (beverage). עודכן 28 בנובמבר 2026.",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/2041669515593040": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/2041669515593040",
+   "c": "Velasco C., Woods A.T., Hyndman S., Spence C. (2015). The Taste of Typeface. i-Perception, 6(4). גישה פתוחה, CC BY 3.0.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3389/fpsyg.2015.01382": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3389/fpsyg.2015.01382",
+   "c": "Salgado-Montejo A., Alvarado J.A., Velasco C. ואחרים (2015). The sweetest thing: the influence of angularity, symmetry, and the number of elements on shape-valence and shape-taste matches. Frontiers in Psychology, 6:1382. גישה פתוחה, CC BY 4.0.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.3390/bs16060913": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.3390/bs16060913",
+   "c": "Sha C., Zhang Y., Zhong Q. (2026). Sweet Round, Spicy Sharp: How Chinese Typeface Features Trick the Tongue into Tasting Five Flavors. Behavioral Sciences, 16(6):913. גישה פתוחה, CC BY 4.0.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1098/rstb.2020.0390": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1098/rstb.2020.0390",
+   "c": "Ćwiek A., Fuchs S., Draxler C. ואחרים (2022). The bouba/kiki effect is robust across cultures and writing systems. Philosophical Transactions of the Royal Society B, 377(1841). גישה פתוחה, CC BY 4.0.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1073/pnas.1212562110": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1073/pnas.1212562110",
+   "c": "Palmer S.E., Schloss K.B., Xu Z., Prado-León L.R. (2013). Music–color associations are mediated by emotion. PNAS, 110(22):8836-8841. נקרא התקציר בלבד.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/2041669515622001": {
+   "k": "article",
+   "ev": "pre",
+   "url": "https://doi.org/10.1177/2041669515622001",
+   "c": "Wang Q.J., Woods A.T., Spence C. (2015). “What’s Your Taste in Music?” A Comparison of the Effectiveness of Various Soundscapes in Evoking Specific Tastes. i-Perception, 6(6). גישה פתוחה, CC BY 3.0.",
+   "why": "מחקר או מאמר יחיד",
+   "o": "ext"
+  },
+  "https://doi.org/10.1177/20416695211018223": {
+   "k": "review",
+   "ev": "est",
+   "url": "https://doi.org/10.1177/20416695211018223",
+   "c": "Spence C., Levitan C.A. (2021). Explaining Crossmodal Correspondences Between Colours and Tastes. i-Perception, 12(2). מאמר סקירה, גישה פתוחה, CC BY 4.0.",
+   "why": "מאמר סקירה שמסכם מחקרים רבים",
+   "o": "ext"
+  },
+  "https://www.britannica.com/art/reggaeton": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/art/reggaeton",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Reggaeton. Encyclopaedia Britannica (ללא תאריך עדכון בדף).",
+   "o": "ext"
+  },
+  "https://www.britannica.com/biography/Bad-Bunny": {
+   "k": "encyclopedia",
+   "ev": "est",
+   "url": "https://www.britannica.com/biography/Bad-Bunny",
+   "why": "אנציקלופדיה, מסכמת ידע מקובל",
+   "c": "Bad Bunny. Encyclopaedia Britannica (ללא תאריך עדכון בדף).",
+   "o": "ext"
+  },
+  "https://ich.unesco.org/en/RL/culture-of-cay-tea-a-symbol-of-identity-hospitality-and-social-interaction-01685": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://ich.unesco.org/en/RL/culture-of-cay-tea-a-symbol-of-identity-hospitality-and-social-interaction-01685",
+   "c": "UNESCO (2022). Culture of Çay (tea), a symbol of identity, hospitality and social interaction. Representative List of the Intangible Cultural Heritage of Humanity.",
+   "why": "תיק מועמדות של אונסק״ו שאושר, כמו הערך על תה בסין",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O81784/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O81784/",
+   "c": "V&A, Women Around a Samovar (Isma'il Jalayir, 1860-75), P.56-1941.",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1980.11": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1980.11",
+   "c": "Cleveland Museum of Art, Kettle with Crane Design (Japan, Muromachi period (1392–1573), 1392–1573), 1980.11",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1958.336": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1958.336",
+   "c": "Cleveland Museum of Art, Ewer (Suichū) (Japan, Momoyama period (1573–1615), early 1600s), 1958.336",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1978.6": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1978.6",
+   "c": "Cleveland Museum of Art, Tea Storage Jar (Japan, Edo period (1615–1868), mid- to late 1600s), Nonomura Ninsei (Japanese, active 1640s–90s), 1978.6",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1983.158": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1983.158",
+   "c": "Cleveland Museum of Art, Tea Bowl (Japan, Momoyama period (1573–1615), c. 1600), 1983.158",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2020.214": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2020.214",
+   "c": "Cleveland Museum of Art, Clog-shaped Teabowl (Japan, Momoyama period (1573–1615), early 1600s), 2020.214",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2022.184": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2022.184",
+   "c": "Cleveland Museum of Art, Teabowl with Pinks (Japan, Meiji period (1868–1912), 1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.184",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://www.artic.edu/artworks/23983": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://www.artic.edu/artworks/23983",
+   "c": "Art Institute of Chicago, Monk Selling Ceremonial Tea Whisks (c. 1802), Katsushika Hokusai, 1965.692",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2022.171.1.a": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2022.171.1.a",
+   "c": "Cleveland Museum of Art, Teapot from Tea Set with Chinese Landscape (Japan, Meiji period (1868–1912), 1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.171.1.a",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2022.162": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2022.162",
+   "c": "Cleveland Museum of Art, Teapot with Pines (Japan, 1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.162. התמונה, Cleveland Museum of Art, Water Cooler with Chinese Gardens, 2022.172",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2022.174.a": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2022.174.a",
+   "c": "Cleveland Museum of Art, Hand-held Teapot (Japan, Meiji period (1868–1912), 1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.174.a",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2022.175": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2022.175",
+   "c": "Cleveland Museum of Art, Brazier with Coins Motif (Japan, Meiji period (1868–1912), 1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.175",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1918.430": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1918.430",
+   "c": "Cleveland Museum of Art, Floral-shaped Cup Stand (Korea, Goryeo dynasty (918–1392), 1100s–1200s), 1918.430",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1918.433.a": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1918.433.a",
+   "c": "Cleveland Museum of Art, Cup and Stand (Korea, Goryeo dynasty (918–1392), 918–1392), 1918.433.a",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1991.106": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1991.106",
+   "c": "Cleveland Museum of Art, Tea Bowl (Korea, Joseon dynasty (1392–1910), 1700s), 1991.106",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1962.498": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1962.498",
+   "c": "Cleveland Museum of Art, Tea Caddy with Stamped Floral Decoration (Korea, Joseon dynasty (1392–1910), 1600s), 1962.498",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2020.175": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2020.175",
+   "c": "Cleveland Museum of Art, Black-Glazed Teabowl with Incised Characters (供御) for “Imperial Tribute” (China, Fujian Province, Southern Song dynasty (1127-1279), 1100s–1200s), 2020.175",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2020.177": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2020.177",
+   "c": "Cleveland Museum of Art, Teabowl with Tortoiseshell Glaze (China, Jiangxi Province, Southern Song dynasty (1127–1279), 1100s–1200s), 2020.177",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1980.27": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1980.27",
+   "c": "Cleveland Museum of Art, Teapot with Landscape and Imperial Poem (China, Jiangsu province, Yixing, Qing dynasty (1644–1911), Qianlong reign  (1736–95), 1762–95), Chen Hanwen (Chinese, active c. 1720s–90s), 1980.27",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1943.179": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1943.179",
+   "c": "Cleveland Museum of Art, Tea Caddy (England, London, 1741–42), Paul Jacques de Lamerie (British, 1688–1751), 1943.179",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2016.302": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2016.302",
+   "c": "Cleveland Museum of Art, Cake Basket (Britain, London, 1753), Samuel Herbert and Company, 2016.302",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://www.artic.edu/artworks/117267": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://www.artic.edu/artworks/117267",
+   "c": "Art Institute of Chicago, Teapot (1723/24), Meissen Porcelain Manufactory, 1991.1a-b",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1944.228": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1944.228",
+   "c": "Cleveland Museum of Art, Tea Service (Déjeuner) (France, Chantilly, c. 1730), Chantilly Porcelain Factory (French), 1944.228",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/2021.156": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/2021.156",
+   "c": "Cleveland Museum of Art, Tea Cup and Holder (Russian, c. 1908–17), House of Fabergé (Russian, 1842–1918), 2021.156",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://clevelandart.org/art/1966.500.9": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://clevelandart.org/art/1966.500.9",
+   "c": "Cleveland Museum of Art, Jam (Varenye) Sifter (Russia, St. Petersburg, 1887–96), Feodor Ivanovich Rückert (Russian, 1840–1917), House of Fabergé (Russian, 1842–1918), 1966.500.9",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://collections.smvk.se/carlotta-em/web/object/2111658": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.smvk.se/carlotta-em/web/object/2111658",
+   "c": "Etnografiska museet (Stockholm), דרך Europeana, fotografi 0884.0066",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.smvk.se/carlotta-em/web/object/1297826": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.smvk.se/carlotta-em/web/object/1297826",
+   "c": "Etnografiska museet (Stockholm), דרך Europeana, 1907.41.0331",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.smvk.se/carlotta-em/web/object/1569868": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.smvk.se/carlotta-em/web/object/1569868",
+   "c": "Etnografiska museet (Stockholm), דרך Europeana, 1907.41.0299",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://collections.smvk.se/carlotta-em/web/object/1620911": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.smvk.se/carlotta-em/web/object/1620911",
+   "c": "Etnografiska museet (Stockholm), דרך Europeana, 1942.13.0078",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ",
+   "o": "ext"
+  },
+  "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+   "c": "UNESCO, Intangible Cultural Heritage: Reggae music of Jamaica (נרשם 2018).",
+   "why": "גוף בינלאומי רשמי, רישום ברשימת המורשת",
+   "o": "ext"
+  },
+  "https://www.londonmuseum.org.uk/collections/london-stories/pleasure-gardens-londons-early-restaurants/": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/pleasure-gardens-londons-early-restaurants/",
+   "c": "London Museum. Pleasure gardens: London’s early restaurants?",
+   "why": "מאמר של מוזיאון, מבוסס על פריטי האוסף",
+   "o": "ext"
+  },
+  "https://www.londonmuseum.org.uk/collections/london-stories/what-were-londons-pleasure-gardens/": {
+   "k": "museum_essay",
+   "ev": "est",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/what-were-londons-pleasure-gardens/",
+   "c": "London Museum. What were London’s pleasure gardens?",
+   "why": "מאמר של מוזיאון, מבוסס על פריטי האוסף",
+   "o": "ext"
+  },
+  "https://www.wmoda.com/tango-teas/": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.wmoda.com/tango-teas/",
+   "c": "WMODA, Wiener Museum of Decorative Arts (10 בינואר 2020). Teatime Tango.",
+   "why": "כתבה של מוזיאון, מקור יחיד",
+   "o": "ext"
+  },
+  "http://problemata.org/en/articles/3366": {
+   "k": "article",
+   "ev": "pre",
+   "url": "http://problemata.org/en/articles/3366",
+   "c": "Evans C. (2013). The Mechanical Smile, פרק 2. Yale University Press. פורסם מחדש ב־Problemata, באישור המחברת וההוצאה.",
+   "why": "מחקר היסטורי יחיד, פרק מספר אקדמי",
+   "o": "ext"
+  },
+  "https://www.pineshistory.org/the-archives/the-history-of-disco": {
+   "k": "museum_feature",
+   "ev": "pre",
+   "url": "https://www.pineshistory.org/the-archives/the-history-of-disco",
+   "c": "Fire Island Pines Historical Preservation Society. The History of Disco.",
+   "why": "אגודה היסטורית מקומית, מקור יחיד",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O1438706/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O1438706/",
+   "c": "V&A, Chin-Chin (Ground plan, ca.1914), S.142-2021",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O1136320/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O1136320/",
+   "c": "V&A, Inside View of the Rotunda in Ranelagh Gardens with the Company at Breakfast (Print, 1754), S.2367-2009",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O83851/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O83851/",
+   "c": "V&A, Tea Dance (Photograph, 2001), E.1097:29-2002",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  },
+  "https://collections.vam.ac.uk/item/O1178681/": {
+   "k": "museum_record",
+   "ev": "est",
+   "url": "https://collections.vam.ac.uk/item/O1178681/",
+   "c": "V&A, 4 Aces Club, Count Shelly Sound System, Hackney (Photograph, 1974), E.1490-2010",
+   "why": "רשומת קטלוג של מוזיאון, נתוני החפץ ותיאור האוצרים",
+   "o": "ext"
+  }
+ },
+ "match": [
+  [
+   "^THIE Inventory",
+   "thie_inv"
+  ],
+  [
+   "Allocation List",
+   "thie_alloc"
+  ],
+  [
+   "Herbal and Fruit Infusions|לפי התיאור של THIE|THIE, קומפנדיום לחליטות|THIE \\(נספח 3\\)",
+   "thie_hfi"
+  ],
+  [
+   "ISO 20715",
+   "iso20715"
+  ],
+  [
+   "Compendium of Guidelines for Tea|THIE, סעיף|THIE, נספח 2",
+   "thie_tea"
+  ],
+  [
+   "^Kew|WCVP",
+   "wcvp"
+  ],
+  [
+   "Sõukand",
+   "https://doi.org/10.1186/1746-4269-9-58"
+  ],
+  [
+   "Ali-Shtayeh",
+   "https://doi.org/10.1186/1746-4269-4-13"
+  ],
+  [
+   "Wambulwa",
+   "https://doi.org/10.3389/fnut.2021.706770"
+  ],
+  [
+   "Chew ",
+   "https://doi.org/10.5650/jos.ess23111"
+  ],
+  [
+   "Aaqil",
+   "https://doi.org/10.3390/foods12244467"
+  ],
+  [
+   "Xue ",
+   "https://doi.org/10.1016/j.fochx.2023.100943"
+  ],
+  [
+   "WHO monographs",
+   "who"
+  ],
+  [
+   "EMA/HMPC",
+   "ema"
+  ],
+  [
+   "PDO",
+   "pdo"
+  ],
+  [
+   "לפי תמונת",
+   "photo"
+  ],
+  [
+   "לא מופיע ברשימות|נוסף לבקשתך|ללא מקור מקצועי",
+   "her_added"
+  ],
+  [
+   "זאנרים|ז׳אנרים במוזיקה",
+   "her_genres"
+  ],
+  [
+   "תרגיל 7",
+   "her_ex7"
+  ],
+  [
+   "תרגיל מס׳ 3|תרגיל 3",
+   "her_ex3"
+  ],
+  [
+   "תולדות העיצוב|תולדות עיצוב",
+   "her_history"
+  ],
+  [
+   "Anderson",
+   "anderson"
+  ],
+  [
+   "DeNora",
+   "denora"
+  ],
+  [
+   "Negus",
+   "negus"
+  ],
+  [
+   "מקור חיצוני \\(לא מהמחקר שלך\\)",
+   "added_ext"
+  ],
+  [
+   "Wang C\\. et al\\. \\(2016\\)",
+   "https://doi.org/10.1186/s40064-016-2229-y"
+  ],
+  [
+   "^V&A,|collections\\.vam\\.ac\\.uk",
+   "vam"
+  ]
+ ],
+ "policy": "Wikipedia, Wikidata ו־Wikimedia Commons אינם מקור מהימן למידע. משם נלקחות תמונות בלבד (עם יוצר ורישיון). כל נתון כתוב צריך מקור אחר."
+}

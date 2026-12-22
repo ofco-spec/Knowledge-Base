@@ -1,0 +1,398 @@
+{
+ "lanes": [
+  {
+   "id": "tea",
+   "he": "תה",
+   "ic": "leaf"
+  },
+  {
+   "id": "rit",
+   "he": "טקסים ותרבות",
+   "ic": "cup"
+  },
+  {
+   "id": "roo",
+   "he": "רויבוס",
+   "ic": "bush"
+  }
+ ],
+ "events": [
+  {
+   "y": -3000,
+   "when": "בערך 3000 לפנה״ס",
+   "lane": "tea",
+   "t": "ביות צמח התה",
+   "x": "לפי הסקירה, גידול התה התחיל כנראה במחוז סצ׳ואן בסין, הרבה לפני כל אזור אחר. התזמון המדויק עדיין לא ברור.",
+   "q": "tea cultivation started in Sichuan Province, China, long before any other region in the world adopted the practice, probably about 3000 B.C.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/d765c643925a3bd9b83d9c60aeea1919",
+    "cap": "השקיית שיחי תה, ציור סיני, בערך 1795, V&A",
+    "url": "https://collections.vam.ac.uk/item/O15612/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "general"
+   }
+  },
+  {
+   "y": -350,
+   "when": "350 לפנה״ס",
+   "lane": "tea",
+   "t": "האזכור הספרותי הראשון",
+   "x": "האזכור הספרותי המוקדם ביותר לתה, במילון הסיני Erh Ya.",
+   "q": "the earliest literary reference to tea, an ancient Chinese dictionary (Erh Ya), is dated 350 B.C.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/e1eab55c65bd3d6880569b5dc62a1bea",
+    "cap": "נשיאת עלי תה שנקטפו, מתוך אלבום על גידול ועיבוד התה, סין, 1780 עד 1790, V&A",
+    "url": "https://collections.vam.ac.uk/item/O75911/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "general"
+   }
+  },
+  {
+   "y": 150,
+   "when": "המאה ה־2",
+   "lane": "tea",
+   "t": "שרידי תה בדרך המשי",
+   "x": "שרידי צמח תה שנמצאו לאורך דרך המשי, בצ׳אנג־אן, תומכים בדעה שהתה הגיע מסין למזרח התיכון בתקופה הזו.",
+   "q": "the discovery of tea plant fossils along the Silk Road at Chang'an, China, supported the view that tea was introduced to the Middle East from China around the Second century.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/3d5322c6713f43a62ef88ffbbe9956c4",
+    "cap": "לבנת תה דחוס, כפי ששימשה במנזרים בטיבט, המאה ה־19, V&A",
+    "url": "https://collections.vam.ac.uk/item/O456314/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 550,
+   "when": "המאה ה־6",
+   "lane": "tea",
+   "t": "דרך התה והסוסים",
+   "x": "נסללת \"דרך התה והסוסים\" בין יונאן לטיבט. לקראת סוף המאה התה מתחיל להפוך בסין למשקה מסחרי נפוץ.",
+   "q": "the Yunnan-Tibet Tea Horse Road, which was established in the Sixth century",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "tea/img/u_brick.webp",
+    "cap": "לבנת תה סינית שנקנתה בלדאק, 1960–1980",
+    "url": "https://collections.vam.ac.uk/item/O56618/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 705,
+   "when": "תחילת המאה ה־8",
+   "lane": "tea",
+   "t": "התה יוצא מסין",
+   "x": "התה מתחיל להתפשט מסין לשאר העולם. באסיה הוא מגיע קודם ליפן ומשם לאינדונזיה.",
+   "q": "spread from China to the rest of the world began in the early Eighth century. Within Asia, tea was first introduced to Japan",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/3f188d16730e6e9301ac9171a8ebeaca",
+    "cap": "קבלת פני האורחים לטקס התה, הדפס עץ של מיזונו טושיקאטה, 1896 עד 1897, V&A",
+    "url": "https://collections.vam.ac.uk/item/O422225/",
+    "lic": "Mizuno Toshikata · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "general"
+   }
+  },
+  {
+   "y": 780,
+   "when": "780 לספירה",
+   "lane": "tea",
+   "t": "הספר הראשון על תה",
+   "x": "נכתב החיבור הראשון שמוקדש כולו לתה, שתורגם לאנגלית בשם The Classic of Tea.",
+   "q": "followed by the first monograph on tea in 780 AD [later translated to English as The Classic of Tea",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/db29a75657c710eb209e0f610a2f2993",
+    "cap": "גלגול וניפוי עלי תה, ציור סיני, בערך 1800, V&A",
+    "url": "https://collections.vam.ac.uk/item/O67559/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "general"
+   }
+  },
+  {
+   "y": 1350,
+   "when": "המאה ה־14",
+   "lane": "tea",
+   "t": "החליטה בקומקום",
+   "x": "לפי ה־V&A, רק במאה ה־14 התקבעה בסין השיטה הנפוצה היום, השריית עלי תה במים חמים. קודם לעסו את העלים, טחנו אותם לאבקה שהוקצפה במים, ומהמאה ה־1 לפנה״ס גם הרתיחו אותם.",
+   "q": "By the 1st century BCE, people in China began boiling tea leaves, but it wasn't until the 14th century that today's most common preparation was established: steeping tea leaves in hot water.",
+   "s": "https://www.vam.ac.uk/articles/teapots-through-time",
+   "im": {
+    "img": "/_blob/acfa2c90322081d1a914c91a81b53c7b",
+    "cap": "קומקומים מחרס ייסינג, 1625 עד 1655, V&A",
+    "url": "https://collections.vam.ac.uk/item/O94160/",
+    "lic": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1550,
+   "when": "המאה ה־16",
+   "lane": "rit",
+   "t": "סן ריקיו והוואבי־צ׳ה",
+   "x": "ביפן, סן ריקיו מנסח את טקס התה בסגנון הוואבי־צ׳ה, שמעריך פשטות ושקט.",
+   "q": "Sen Rikyū, a 16th-century aesthete, notably codified the ceremony into wabi-cha, which values simplicity and quietude.",
+   "s": "https://www.britannica.com/topic/tea-ceremony",
+   "go": "#history/rituals",
+   "im": {
+    "img": "/_blob/d83067a6cc764d299df4f88752565645",
+    "cap": "הכנת תה סמיך, הדפס עץ של מיזונו טושיקאטה, 1896 עד 1897, V&A",
+    "url": "https://collections.vam.ac.uk/item/O422219/",
+    "lic": "Mizuno Toshikata · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1650,
+   "when": "המאה ה־17",
+   "lane": "tea",
+   "t": "התה מגיע לבריטניה",
+   "x": "התה מגיע לבריטניה ומחליף את החלב והאייל כמשקה הפופולרי ביותר.",
+   "q": "the introduction of tea to Britain in the seventeenth century caused a social revolution, replacing milk and ale as the most popular drinks then.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/65e95e9477ffd22ad6b71514a6ec5224",
+    "cap": "קופסת תה נעולה, אנגליה, 1750 עד 1770, V&A",
+    "url": "https://collections.vam.ac.uk/item/O85296/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1660,
+   "when": "1660",
+   "lane": "rit",
+   "t": "פפיס שותה תה",
+   "x": "ב־25 בספטמבר 1660 תיעד סמואל פפיס, מנהל ימי וכותב יומן, את הפעם הראשונה ששתה תה. לפי ה־V&A, הוא האנגלי הראשון שתיעד חוויה כזאת. התה היה אז יקר כל כך שרק העשירים ביותר שתו אותו.",
+   "q": "On 25 September 1660, the English naval administrator and diarist Samuel Pepys was the first Englishman to record his experience of \"a Cupp of Tee (a China drink), of which I had never drank before\".",
+   "s": "https://www.vam.ac.uk/articles/teapots-through-time",
+   "im": {
+    "img": "/_blob/1f49685309b27f8a25a98daca7bdac12",
+    "cap": "הקומקום הבריטי הראשון מכסף, 1670 עד 1671, V&A",
+    "url": "https://collections.vam.ac.uk/item/O103780/",
+    "lic": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1790,
+   "when": "סוף המאה ה־18",
+   "lane": "rit",
+   "t": "תה לכל המעמדות",
+   "x": "בסוף המאה ה־18 שתיית התה התפשטה לכל השכבות. הבריטים הוסיפו שמנת, חלב וסוכר, שהפכו זמינים בזכות עבודת אנשים משועבדים במטעי הסוכר באיי הודו המערבית. לפי ה־V&A, הזמינות של הסחורות האלה הלכה יד ביד עם הקולוניאליזם, וקישוטים כמו \"מסיבת התה\" של רוברט הנקוק חגגו את הכוח הקולוניאלי.",
+   "q": "By the late 18th century, tea-drinking had filtered down through all social levels and was no longer the privilege of the wealthy.",
+   "s": "https://www.vam.ac.uk/articles/teapots-through-time",
+   "im": {
+    "img": "/_blob/732e8dc86e2492bdcb3653c2788afb97",
+    "cap": "קומקום של ראלף וג׳ווד עם הדפס מסיבת תה, V&A",
+    "url": "https://collections.vam.ac.uk/item/O124642/",
+    "lic": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1836,
+   "when": "1836",
+   "lane": "rit",
+   "t": "תרבות התה הבריטית בהודו",
+   "x": "הבריטים מביאים את תרבות התה להודו.",
+   "s": "https://www.britannica.com/topic/tea-beverage",
+   "go": "#history/rituals",
+   "im": {
+    "img": "/_blob/5a3c540ebcbbda97b57458dd96b8a381",
+    "cap": "\"מאיפה מגיע התה שלנו\", כרזת מפה של מקדונלד גיל, 1937, V&A",
+    "url": "https://collections.vam.ac.uk/item/O214147/",
+    "lic": "Macdonald Gill · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1839,
+   "when": "1839",
+   "lane": "tea",
+   "t": "צמח התה מגיע לסרי לנקה",
+   "x": "לפי הסקירה, צמח התה הגיע לסרי לנקה ב־1839, מהודו. זה השלב הראשון מתוך שלושה. ההבחנה בין השלבים היא שלי, כל מקור מתאר שלב אחר.",
+   "q": "later to Sri Lanka in 1839, from India in both cases.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/5a3c540ebcbbda97b57458dd96b8a381",
+    "cap": "\"מאיפה מגיע התה שלנו\", כרזת מפה של מקדונלד גיל, 1937, V&A",
+    "url": "https://collections.vam.ac.uk/item/O214147/",
+    "lic": "Macdonald Gill · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1850,
+   "when": "אמצע המאה ה־19",
+   "lane": "rit",
+   "t": "תה של אחר הצהריים",
+   "x": "באמצע המאה ה־19 כל השכבות שתו תה כל יום. כדי לגשר על הפער בין ארוחת הצהריים לארוחת הערב, הוגשה לפעמים ארוחה קלה עם התה, וכך התגבש \"תה של אחר הצהריים\". הייצור ההמוני הביא גם קומקומים בצורות חדשות ומשעשעות.",
+   "q": "To counter the long gap between lunch and dinner, a light, mid-afternoon meal of bread, butter, biscuits and cakes was occasionally served with tea, formalised in the social event of 'afternoon tea'.",
+   "s": "https://www.vam.ac.uk/articles/teapots-through-time",
+   "im": {
+    "img": "/_blob/e5e03819bceb67edbf54ca95401499b5",
+    "cap": "קומקום שעשועים של Davenport, 1830 עד 1837, V&A",
+    "url": "https://collections.vam.ac.uk/item/O1193947/",
+    "lic": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1867,
+   "when": "1867",
+   "lane": "rit",
+   "t": "תרבות התה הבריטית בציילון",
+   "x": "לפי בריטניקה, הבריטים הכניסו את תרבות התה לציילון (סרי לנקה) ב־1867. זה השלב השני. הסקירה של Wambulwa מתארת שלב מוקדם יותר, הגעת הצמח עצמו ב־1839.",
+   "s": "https://www.britannica.com/topic/tea-beverage",
+   "go": "#history/rituals",
+   "im": {
+    "img": "/_blob/5a3c540ebcbbda97b57458dd96b8a381",
+    "cap": "\"מאיפה מגיע התה שלנו\", כרזת מפה של מקדונלד גיל, 1937, V&A",
+    "url": "https://collections.vam.ac.uk/item/O214147/",
+    "lic": "Macdonald Gill · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   },
+   "q": "The British introduced tea culture into India in 1836 and into Ceylon (Sri Lanka) in 1867."
+  },
+  {
+   "y": 1880,
+   "when": "שנות ה־80 של המאה ה־19",
+   "lane": "tea",
+   "t": "התה הופך לגידול מטעים בציילון",
+   "x": "בשנות ה־70 מחלת עלים השמידה את מטעי הקפה בציילון. לפי בריטניקה, בשנות ה־80 ניסויים בתה כגידול מטעים הצליחו מיד, והתה התפשט במדרונות אזור ההרים. זה השלב השלישי.",
+   "q": "Experiments with tea as a plantation crop in the 1880s were immediately successful, and tea spread along the upper and lower slopes of the hill country.",
+   "s": "https://www.britannica.com/place/Sri-Lanka/British-Ceylon-1796-1900",
+   "im": {
+    "img": "/_blob/5a3c540ebcbbda97b57458dd96b8a381",
+    "cap": "\"מאיפה מגיע התה שלנו\", כרזת מפה של מקדונלד גיל, 1937, V&A",
+    "url": "https://collections.vam.ac.uk/item/O214147/",
+    "lic": "Macdonald Gill · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1890,
+   "when": "סוף המאה ה־19",
+   "lane": "tea",
+   "t": "התה מגיע לאפריקה",
+   "x": "גידול התה מתפשט מאירופה לאפריקה. לפי רישומים אנונימיים ייתכן שזה קרה מוקדם יותר.",
+   "q": "From Europe, the crop spread to Africa at the end of the Nineteenth century, though certain anonymous records indicate an earlier date of introduction.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770",
+   "im": {
+    "img": "/_blob/d765c643925a3bd9b83d9c60aeea1919",
+    "cap": "השקיית שיחי תה, ציור סיני, בערך 1795, V&A",
+    "url": "https://collections.vam.ac.uk/item/O15612/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "general"
+   }
+  },
+  {
+   "y": 1900,
+   "when": "לפני 1904",
+   "lane": "roo",
+   "t": "המשקה מהשיח הפראי",
+   "x": "תושבי הרי הסדרברג בדרום אפריקה מגלים שאפשר לחלוט משקה מהשיח הפראי. הם קוצצים, מועכים, \"מזיעים\" (מחמצנים) ומייבשים אותו בשמש.",
+   "s": "pdo",
+   "im": {
+    "img": "/_blob/7fc99837e5084e8e63f66c471f9a1cc3",
+    "cap": "דגימת עשבייה של רויבוס (Aspalathus linearis), Naturalis Biodiversity Center",
+    "url": "https://data.biodiversitydata.nl/naturalis/specimen/L.1975182",
+    "lic": "Naturalis Biodiversity Center · CC0",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1904,
+   "when": "1904",
+   "lane": "roo",
+   "t": "תחילת המסחר ברויבוס",
+   "x": "בנימין גינסברג, מהגר מרוסיה, מגיע לאזור ומתחיל לסחור ברויבוס, שנקרא אז \"תה הרים\".",
+   "s": "pdo",
+   "im": {
+    "img": "/_blob/7fc99837e5084e8e63f66c471f9a1cc3",
+    "cap": "דגימת עשבייה של רויבוס (Aspalathus linearis), Naturalis Biodiversity Center",
+    "url": "https://data.biodiversitydata.nl/naturalis/specimen/L.1975182",
+    "lic": "Naturalis Biodiversity Center · CC0",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1907,
+   "when": "1907",
+   "lane": "roo",
+   "t": "תיעוד שיטת העיבוד",
+   "x": "מכתב של פקיד בכיר בשירות היערות של הכף מתעד את שיטת העיבוד המקומית.",
+   "s": "pdo",
+   "im": {
+    "img": "/_blob/7fc99837e5084e8e63f66c471f9a1cc3",
+    "cap": "דגימת עשבייה של רויבוס (Aspalathus linearis), Naturalis Biodiversity Center",
+    "url": "https://data.biodiversitydata.nl/naturalis/specimen/L.1975182",
+    "lic": "Naturalis Biodiversity Center · CC0",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1925,
+   "when": "שנות ה־20",
+   "lane": "roo",
+   "t": "הקטיף מהבר מכלה את השיחים",
+   "x": "הביקוש גדל, והקטיף מהבר מכלה את השיחים.",
+   "s": "pdo",
+   "im": {
+    "img": "/_blob/7fc99837e5084e8e63f66c471f9a1cc3",
+    "cap": "דגימת עשבייה של רויבוס (Aspalathus linearis), Naturalis Biodiversity Center",
+    "url": "https://data.biodiversitydata.nl/naturalis/specimen/L.1975182",
+    "lic": "Naturalis Biodiversity Center · CC0",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1930,
+   "when": "בערך 1930",
+   "lane": "roo",
+   "t": "ניסויי גידול",
+   "x": "מתחילים ניסויים לגדל רויבוס בחקלאות.",
+   "s": "pdo",
+   "im": {
+    "img": "/_blob/7fc99837e5084e8e63f66c471f9a1cc3",
+    "cap": "דגימת עשבייה של רויבוס (Aspalathus linearis), Naturalis Biodiversity Center",
+    "url": "https://data.biodiversitydata.nl/naturalis/specimen/L.1975182",
+    "lic": "Naturalis Biodiversity Center · CC0",
+    "b": "related"
+   }
+  },
+  {
+   "y": 2022,
+   "when": "2022",
+   "lane": "rit",
+   "t": "תרבות התה הסינית באונסק״ו",
+   "x": "טכניקות עיבוד התה המסורתיות והמנהגים החברתיים שסביבן בסין נרשמים ברשימת המורשת התרבותית הבלתי מוחשית של אונסק״ו.",
+   "s": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+   "go": "#history/rituals",
+   "im": {
+    "img": "/_blob/e1eab55c65bd3d6880569b5dc62a1bea",
+    "cap": "נשיאת עלי תה שנקטפו, מתוך אלבום על גידול ועיבוד התה, סין, 1780 עד 1790, V&A",
+    "url": "https://collections.vam.ac.uk/item/O75911/",
+    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "general"
+   }
+  }
+ ],
+ "notes": [
+  {
+   "t": "גם השם עשה דרך",
+   "x": "הצורה \"צ׳ה\" התפשטה כנראה ביבשה, דרך דרך המשי לפרס ולמזרח אירופה. הצורה \"טה\", מהניב Min Nan של פוג׳יאן, התפשטה כנראה בדרכי הים עם חברות הסחר ההולנדיות והבריטיות.",
+   "s": "https://doi.org/10.3389/fnut.2021.706770"
+  },
+  {
+   "t": "חליטות צמחים באירופה",
+   "x": "סקירה של 29 אזורי מחקר באירופה מצאה 142 צמחים מקומיים שמשמשים לחליטה, לא למטרה רפואית מסוימת. הצמח הנפוץ ביותר היה אורגנו מצוי (Origanum vulgare), שמופיע ב־61 אחוזים מהאזורים. במזרח אירופה בולט הפטל, בדרום אירופה הקמומיל הרומי, ובמרכז אירופה ורד הכלב.",
+   "s": "https://doi.org/10.1186/1746-4269-9-58"
+  }
+ ]
+}

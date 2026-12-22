@@ -1,0 +1,1998 @@
+{
+ "translation": {
+  "from": "המחקר שלך, \"תרגיל 7 - מקורות\" (שנה ג)",
+  "status": "unverified",
+  "rows": [
+   {
+    "concept": "ריתמוס / קצב",
+    "sound": "חזרה של פעימות בזמן",
+    "design": "חזרה של אלמנטים חזותיים שיוצרת תנועה",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "הרמוניה",
+    "sound": "צלילים שמתלכדים נעים",
+    "design": "צבעים, צורות וטיפוגרפיה שמשתלבים בלי חיכוך",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "איזון",
+    "sound": "חלוקת משקל בין ערוצים ותדרים",
+    "design": "חלוקת משקל בין אזורים, צבעים וגושים",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "ניגודיות",
+    "sound": "בין חזק לחלש, גבוה לנמוך",
+    "design": "בין בהיר לכהה, גדול לקטן, מלא לריק",
+    "status": "partly_verified",
+    "check": {
+     "quote": "the literature reveals a multitude of crossmodal correspondences between, for instance, auditory pitch and a variety of visually-presented dimensions: These include size ... lightness, brightness",
+     "note": "המחקר מאשר שהבדלי גובה צליל נקשרים להבדלי גודל ובהירות. זה תומך בהקבלה בין ניגודיות בסאונד לניגודיות חזותית, אבל לא בודק \"מלא וריק\"",
+     "src": "Spence C. (2025). Augmenting art crossmodally: possibilities and pitfalls. Frontiers in Psychology. גישה פתוחה",
+     "url": "https://doi.org/10.3389/fpsyg.2025.1605110"
+    }
+   },
+   {
+    "concept": "טון / גוון",
+    "sound": "אופי הצליל",
+    "design": "גוון של צבע, וגם הטון הרגשי של החומר",
+    "status": "partly_verified",
+    "check": {
+     "quote": "Multiple crossmodal correspondences documented, though disagreement about the pitch-hue mapping.",
+     "note": "המחקר מוצא קשרים בין צליל לצבע, אבל אין הסכמה איזה גובה צליל מתאים לאיזה גוון. ההקבלה שלך היא מושגית, לא ממצא קבוע",
+     "src": "Spence C. (2025). Augmenting art crossmodally: possibilities and pitfalls. Frontiers in Psychology. גישה פתוחה",
+     "url": "https://doi.org/10.3389/fpsyg.2025.1605110"
+    }
+   },
+   {
+    "concept": "מרקם / טקסטורה",
+    "sound": "שכבות וצפיפות הצליל",
+    "design": "תחושת המשטח, חלק או מחוספס",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "שכבות",
+    "sound": "הנחת צלילים זה על זה לעומק",
+    "design": "הנחת אלמנטים זה על זה לעומק",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "דינמיקה",
+    "sound": "שינויים בעוצמה",
+    "design": "שינויים באנרגיה החזותית",
+    "status": "partly_verified",
+    "check": {
+     "quote": "Basic audiovisual crossmodal correspondences operate between discrete unimodal sensory stimuli, such as, for example, pure tones, color patches, and sounds and lights varying in terms of their intensity (i.e., loudness and brightness).",
+     "note": "המחקר מאשר קשר בין עוצמת צליל לעוצמת אור. \"אנרגיה חזותית\" רחבה יותר מבהירות",
+     "src": "Spence C. (2025). Augmenting art crossmodally: possibilities and pitfalls. Frontiers in Psychology. גישה פתוחה",
+     "url": "https://doi.org/10.3389/fpsyg.2025.1605110"
+    }
+   },
+   {
+    "concept": "רוויה / סטורציה",
+    "sound": "דחיסה והעשרה הרמונית של האות",
+    "design": "עוצמת הצבע, מדהוי לעשיר",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "רעש",
+    "sound": "אות לא רצוי",
+    "design": "עומס חזותי שמסיח מהמסר",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "שקט / חלל שלילי",
+    "sound": "השקט בין הצלילים ככלי",
+    "design": "החלל הריק שנותן לאלמנטים לנשום",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "היררכיה",
+    "sound": "מה קדמי ומה ברקע במיקס",
+    "design": "מה העין רואה קודם ומה אחר כך",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "תהודה",
+    "sound": "חיזוק תדר מסוים; גם \"מהדהד רגשית\"",
+    "design": "אלמנט ש\"מהדהד\" אצל הקהל",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "מודולציה",
+    "sound": "שינוי הדרגתי של פרמטר",
+    "design": "וריאציה מבוקרת בתוך מערכת",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "פילטר",
+    "sound": "הסרת תדרים",
+    "design": "הסרה או עידון של אלמנטים חזותיים",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "קדנס / פרייזינג",
+    "sound": "חלוקת מוזיקה למשפטים",
+    "design": "קצב הקריאה והמעבר בין חלקי תוכן",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   },
+   {
+    "concept": "מעטפת (Attack / Decay) ו־easing",
+    "sound": "איך צליל מתחיל ונגמר",
+    "design": "איך תנועה מאיצה ומאטה",
+    "status": "concept",
+    "check": {
+     "note": "התאמה לפי מושג: אותו מונח משמש בשני התחומים. זו ההגדרה שלך, ולא נמצא מחקר שבודק את ההקבלה הזו ישירות."
+    }
+   }
+  ]
+ },
+ "sound": {
+  "from": "המחקר שלך, \"תרגיל 7 - מקורות\" (שנה ג)",
+  "status": "unverified",
+  "rows": [
+   {
+    "he": "מקצב",
+    "en": "Rhythm",
+    "def_": "ארגון הזמן במוזיקה ובסאונד. חזרות, פעימות, דפוסים ותנועה.",
+    "projects": [],
+    "img": "design/img/s_rhythm.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Metronome_Nikko.jpg",
+    "img_license": "CC BY-SA 3.0",
+    "img_artist": "Vincent Quach (Invincible)",
+    "img_alt": "Metronome Nikko",
+    "status": "verified",
+    "quote": "Rhythm in music is the organization of sounds in time, referring to patterns of duration that occur within a regular underlying pulse or beat.",
+    "src": "Britannica, \"rhythm\"",
+    "url": "https://www.britannica.com/art/rhythm-music"
+   },
+   {
+    "he": "טון",
+    "en": "Tone",
+    "def_": "האופי של הצליל, האם הוא חד, רך, חם או קר.",
+    "projects": [],
+    "img": "design/img/s_tone.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Tuning_Fork_(PSF).png",
+    "img_license": "Public domain",
+    "img_artist": "Pearson Scott Foresman",
+    "img_alt": "Tuning Fork (PSF)",
+    "status": "own_description"
+   },
+   {
+    "he": "גוון צליל",
+    "en": "Timbre",
+    "def_": "מה שמבדיל בין פסנתר לכינור גם כשהם מנגנים אותו תו.",
+    "projects": [],
+    "img": "design/img/s_timbre.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Spectrogram_showing_shared_partials.png",
+    "img_license": "CC BY-SA 3.0",
+    "img_artist": "לא צוין",
+    "img_alt": "Spectrogram showing shared partials",
+    "status": "verified",
+    "quote": "timbre, quality of auditory sensations produced by the tone of a sound wave. The timbre of a sound depends on its wave form, which varies with the number of overtones, or harmonics, that are present",
+    "src": "Britannica, \"timbre\"",
+    "url": "https://www.britannica.com/art/timbre",
+    "src_note": "המקור מסביר למה פסנתר וכינור נשמעים שונה: מספר הצלילים העיליים ועוצמתם"
+   },
+   {
+    "he": "עוצמה",
+    "en": "Amplitude / Loudness",
+    "def_": "החוזק הנתפס של הצליל.",
+    "projects": [],
+    "img": "design/img/s_amplitude.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Waveform_visualization_with_labels@300x.png",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "ItzaGarciaOrdonez",
+    "img_alt": "Waveform visualization with labels@300x",
+    "status": "verified",
+    "quote": "Sound waves are characterized by their loudness (amplitude) measured in decibels (dB), and pitch (frequency) measured in hertz (Hz).",
+    "src": "Britannica, \"sound\", עודכן 23.10.2026",
+    "url": "https://www.britannica.com/science/sound-physics"
+   },
+   {
+    "he": "הדהוד",
+    "en": "Reverberation",
+    "def_": "המשך הצליל לאחר הפקתו.",
+    "projects": [
+     "Alvin Lucier, I Am Sitting in a Room",
+     "Es Devlin, עיצוב במות המשתמש במאפייני הדהוד"
+    ],
+    "img": "design/img/s_reverb.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Simplified_Reverb_Scheme.svg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Skimel",
+    "img_alt": "Simplified Reverb Scheme",
+    "status": "verified",
+    "quote": "Reverberation is the persistence of sound after the original sound source has stopped. This occurs because sound waves reflect off surfaces like walls, floors, and ceilings",
+    "src": "Britannica, \"reverberation\"",
+    "url": "https://www.britannica.com/science/reverberation"
+   },
+   {
+    "he": "תהודה",
+    "en": "Resonance",
+    "def_": "מצב שבו גוף מגביר תדר מסוים.",
+    "projects": [],
+    "img": "design/img/s_resonance.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Helmholtz_resonator.jpg",
+    "img_license": "CC BY-SA 2.5",
+    "img_artist": "לא צוין",
+    "img_alt": "Helmholtz resonator",
+    "status": "verified",
+    "quote": "resonance, in physics, relatively large selective response of an object or a system that vibrates in step or phase, with an externally applied oscillatory force. Resonance was first investigated in acoustical systems such as musical instruments and the human voice.",
+    "src": "Britannica, \"resonance\"",
+    "url": "https://www.britannica.com/science/resonance-vibration"
+   },
+   {
+    "he": "רעש",
+    "en": "Noise",
+    "def_": "צליל לא מסודר או לא צפוי.",
+    "projects": [],
+    "img": "design/img/s_noise.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Noise-white-spectrum-01.png",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Krupsi 1999",
+    "img_alt": "Noise-white-spectrum-01",
+    "status": "partly_verified",
+    "quote": "perceiving sound as noise is considered to be a result of the complex and dynamic process that includes sound, the environment, and humans. ... noise may have positive roles on certain occasions",
+    "src": "Liu F. et al. (2022). On the definition of noise. Humanities & Social Sciences Communications. גישה פתוחה",
+    "url": "https://doi.org/10.1057/s41599-022-01431-x",
+    "src_note": "המקור לא מגדיר רעש כצליל \"לא מסודר\", אלא כצליל שאדם תופס כרעש בהקשר מסוים"
+   },
+   {
+    "he": "שקט",
+    "en": "Silence",
+    "def_": "היעדר יחסי של צליל.",
+    "projects": [],
+    "img": "design/img/s_silence.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:FDA_Bldg_62_-_Anechoic_Chamber_(5160771795).jpg",
+    "img_license": "Public domain",
+    "img_artist": "The U.S. Food and Drug Administration",
+    "img_alt": "FDA Bldg 62 - Anechoic Chamber (5160771795)",
+    "status": "own_description"
+   },
+   {
+    "he": "מרחב צלילי",
+    "en": "Soundscape",
+    "def_": "הסביבה האקוסטית השלמה.",
+    "projects": [],
+    "img": "design/img/s_soundscape.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Nomadic_Soundscapes_by_Jacob_Riley.jpg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Nomadicsoundscapes",
+    "img_alt": "Nomadic Soundscapes by Jacob Riley",
+    "status": "partly_verified",
+    "quote": "Soundscape, defined by the ISO as the ‘acoustic environment as perceived or experienced and/or understood by a person or people, in context’",
+    "src": "Kang J. (2023). Soundscape in city and built environment: current developments and design potentials. City and Built Environment. גישה פתוחה (מצטט את ISO 12913-1)",
+    "url": "https://doi.org/10.1007/s44213-022-00005-6",
+    "src_note": "ההגדרה הרשמית מדגישה את החוויה והתפיסה של האדם, לא רק את הסביבה האקוסטית עצמה"
+   },
+   {
+    "he": "לוקליזציה",
+    "en": "Spatial Audio",
+    "def_": "היכולת לזהות מאיפה מגיע הצליל.",
+    "projects": [
+     "Janet Cardiff, Forty Part Motet",
+     "United Visual Artists"
+    ],
+    "img": "design/img/s_spatial.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Rfel_vsesmer_front.png",
+    "img_license": "CC BY-SA 3.0",
+    "img_artist": "Quentar, Michal Starosta, Tomáš Solár",
+    "img_alt": "Rfel vsesmer front",
+    "status": "verified",
+    "quote": "the relation between the structure of the acoustic signals and the human sound source localization abilities",
+    "src": "Carlini A. et al. (2024). Auditory localization: a comprehensive practical review. Frontiers in Psychology. גישה פתוחה",
+    "url": "https://doi.org/10.3389/fpsyg.2024.1408073"
+   },
+   {
+    "he": "תיווי גרפי",
+    "en": "Graphic Score",
+    "def_": "מוזיקה הכתובה כדימוי חזותי.",
+    "projects": [
+     "Cornelius Cardew, Treatise",
+     "Earle Brown, December 1952",
+     "Cathy Berberian, Stripsody"
+    ],
+    "img": "design/img/s_graphic.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Mahakam_graphic_score_symbols.jpg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Theonugraha",
+    "img_alt": "Mahakam graphic score symbols",
+    "status": "partly_verified",
+    "quote": "musical notation, visual record of heard or imagined musical sound, or a set of visual instructions for performance of music. ... Neumes were graphic signs indicating essentially the rise and fall of the voice.",
+    "src": "Britannica, \"musical notation\"",
+    "url": "https://www.britannica.com/art/musical-notation",
+    "src_note": "המקור מגדיר תיווי מוזיקלי כרשומה חזותית באופן כללי. התיווי הגרפי של המאה ה־20 (Cardew, Brown) לא נבדק כאן"
+   },
+   {
+    "he": "סוניפיקציה",
+    "en": "Sonification",
+    "def_": "המרת נתונים לצליל.",
+    "projects": [],
+    "img": "design/img/s_sonif.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Sonification_of_xy_shape_components_(7217890176).jpg",
+    "img_license": "CC BY 2.0",
+    "img_artist": "P K",
+    "img_alt": "Sonification of xy shape components (7217890176)",
+    "status": "verified",
+    "quote": "Sonification is defined as the use of nonspeech audio to convey information.",
+    "src": "Dubus G. & Bresin R. (2013). A Systematic Review of Mapping Strategies for the Sonification of Physical Quantities. PLoS ONE. גישה פתוחה",
+    "url": "https://doi.org/10.1371/journal.pone.0082491",
+    "src_note": "המאמר מצטט את דו״ח NSF ומעיר שהחלק \"nonspeech\" שנוי במחלוקת"
+   },
+   {
+    "he": "מוזיקה חזותית",
+    "en": "Visual Music",
+    "def_": "יצירת קשר ישיר בין צליל לדימוי.",
+    "projects": [
+     "Oskar Fischinger",
+     "Norman McLaren",
+     "John Whitney, Digital Harmony"
+    ],
+    "img": "design/img/s_visual.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Lissajous_figure_7-5.jpg",
+    "img_license": "CC BY-SA 2.0",
+    "img_artist": "endolith",
+    "img_alt": "Lissajous figure 7-5",
+    "status": "own_description"
+   },
+   {
+    "he": "האזנה עמוקה",
+    "en": "Deep Listening",
+    "def_": "הקשבה כסוג של תרגול ותודעה.",
+    "projects": [
+     "Pauline Oliveros, Deep Listening Project",
+     "Brandon LaBelle, Acoustic Territories"
+    ],
+    "img": "design/img/s_deep.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Pauline_Oliveros_-_Sonic_Acts_2012_-_6931630363.jpg",
+    "img_license": "CC BY-SA 2.0",
+    "img_artist": "Pinar Temiz",
+    "img_alt": "Pauline Oliveros - Sonic Acts 2012 - 6931630363",
+    "status": "verified",
+    "quote": "Pauline Oliveros (1932-2016) was an American composer and performer known for her concept of \"deep listening,\" a unique, meditative, improvisatory approach to music.",
+    "src": "Britannica, \"Pauline Oliveros\"",
+    "url": "https://www.britannica.com/biography/Pauline-Oliveros"
+   },
+   {
+    "he": "תדר",
+    "en": "Frequency",
+    "def_": "מספר התנודות בשנייה (Hz).",
+    "projects": [
+     "Carsten Nicolai, unidisplay"
+    ],
+    "img": "design/img/s_freq.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Sum_and_difference_of_frequencies_of_sine_waves_2_and_3.png",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Hyacinth",
+    "img_alt": "Sum and difference of frequencies of sine waves 2 and 3",
+    "status": "verified",
+    "quote": "Sound waves are characterized by their loudness (amplitude) measured in decibels (dB), and pitch (frequency) measured in hertz (Hz).",
+    "src": "Britannica, \"sound\", עודכן 23.10.2026",
+    "url": "https://www.britannica.com/science/sound-physics"
+   }
+  ]
+ },
+ "gestalt": {
+  "source": {
+   "src": "Wagemans J. et al. (2012). A Century of Gestalt Psychology in Visual Perception I. Perceptual Grouping and Figure-Ground Organization. Psychological Bulletin 138(6):1172–1217. גישה פתוחה (PMC)",
+   "url": "https://doi.org/10.1037/a0029333"
+  },
+  "rows": [
+   {
+    "he": "קרבה",
+    "en": "Proximity",
+    "def_": "אלמנטים קרובים זה לזה נתפסים כקבוצה.",
+    "quote": "the closer ones grouped together strongly into pairs (Figure 1B). This factor of relative distance, which Wertheimer called proximity, was the first of his famous laws",
+    "img": "design/img/g_proximity.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Gestalt_proximity.svg",
+    "img_license": "Public domain",
+    "img_artist": "Kasufcgslfguhvsne",
+    "img_alt": "Gestalt proximity"
+   },
+   {
+    "he": "דמיון",
+    "en": "Similarity",
+    "def_": "אלמנטים דומים בצבע, בגודל או בכיוון נתפסים כקבוצה.",
+    "quote": "all else being equal, the most similar elements (in color, size, and orientation for these examples) tend to be grouped together.",
+    "img": "design/img/g_similarity.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Gestalt_similarity.svg",
+    "img_license": "Public domain",
+    "img_artist": "Kasufcgslfguhvsne",
+    "img_alt": "Gestalt similarity"
+   },
+   {
+    "he": "גורל משותף",
+    "en": "Common fate",
+    "def_": "אלמנטים שנעים באותו אופן נתפסים כקבוצה.",
+    "quote": "all else being equal, elements that move in the same way tend to be grouped together.",
+    "img": "design/img/g_commonfate.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Law_of_common_fate_gestalt_hariadhi.svg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Hariadhi",
+    "img_alt": "Law of common fate gestalt hariadhi"
+   },
+   {
+    "he": "סגירות",
+    "en": "Closure",
+    "def_": "אלמנטים שיוצרים צורה סגורה נתפסים כקבוצה.",
+    "quote": "all else being equal, elements that form a closed figure tend to be grouped together.",
+    "img": "design/img/g_closure.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Gestalt_closure.svg",
+    "img_license": "Public domain",
+    "img_artist": "Kasufcgslfguhvsne",
+    "img_alt": "Gestalt closure"
+   },
+   {
+    "he": "המשכיות טובה, סימטריה, מקביליות",
+    "en": "Good continuation, Symmetry, Parallelism",
+    "def_": "גורמים שמשפיעים על קיבוץ של קווים ועקומות.",
+    "quote": "Further factors influencing perceptual grouping of more complex elements, such as lines and curves, include symmetry (Figure 1G), parallelism (Figure 1H), and continuity or good continuation (Figure 1I).",
+    "img": "design/img/g_continuity.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Law_of_continuity_gestalt_svg_hariadhi.svg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Hariadhi",
+    "img_alt": "Law of continuity gestalt svg hariadhi"
+   },
+   {
+    "he": "עקרונות חדשים יותר",
+    "en": "Synchrony, Common region, Connectedness",
+    "def_": "עקרונות קיבוץ שנוספו אחרי העקרונות הקלאסיים.",
+    "quote": "both classical (e.g., proximity, similarity, common fate, good continuation, closure, symmetry, parallelism) and new (e.g., synchrony, common region, element and uniform connectedness)",
+    "img": "design/img/g_new.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:LawofcommonRegion.jpg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "BE12M",
+    "img_alt": "LawofcommonRegion"
+   }
+  ]
+ },
+ "elements": {
+  "source": {
+   "src": "J. Paul Getty Museum, Education, \"Understanding Formal Analysis: Elements of Art\". אוסף מוזיאוני (חומר הדרכה של מוזיאון)",
+   "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis.html",
+   "type": "museum"
+  },
+  "intro_quote": "The elements of art are components or parts of a work of art that can be isolated and defined. They are the building blocks used to create a work of art.",
+  "rows": [
+   {
+    "he": "קו",
+    "en": "Line",
+    "def_": "מסלול מזוהה שנוצר מנקודה שנעה במרחב. חד־ממדי, ויכול להשתנות ברוחב, בכיוון ובאורך.",
+    "quote": "A line is an identifiable path created by a point moving in space. It is one-dimensional and can vary in width, direction, and length.",
+    "img": "design/img/e_line.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Claude-Joseph_Vernet_-_A_Calm_at_a_Mediterranean_Port_-_Google_Art_Project.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Joseph Vernet",
+    "img_alt": "Claude-Joseph Vernet - A Calm at a Mediterranean Port - Google Art Project"
+   },
+   {
+    "he": "צורה ונפח",
+    "en": "Shape and form",
+    "def_": "צורה היא דו־ממדית (גובה ורוחב) ובדרך כלל מוגדרת בקווים. נפח הוא תלת־ממדי, עם עומק.",
+    "quote": "Shapes have two dimensions–height and width–and are usually defined by lines. Forms exist in three dimensions, with height, width, and depth.",
+    "img": "design/img/e_shape.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Platonic_Solids_Stereo_3_-_Octahedron.gif",
+    "img_license": "CC BY-SA 3.0",
+    "img_artist": "JovanCormac",
+    "img_alt": "Platonic Solids Stereo 3 - Octahedron"
+   },
+   {
+    "he": "חלל",
+    "en": "Space",
+    "def_": "תחושה של עומק בעבודה, או השימוש באזור שבתוך מישור התמונה. האזור סביב האובייקטים העיקריים נקרא חלל שלילי.",
+    "quote": "Space in a work of art refers to a feeling of depth or three dimensions. It can also refer to the artist's use of the area within the picture plane.",
+    "img": "design/img/e_space.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Interieur_van_de_Sint-Bavokerk_in_Haarlem_Rijksmuseum_SK-A-359.jpeg",
+    "img_license": "Public domain",
+    "img_artist": "Pieter Jansz. Saenredam",
+    "img_alt": "Interieur van de Sint-Bavokerk in Haarlem Rijksmuseum SK-A-359"
+   },
+   {
+    "he": "צבע",
+    "en": "Color",
+    "def_": "אור שמוחזר מאובייקטים. לצבע שלושה מאפיינים: גוון, ערך (בהירות) ועוצמה.",
+    "quote": "Color has three main characteristics: hue (red, green, blue, etc.), value (how light or dark it is), and intensity (how bright or dull it is).",
+    "img": "design/img/e_color.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Twenty_hues_of_the_Munsell_color_system_at_maximum_chroma.png",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "8-leaf clover",
+    "img_alt": "Twenty hues of the Munsell color system at maximum chroma"
+   },
+   {
+    "he": "מרקם",
+    "en": "Texture",
+    "def_": "איכות פני השטח שאנחנו חשים במגע. בעבודה דו־ממדית אפשר להעביר מרקם באופן חזותי.",
+    "quote": "The surface quality of an object that we sense through touch. All objects have a physical texture. Artists can also convey texture visually in two dimensions.",
+    "img": "design/img/e_texture.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Greek_Wreath_-_Getty_Villa_Collection.jpg",
+    "img_license": "CC BY-SA 2.0",
+    "img_artist": "Dave & Margie Hill / Kleerup",
+    "img_alt": "Greek Wreath - Getty Villa Collection"
+   }
+  ]
+ },
+ "principles": {
+  "source": {
+   "src": "J. Paul Getty Museum, Education, \"Understanding Formal Analysis: Principles of Design\". אוסף מוזיאוני (חומר הדרכה של מוזיאון)",
+   "url": "https://www.getty.edu/education/teachers/building_lessons/formal_analysis2.html",
+   "type": "museum"
+  },
+  "intro_quote": "The principles of design describe the ways that artists use the elements of art in a work of art.",
+  "note": "Getty מפרט תשעה עקרונות: שלושה בעמוד האינטרנט ושישה נוספים בדף העבודה (PDF). ניגודיות מופיעה אצל Getty כחלק מההגדרה של הדגשה. היררכיה לא מופיעה.",
+  "rows": [
+   {
+    "he": "איזון",
+    "en": "Balance",
+    "def_": "חלוקת המשקל החזותי של אובייקטים, צבעים, מרקמים וחלל.",
+    "quote": "Balance is the distribution of the visual weight of objects, colors, textures, and space.",
+    "img": "design/img/p_balance.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Piet Mondrian",
+    "img_alt": "Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow"
+   },
+   {
+    "he": "הדגשה",
+    "en": "Emphasis",
+    "def_": "החלק בעיצוב שתופס את תשומת הלב. בדרך כלל אזור אחד בולט בזכות ניגוד לאזורים אחרים.",
+    "quote": "Emphasis is the part of the design that catches the viewer's attention. Usually the artist will make one area stand out by contrasting it with other areas.",
+    "img": "design/img/p_emphasis.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Calling-of-st-matthew.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Caravaggio",
+    "img_alt": "Calling-of-st-matthew"
+   },
+   {
+    "he": "תנועה",
+    "en": "Movement",
+    "def_": "המסלול שהעין עוברת ביצירה, לעיתים קרובות אל אזורי מוקד, לאורך קווים, קצוות, צורות וצבע.",
+    "quote": "Movement is the path the viewer's eye takes through the work of art, often to focal areas. Such movement can be directed along lines, edges, shape, and color within the work of art.",
+    "img": "design/img/p_movement.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Katsushika Hokusai",
+    "img_alt": "Tsunami by hokusai 19th century"
+   },
+   {
+    "he": "דוגמה (פטרן)",
+    "en": "Pattern",
+    "def_": "חזרה על אובייקט או סמל לאורך כל העבודה.",
+    "quote": "Pattern is the repeating of an object or symbol all over the work of art.",
+    "img_alt": "מזרקת זליג׳ במסגד חסן, רבאט",
+    "img_note": "התמונה היא דוגמה שבחרתי, לא הדוגמה של Getty: מזרקת זליג׳ במסגד חסן, רבאט",
+    "src": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011). אוסף מוזיאוני",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+    "img": "design/img/pr_pattern.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Hassan_Mosque,_Rabat_-_central_zellij_fountain.jpg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Aemazy"
+   },
+   {
+    "he": "חזרה",
+    "en": "Repetition",
+    "def_": "חזרה פועלת יחד עם הדוגמה כדי שהעבודה תיראה פעילה, ויוצרת אחדות.",
+    "quote": "Repetition works with pattern to make the work of art seem active. The repetition of elements of design creates unity within the work of art.",
+    "img_alt": "פסיפס במסגד הכחול, מזאר־א־שריף",
+    "img_note": "התמונה היא דוגמה שבחרתי, לא הדוגמה של Getty: פסיפס במסגד הכחול, מזאר־א־שריף",
+    "src": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011). אוסף מוזיאוני",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+    "img": "design/img/pr_repetition.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Mosaic,_Shrine_of_Hazrat_Ali_or_The_blue_mosque.jpg",
+    "img_license": "CC BY 2.0",
+    "img_artist": "Michal Hvorecky from Slovak Republic"
+   },
+   {
+    "he": "פרופורציה",
+    "en": "Proportion",
+    "def_": "תחושת אחדות שנוצרת כשכל החלקים (גודל, כמות, מספר) מתאימים זה לזה.",
+    "quote": "Proportion is the feeling of unity created when all parts (sizes, amounts, or number) relate well with each other.",
+    "img_alt": "האדם הוויטרובי, לאונרדו דה וינצ׳י",
+    "img_note": "התמונה היא דוגמה שבחרתי, לא הדוגמה של Getty: האדם הוויטרובי, לאונרדו דה וינצ׳י",
+    "src": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011). אוסף מוזיאוני",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+    "img": "design/img/pr_proportion.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Leonardo da Vinci"
+   },
+   {
+    "he": "ריתמוס",
+    "en": "Rhythm",
+    "def_": "נוצר כשמשתמשים שוב ושוב ביסוד אחד או יותר כדי ליצור תחושת תנועה מאורגנת. לפי Getty, ריתמוס יוצר מצב רוח כמו מוזיקה או ריקוד.",
+    "quote": "Rhythm is created when one or more elements of design are used repeatedly to create a feeling of organized movement. Rhythm creates a mood like music or dancing.",
+    "img_alt": "פריז הפרשים מהפרתנון, המוזיאון הבריטי",
+    "img_note": "התמונה היא דוגמה שבחרתי, לא הדוגמה של Getty: פריז הפרשים מהפרתנון, המוזיאון הבריטי",
+    "src": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011). אוסף מוזיאוני",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+    "img": "design/img/pr_rhythm.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Cavalcade_frieze_Parthenon_BM.jpg",
+    "img_license": "CC BY-SA 2.0",
+    "img_artist": "Claire H.",
+    "music_link": "נקודת מפגש עם מוזיקה: Getty משווה ריתמוס חזותי למוזיקה ולריקוד"
+   },
+   {
+    "he": "מגוון",
+    "en": "Variety",
+    "def_": "שימוש בכמה יסודות עיצוב כדי להחזיק את תשומת הלב ולהוביל את העין בעבודה.",
+    "quote": "Variety is the use of several elements of design to hold the viewer’s attention and to guide the viewer’s eye through and around the work of art.",
+    "img_alt": "קנדינסקי, קומפוזיציה 8, 1923",
+    "img_note": "התמונה היא דוגמה שבחרתי, לא הדוגמה של Getty: קנדינסקי, קומפוזיציה 8, 1923",
+    "src": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011). אוסף מוזיאוני",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+    "img": "design/img/pr_variety.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8,_1923.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Wassily Kandinsky"
+   },
+   {
+    "he": "אחדות",
+    "en": "Unity",
+    "def_": "תחושת הרמוניה בין כל חלקי העבודה, שיוצרת תחושת שלמות.",
+    "quote": "Unity is the feeling of harmony between all parts of the work of art, which creates a sense of completeness.",
+    "img_alt": "סרה, יום ראשון על האי לה גראנד ז׳אט, 1884",
+    "img_note": "התמונה היא דוגמה שבחרתי, לא הדוגמה של Getty: סרה, יום ראשון על האי לה גראנד ז׳אט, 1884",
+    "src": "J. Paul Getty Museum, \"Understanding Formal Analysis: Principles of Design\" (PDF, 2011). אוסף מוזיאוני",
+    "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf",
+    "img": "design/img/pr_unity.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Georges Seurat"
+   }
+  ]
+ },
+ "movements": {
+  "rows": [
+   {
+    "id": "mv-rococo",
+    "he": "רוקוקו",
+    "en": "Rococo",
+    "period": "תחילת המאה ה־18, פריז",
+    "def_": "סגנון של עיצוב פנים, ציור, אדריכלות ופיסול שנולד בפריז בתחילת המאה ה־18. מאופיין בקלילות, באלגנטיות ובשימוש שופע בצורות טבע מתעקלות בעיטור.",
+    "quote": "Rococo is a style of interior design, painting, architecture, and sculpture that originated in Paris in the early 18th century. Rococo is characterized by lightness, elegance, and an exuberant use of curving natural forms in ornamentation.",
+    "url": "https://www.britannica.com/art/Rococo",
+    "src": "Britannica, Rococo",
+    "img": "design/img/her_rococo.webp",
+    "img_alt": "כיסא רוקוקו איטלקי מהמאה ה־18, עץ מוזהב",
+    "img_page": "",
+    "own_items": [
+     {
+      "t": "כיסא רוקוקו איטלקי מהמאה ה-18 עם פרטים מורכבים מעץ מוזהב.",
+      "ev": "pre",
+      "note": "תיאור של כיסא מסוים. לא מצאתי את מקור התמונה בתרגיל"
+     },
+     {
+      "t": "מסגרת משוחזרת גילופים החושפת את ההיסטוריה המקורית של היצירה.",
+      "ev": "pre",
+      "note": ""
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 2",
+    "own_key": "her_history",
+    "img_o": "int",
+    "img_src": "מתוך תרגיל 2 שלך. המקור לא מצוין בשקופית, רישיון לא ידוע",
+    "imgs": [
+     {
+      "img": "design/img/mv_rococo.webp",
+      "alt": "כורסה צרפתית בסגנון רוקוקו, לואי דלנואה, בערך 1765",
+      "page": "https://www.metmuseum.org/art/collection/search/189344",
+      "license": "Public domain (CC0)",
+      "artist": "Louis Delanois, The Met",
+      "mine": true
+     }
+    ],
+    "objs": [
+     {
+      "he": "אגרטל פמוטים עם ראשי פילים",
+      "title": "Elephant Candelabrum Vase (Vase à Tête d'Eléphant)",
+      "maker": "Sèvres Porcelain Manufactory (French, founded 1740)",
+      "date": "1757–58",
+      "img": "design/img/aic_108575.webp",
+      "url": "https://www.artic.edu/artworks/108575",
+      "acc": "108575",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Rococo",
+      "ev": "est"
+     },
+     {
+      "he": "קערת מרק בצורת ארנב",
+      "title": "Tureen in the form of a Rabbit",
+      "maker": "Chelsea Porcelain Factory (c. 1744–84)",
+      "date": "1755–56",
+      "img": "design/img/aic_71154.webp",
+      "url": "https://www.artic.edu/artworks/71154",
+      "acc": "71154",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Rococo",
+      "ev": "est"
+     },
+     {
+      "he": "כורסה",
+      "title": "Armchair",
+      "maker": "Thomas Chippendale",
+      "date": "1768",
+      "img": "design/img/aic_234450.webp",
+      "url": "https://www.artic.edu/artworks/234450",
+      "acc": "234450",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Rococo",
+      "ev": "est"
+     },
+     {
+      "he": "דלת",
+      "title": "Door",
+      "maker": "Venice, Italy",
+      "date": "c. 1750",
+      "img": "design/img/aic_79763.webp",
+      "url": "https://www.artic.edu/artworks/79763",
+      "acc": "79763",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Rococo",
+      "ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-industrial",
+    "he": "המהפכה התעשייתית",
+    "en": "Industrial Revolution",
+    "period": "אמצע המאה ה־18 עד תחילת המאה ה־20",
+    "def_": "היסטוריונים מחלקים אותה לשניים. הראשונה, מאמצע המאה ה־18 עד בערך 1830, בעיקר בבריטניה. השנייה, מאמצע המאה ה־19 עד תחילת המאה ה־20, בבריטניה, ביבשת אירופה, בצפון אמריקה וביפן.",
+    "quote": "What is called the first Industrial Revolution lasted from the mid-18th century to about 1830 and was mostly confined to Britain. The second Industrial Revolution lasted from the mid-19th century until the early 20th century and took place in Britain, continental Europe, North America, and Japan.",
+    "url": "https://www.britannica.com/event/Industrial-Revolution",
+    "src": "Britannica, Industrial Revolution",
+    "examples": [
+     "ג׳יימס וואט (1736–1819), מנוע הקיטור המודרני, 1774",
+     "ג׳ורג׳ סטיבנסון (1781–1848), \"אבי מסילות הברזל\"",
+     "ריצ׳רד ארקרייט (1733–1792), מסגרת המים לטוויית כותנה",
+     "כיסא מס׳ 14 של מיכאל תונט, 1859: שישה חלקי עץ, עשרה ברגים ושני אומים, נשלח בחלקים"
+    ],
+    "imgs": [
+     {
+      "img": "design/img/mv_watt.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] מנוע קיטור של וואט, מוצג במוזיאון",
+      "page": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Nicolás Pérez"
+     }
+    ],
+    "img": "design/img/mv_thonet.webp",
+    "img_alt": "כיסא מס׳ 14 של תונט",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Michael_Thonet_14.jpg",
+    "img_license": "CC BY-SA 3.0",
+    "img_artist": "Holger.Ellgaard",
+    "own_items": [
+     {
+      "t": "המהפכה תעשייתית היא תהליך איטי והדרגתי של מעבר משיטת ייצור ידנית לשיטת ייצור ממוכנת שהחלה בסוף המאה ה-18,באנגליה, ובמהלך המאה ה-19 התפשטה למדינות נוספות.",
+      "ev": "pre",
+      "note": "Britannica: התחילה באמצע המאה ה־18, לא בסוף"
+     },
+     {
+      "t": "תחילתו של תהליך התיעוש בשימוש בקיטור כמקור אנרגיה להנעת מנועים בתעשייה ובתחבורה, אך השפעתו חוללה שינויים מהפכניים בכל תחומי החיים.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 2",
+    "own_key": "her_history",
+    "objs": []
+   },
+   {
+    "id": "mv-arts-crafts",
+    "he": "תנועת האמנויות והאומנויות",
+    "en": "Arts and Crafts movement",
+    "period": "המחצית השנייה של המאה ה־19, אנגליה",
+    "def_": "תנועה אסתטית אנגלית מהמחצית השנייה של המאה ה־19, שסימנה את תחילתה של הערכה חדשה לאמנויות הדקורטיביות ברחבי אירופה.",
+    "quote": "Arts and Crafts movement, English aesthetic movement of the second half of the 19th century that represented the beginning of a new appreciation of the decorative arts throughout Europe.",
+    "url": "https://www.britannica.com/event/Arts-and-Crafts-movement",
+    "src": "Britannica, Arts and Crafts movement",
+    "quote2": "The birth of the Arts and Crafts movement in Britain in the late 19th century marked the beginning of a change in the value society placed on how things were made. This was a reaction to not only the damaging effects of industrialisation but also the relatively low status of the decorative arts. Arts and Crafts reformed the design and manufacture of everything from buildings to jewellery.",
+    "url2": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction",
+    "src2": "V&A, Arts and Crafts: an introduction",
+    "examples": [
+     "ג׳ון ראסקין",
+     "ויליאם מוריס",
+     "Kelmscott Chaucer",
+     "כיסא מוריס (Morris chair)",
+     "גוסטב סטיקלי"
+    ],
+    "imgs": [
+     {
+      "img": "design/img/her_morris.webp",
+      "alt": "כיסא מוריס",
+      "o": "int",
+      "src": "מתוך תיקיית תרגיל 3 שלך. המקורות שציינת לכיסא",
+      "page": "https://artsandcraftshomes.com/interiors/evolution-of-the-morris-chair"
+     },
+     {
+      "img": "design/img/mv_kelmscott.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] Works of Geoffrey Chaucer, הוצאת Kelmscott",
+      "page": "https://commons.wikimedia.org/wiki/File:Houghton_Typ_805K.96.275_-_Works_of_Geoffrey_Chaucer,_1896_-_pg._483.jpg",
+      "license": "Public domain",
+      "artist": "Edward Coley Burne-Jones"
+     }
+    ],
+    "img": "design/img/mv_stickley.webp",
+    "img_alt": "כיסא עם משענת מתכווננת מס׳ 2342, גוסטב סטיקלי, 1900–1901",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Adjustable-Back_Chair_No._2342,_Gustav_Stickley,_1900-1904_-_IMG_1632.JPG",
+    "img_license": "Public domain",
+    "img_artist": "Furniture created by Gustav Stickley; I took this photograph.",
+    "own_items": [
+     {
+      "t": "Arts and Crafts הינה תנועה שקמה במחצית השנייה של המאה ה-19 באנגליה והתפשטה באירופה, באמריקה וביפן.",
+      "ev": "pre",
+      "note": "אנגליה והמאה ה־19 נתמכים. ההתפשטות לאמריקה וליפן לא נמצאה במקורות שנבדקו"
+     },
+     {
+      "t": "התנועה ייצגה תחילתו של שינוי בערך שנתנה החברה ביחס לאופן יצירה של מוצרים.",
+      "ev": "est",
+      "note": "V&A"
+     },
+     {
+      "t": "זו הייתה תגובה לא רק להשפעות המזיקות של התיעוש, אלא גם למעמד הנמוך יחסית של האומנויות הדקורטיביות.",
+      "ev": "est",
+      "note": "V&A"
+     },
+     {
+      "t": "Arts and Crafts  שיפרו את העיצוב והייצור של כל דבר, החל מבניינים ועד תכשיטים.",
+      "ev": "est",
+      "note": "V&A"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 3",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "בד מודפס \"גנב התותים\"",
+      "title": "Strawberry Thief",
+      "maker": "Designed by William Morris (English, 1834–1896) ",
+      "date": "Design 1883, made 1883–1917",
+      "img": "design/img/aic_149052.webp",
+      "url": "https://www.artic.edu/artworks/149052",
+      "acc": "149052",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Arts and Crafts Movement",
+      "ev": "est"
+     },
+     {
+      "he": "פסנתר \"מנקסמן\"",
+      "title": "Manxman Piano",
+      "maker": "Designed by Mackay Hugh Baillie Scott",
+      "date": "1897",
+      "img": "design/img/aic_103943.webp",
+      "url": "https://www.artic.edu/artworks/103943",
+      "acc": "103943",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Arts and Crafts Movement",
+      "ev": "est"
+     },
+     {
+      "he": "קנקן",
+      "title": "Decanter",
+      "maker": "Designed by Charles Robert Ashbee",
+      "date": "1901",
+      "img": "design/img/aic_149709.webp",
+      "url": "https://www.artic.edu/artworks/149709",
+      "acc": "149709",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Arts and Crafts Movement",
+      "ev": "est"
+     },
+     {
+      "he": "כיסא נדנדה",
+      "title": "Rocking Chair",
+      "maker": "Harvey Ellis",
+      "date": "1903",
+      "img": "design/img/aic_44893.webp",
+      "url": "https://www.artic.edu/artworks/44893",
+      "acc": "44893",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Arts and Crafts Movement",
+      "ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-nouveau",
+    "he": "אר נובו",
+    "en": "Art Nouveau",
+    "period": "שיא בערך 1890–1910, אירופה וארה״ב",
+    "def_": "סגנון שהגיע לשיאו בערך בשנים 1890–1910 באירופה ובארצות הברית. מאופיין בקווים אורגניים ארוכים וזורמים, באדריכלות, בעיצוב פנים, בתכשיטים, בזכוכית, בכרזות ובאיורים.",
+    "quote": "Art Nouveau is an art style that peaked from about 1890 to 1910 in Europe and the United States. ... It is characterized by long, flowing organic lines and was often employed in architecture, interior design, jewelry, and glass design, as well as posters and illustrations.",
+    "url": "https://www.britannica.com/art/Art-Nouveau",
+    "src": "Britannica, Art Nouveau",
+    "examples": [
+     "הקטור גימאר, כניסה למטרו בפריז, 1900–1901",
+     "אלפונס מושה, כרזה ל־Job, נייר לגלגול סיגריות, 1897",
+     "אמיל גאלה",
+     "לואיס קומפורט טיפאני",
+     "אנטוני גאודי"
+    ],
+    "imgs": [
+     {
+      "img": "design/img/mv_mucha.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] אלפונס מושה, Job",
+      "page": "https://commons.wikimedia.org/wiki/File:Alphonse_Mucha_-_Job_Cigarettes_1.jpg",
+      "license": "Public domain",
+      "artist": "Alphonse Mucha"
+     }
+    ],
+    "img": "design/img/mv_guimard.webp",
+    "img_alt": "כניסת מטרו אבס בפריז, הקטור גימאר",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Paris_(75018)_M%C3%A9tro_Abbesses_%C3%89dicule_Guimard.jpg",
+    "img_license": "CC BY 2.0",
+    "img_artist": "Alexander Baranov from Montpellier, France",
+    "own_items": [
+     {
+      "t": "Art Nouveau שֵׁם עֶצֶם סגנון של אמנות משובחת ויישומית שקיים בסוף המאה ה-19 ותחילת המאה ה-20, המאופיין בעיקר במוטיבים עקומים שמקורם לעתים קרובות בצורות טבעיות.",
+      "ev": "est",
+      "note": ""
+     },
+     {
+      "t": "סגנון אמנות ואדריכלות של שנות ה-90, המאופיין בקווי מתאר מתפתלים וצורות טבעיות מסוגננות, כגון פרחים ועלים.",
+      "ev": "est",
+      "note": ""
+     },
+     {
+      "t": "מקור השם ארט נובו בצרפתית, משמעותו: אמנות חדשה זרם באמנות שהתפתח באירופה ובארצות הברית במחצית השנייה של המאה ה⁻19.",
+      "ev": "pre",
+      "note": "פירוש השם ו\"המחצית השנייה של המאה ה־19\" לא נבדקו"
+     },
+     {
+      "t": "סובב סביב המוטיבים של אלמנטים מהחי והצומח, עם גוף האישה.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 4",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "שולחן",
+      "title": "Table",
+      "maker": "Designed by Charles Rennie Mackintosh",
+      "date": "1902",
+      "img": "design/img/aic_109927.webp",
+      "url": "https://www.artic.edu/artworks/109927",
+      "acc": "109927",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Art Nouveau",
+      "ev": "est"
+     },
+     {
+      "he": "לוח בד \"אישה עם חיננית\"",
+      "title": "Panel Entitled \"Femme à marguerite\" (Woman with Daisy)",
+      "maker": "Designed by Alphonse Marie Mucha",
+      "date": "c. 1898/1900",
+      "img": "design/img/aic_182672.webp",
+      "url": "https://www.artic.edu/artworks/182672",
+      "acc": "182672",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Art Nouveau",
+      "ev": "est"
+     },
+     {
+      "he": "כד מזיגה",
+      "title": "Ewer",
+      "maker": "Manufactured by Phoenix Ware",
+      "date": "c. 1900",
+      "img": "design/img/aic_216343.webp",
+      "url": "https://www.artic.edu/artworks/216343",
+      "acc": "216343",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Art Nouveau",
+      "ev": "est"
+     },
+     {
+      "he": "אגרטל",
+      "title": "Vase",
+      "maker": "Manufactured by Minton",
+      "date": "c. 1900",
+      "img": "design/img/aic_216341.webp",
+      "url": "https://www.artic.edu/artworks/216341",
+      "acc": "216341",
+      "mus": "Art Institute of Chicago",
+      "lic": "CC0",
+      "sty": "Art Nouveau",
+      "ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-modernism",
+    "he": "מודרניזם",
+    "en": "Modernism",
+    "period": "סוף המאה ה־19 עד אמצע המאה ה־20",
+    "def_": "שבירה מהעבר וחיפוש אחר צורות ביטוי חדשות, בספרות, באמנות, באדריכלות, בריקוד ובמוזיקה. תקופה של ניסויים מסוף המאה ה־19 עד אמצע המאה ה־20, במיוחד אחרי מלחמת העולם הראשונה.",
+    "quote": "In literature, visual art, architecture, dance, and music, Modernism was a break with the past and the concurrent search for new forms of expression. Modernism fostered a period of experimentation in the arts from the late 19th to the mid-20th century, particularly in the years following World War I.",
+    "url": "https://www.britannica.com/art/Modernism-art",
+    "src": "Britannica, Modernism",
+    "examples": [
+     "Edward McKnight Kauffer, רישום, 1934 (V&A)"
+    ],
+    "img": "design/img/mv_savoye.webp",
+    "img_alt": "וילה סבואה, לה קורבוזיה, פואסי",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Villa_Savoye_(8237925975).jpg",
+    "img_license": "CC BY-SA 2.0",
+    "img_artist": "jeanbaptisteparis from Cambridge, MA, USA",
+    "own_items": [
+     {
+      "t": "בתקופה זו נעשו ניסויים באומנויות מסוף המאה ה-19 עד אמצע המאה ה-20, במיוחד בשנים שלאחר מלחמת העולם הראשונה.",
+      "ev": "est",
+      "note": ""
+     },
+     {
+      "t": "בבסיסה עמדה אמונה שניתן לרפא את המצב האנושי על ידי גישות חדשות לאמנות ועיצוב, תוך התמקדות באלמנטים הבסיסיים ביותר של חיי היומיום – דיור וריהוט, מוצרי בית ובגדים.",
+      "ev": "pre",
+      "note": "מתוך V&A, לא נבדק"
+     },
+     {
+      "t": "בעידן המאופיין בתיעוש, קפיטליזם, שינוי חברתי מהיר והתקדמות במדע ובמדעי החברה, המודרניסטים חשו ניכור הולך וגובר שאינו תואם את המוסר, האופטימיות והמוסכמה החברתית הקיימת.",
+      "ev": "pre",
+      "note": "Britannica מזכיר תגובה לתיעוש ולעיור, לא את שאר הפרטים"
+     },
+     {
+      "t": "רעיונות חדשים בפסיכולוגיה, בפילוסופיה ובתיאוריה הפוליטית הציתו חיפוש אחר דרכי ביטוי חדשות.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 5",
+    "own_key": "her_history",
+    "img_mine": true,
+    "objs": []
+   },
+   {
+    "id": "mv-destijl",
+    "he": "דה סטייל",
+    "en": "De Stijl",
+    "period": "1917, הולנד",
+    "def_": "קבוצת אמנים הולנדים מאמסטרדם, 1917, ובהם מונדריאן, ואן דוסבורג והוסאר. עבדו בסגנון מופשט וחיפשו חוקים של שיווי משקל והרמוניה שחלים גם על אמנות וגם על החיים.",
+    "quote": "De Stijl, group of Dutch artists in Amsterdam in 1917, including the painters Piet Mondrian, Theo van Doesburg, and Vilmos Huszár ... Its members, working in an abstract style, were seeking laws of equilibrium and harmony applicable both to art and to life.",
+    "url": "https://www.britannica.com/topic/De-Stijl-art",
+    "src": "Britannica, De Stijl",
+    "quote2": "A term describing the abstraction pioneered by the Dutch journal De Stijl (The Style), founded in 1917 by the painter and architect Theo van Doesburg. This international group of artists working in all mediums gave up naturalistic representation in favor of a stripped-down style mostly made up of straight lines, rectangular planes, and primary colors.",
+    "url2": "https://www.moma.org/collection/terms/de-stijl",
+    "src2": "MoMA, Art terms: de Stijl",
+    "examples": [
+     "פיט מונדריאן",
+     "תיאו ואן דוסבורג",
+     "וילמוש הוסאר, שער כתב העת De Stijl, 1917",
+     "גריט ריטוולד, בית שרדר באוטרכט",
+     "גריט ריטוולד, הכיסא האדום־כחול"
+    ],
+    "homage": "בשנת 2000, להקת הגראז׳־רוק The White Stripes הוציאה אלבום שהיה מחווה לסגנון העיצוב הזה ובאופן מתאים קראו לו דה־סטיל. כשמסתכלים על עטיפת האלבום, אנו רואים את אותם קווי דמיון: זוויות ישרות, ריבועים ומלבנים, צבעים ראשוניים וניטרליים וחלל לבן.",
+    "homage_check": {
+     "url": "https://www.britannica.com/topic/White-Stripes",
+     "src": "Britannica, The White Stripes",
+     "quote": "the duo’s self-titled debut album was released in 1999. It was followed the next year by De Stijl.",
+     "note": "נבדק רק שם האלבום, הלהקה והשנה 2000. הדמיון החזותי הוא הפרשנות שלך"
+    },
+    "music_link": "נקודת מפגש עם מוזיקה: אלבום של The White Stripes",
+    "music_href": "#music/rock",
+    "music_href_label": "לרוק בדף המוזיקה",
+    "imgs": [
+     {
+      "img": "design/img/her_redblue.webp",
+      "alt": "הכיסא האדום־כחול, גריט ריטוולד",
+      "o": "int",
+      "src": "מתוך תרגיל 6 שלך. המקור שציינת: MoMA",
+      "page": "https://www.moma.org/collection/works/4044"
+     },
+     {
+      "img": "design/img/mv_schroder.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] בית ריטוולד־שרדר, אוטרכט",
+      "page": "https://commons.wikimedia.org/wiki/File:Rietveld-SchroderhuisUtrechttheNetherlands.jpg",
+      "license": "Public domain",
+      "artist": "Rietveld-Schröderhuis.jpg: User:Luctor\nderivative work: Massimo Catarinella (tal"
+     }
+    ],
+    "img": "design/img/mv_mondrian.webp",
+    "img_alt": "פיט מונדריאן, קומפוזיציה II באדום, כחול וצהוב, 1930",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+    "img_license": "Public domain",
+    "img_artist": "Piet Mondrian",
+    "own_items": [
+     {
+      "t": "מונח המתאר את ההפשטה שבוצעה על ידי כתב העת ההולנדי De Stijl (הסגנון בהולנדית), שנוסד ב-1917 על ידי הצייר והאדריכל תיאו ואן דוסבורג.",
+      "ev": "est",
+      "note": "MoMA"
+     },
+     {
+      "t": "קבוצה בינלאומית זו של אמנים הפועלים בכל המדיומים ויתרה על ייצוג נטורליסטי לטובת סגנון חשוך המורכב ברובו מקווים ישרים, מישורים מלבניים וצבעי יסוד.",
+      "ev": "est",
+      "note": "MoMA"
+     },
+     {
+      "t": "בתגובה להרס שנגרם על ידי מלחמת העולם הראשונה, אמני דה סטייל שאפו להשיג הרמוניה חזותית באמנות שתוכל להוות מודל להחזרת הסדר והאיזון לחיי היומיום.",
+      "ev": "est",
+      "note": "MoMA"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 6",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "הכיסא האדום־כחול, גרסה מוקדמת",
+      "title": "Armchair (Red Blue Chair)",
+      "maker": "Gerrit Rietveld",
+      "date": "1918",
+      "img": "/_blob/558833d80a349fe0ac27c7e3a19c9d96",
+      "url": "https://collections.vam.ac.uk/item/O58654/",
+      "acc": "W.9-1989",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, הכיסא מזוהה היום עם הסגנון הגיאומטרי והצבעים הראשוניים של דה סטייל. רייטפלד התחיל לצבוע אותו רק ב־1923, והגרסה הזאת עוד מעץ צבוע בחום.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "he": "באוהאוס",
+    "en": "Bauhaus, 1919–1933",
+    "def_": "בית ספר לעיצוב, אדריכלות ואומנויות שימושיות בגרמניה, שייסד וולטר גרופיוס. ביקש לחבר אמנות עם אומנות מקצועית, והשפיע על תפיסת הפונקציונליות של חפצים לחברת ההמונים.",
+    "quote": "The Bauhaus was a school of design, architecture, and applied arts that existed in Germany from 1919 to 1933. ... The Bauhaus inspired a focus on the functionality of objects for mass society as well as the fundamentals of design.",
+    "src": "Britannica, \"Bauhaus\", עודכן 30.10.2026",
+    "url": "https://www.britannica.com/topic/Bauhaus",
+    "img_alt": "בניין הבאוהאוס בדסאו",
+    "img": "design/img/mv_bauhaus.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg",
+    "img_license": "Public domain",
+    "img_artist": "לא צוין",
+    "id": "mv-bauhaus",
+    "period": "1919–1933, גרמניה",
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 7",
+    "own_key": "her_history",
+    "own_items": [
+     {
+      "t": "הבאוהאוס היה בית ספר לאמנות רב השפעה שהוקם על ידי וולטר גרופיוס בגרמניה בשנת 1919.",
+      "ev": "est",
+      "note": "Britannica"
+     },
+     {
+      "t": "הוא שילב אומנות ואומנויות שונות והתפרסם בגישתו לעיצוב שמטרתה לאחד אמנות, מלאכה, טכנולוגיה ותעשייה על בסיס עקרונות של פונקציונליזם ואמינות החומר.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     },
+     {
+      "t": "לאחר שנסגר על ידי הנאצים ב-1933, רעיונותיו הופצו בהרחבה על ידי תלמידיו וצוותיו, כולל קנדינסקי, קליי, פיינינגר, מוהולי-נאגי ומיס ואן דר רוהה.",
+      "ev": "pre",
+      "note": "Britannica מאשר את הסגירה ב־1933. שאר הפרטים לא נבדקו"
+     }
+    ],
+    "examples": [
+     "מרסל ברויאר",
+     "מריאנה ברנדט, קומקום ומסננת תה, בערך 1924",
+     "אני אלברס",
+     "הרברט באייר, האלפבית האוניברסלי",
+     "לאסלו מוהולי־נאג׳",
+     "פטר קלר, עריסה, 1922",
+     "וולטר גרופיוס, ידית דלת, 1923"
+    ],
+    "objs": [
+     {
+      "he": "קומקום של כריסטיאן דל",
+      "title": "Teapot",
+      "maker": "Christian Dell",
+      "date": "בערך 1925",
+      "img": "/_blob/b249ac61527e39387fe7f5615c3d8f94",
+      "url": "https://collections.vam.ac.uk/item/O94916/",
+      "acc": "CIRC.257-1970",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, כריסטיאן דל היה מהמעצבים שעיצבו את סגנון הבאוהאוס. הקומקום מכסף עם ידית מעץ אגוז, חלק ממערכת תה.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-intl",
+    "he": "הסגנון הבינלאומי",
+    "en": "International Style",
+    "period": "שנות ה־20 וה־30, אירופה",
+    "def_": "סגנון של אדריכלות מודרנית שצמח באירופה, בעיקר בגרמניה ובצרפת, בשנות ה־20 וה־30. ההיסטוריון הנרי־ראסל היצ׳קוק והאדריכל פיליפ ג׳ונסון טבעו את השם.",
+    "quote": "A style of modern architecture that emerged in Europe (principally Germany and France) in the 1920s and 1930s. Historian Henry-Russell Hitchcock and architect Philip Johnson coined the term International Style to describe this plain, unadorned architecture of rectilinear forms built of steel, reinforced concrete, and glass.",
+    "url": "https://www.moma.org/collection/terms/international-style",
+    "src": "MoMA, Art terms: International Style",
+    "examples": [
+     "לודוויג מיס ואן דר רוהה, הביתן בברצלונה, 1929"
+    ],
+    "img": "design/img/mv_barcelona.webp",
+    "img_alt": "הביתן של מיס ואן דר רוהה בברצלונה",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Barcelona_mies_v_d_rohe_pavillon_weltausstellung1999_03.jpg",
+    "img_license": "CC BY-SA 3.0",
+    "img_artist": "Hans Peter Schaefer",
+    "own_items": [
+     {
+      "t": "סגנון של אדריכלות מודרנית שצמח באירופה (בעיקר גרמניה וצרפת) בשנות ה- 20 וה-30 של המאה הקודמת.",
+      "ev": "est",
+      "note": "MoMA"
+     },
+     {
+      "t": "המונח סגנון בינלאומי נטבע לראשונה בשנת 1932 על ידי הנרי-ראסל היצ'קוק ופיליפ ג'ונסון במאמרם שכותרתו הסגנון הבינלאומי: ארכיטקטורה מאז 1922, ששימש כקטלוג לתערוכה אדריכלית שהתקיימה במוזיאון לאמנות מודרנית.",
+      "ev": "pre",
+      "note": "MoMA מאשר שהיצ׳קוק וג׳ונסון טבעו את המונח. השנה 1932 והתערוכה לא נבדקו"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 7",
+    "own_key": "her_history",
+    "objs": []
+   },
+   {
+    "id": "mv-deco",
+    "he": "אר דקו",
+    "en": "Art Deco",
+    "period": "שנות ה־20 וה־30",
+    "def_": "סגנון עיצוב של שנות ה־20 וה־30, עם צורות גיאומטריות או מסוגננות וחומרים מיוצרים. התגבש בתערוכה הבינלאומית לאמנויות דקורטיביות ותעשייתיות מודרניות בפריז, 1925.",
+    "quote": "Art Deco was a design style of the 1920s and ’30s characterized especially by sleek geometric or stylized forms and by the use of manufactured materials. Characteristics of the Art Deco style originated in France in the mid-to-late 1910s, came to maturation during the Exposition Internationale des Arts Décoratifs et Industriels Modernes held in Paris in 1925, and developed into a major style in the United States during the 1930s.",
+    "url": "https://www.britannica.com/art/Art-Deco",
+    "src": "Britannica, Art Deco",
+    "examples": [
+     "רנה לאליק, אגרטל Bacchantes, 1926",
+     "ארטה (רומן דה טירטוף)",
+     "ז׳אן דונאן, עבודות לכה",
+     "לה קורבוזיה, הביתן בתערוכת 1925",
+     "אוגוסט פרה, תיאטרון השאנז אליזה"
+    ],
+    "imgs": [
+     {
+      "img": "design/img/mv_chrysler.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] צריח בניין קרייזלר, ניו יורק",
+      "page": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_spire,_Manhattan,_by_Carol_Highsmith_(LOC_highsm.04444).png",
+      "license": "Public domain",
+      "artist": "Carol M. Highsmith",
+      "mine": true
+     }
+    ],
+    "img": "design/img/mv_lalique.webp",
+    "img_alt": "רנה לאליק, אגרטל Bacchantes",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Vase_bacchantes_Lalique_1606386.jpg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "Gérald Garitan",
+    "own_items": [
+     {
+      "t": "אר-דקו הוא סגנון עיצוב משנות ה-20-30 של אמנות דקורטיבית ואדריכלות המאופיין באופיו הגיאומטרי.",
+      "ev": "est",
+      "note": ""
+     },
+     {
+      "t": "שמו של הסגנון על שם התערוכה הבינלאומית לאמנויות דקורטיביות ותעשייתיות מודרניות שהתקיימה בפריז ב-1925.",
+      "ev": "pre",
+      "note": "Britannica מזכיר את התערוכה ב־1925, אבל לא שהשם בא ממנה"
+     },
+     {
+      "t": "ניתן לראות באר-דקו יורש ומעין תגובת נגד לאר-נובו, כשההבדל העיקרי שלו הוא השפעת הקוביזם המעניק לעיצוב ארט דקו אופי גיאומטרי מקוטע יותר.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     },
+     {
+      "t": "עם זאת, דימויים המבוססים על צורות צמחים ועיקולים מתפתלים נותרו בעיצוב ארט דקו, למשל זה של קלריס קליף.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     },
+     {
+      "t": "ארט דקו מגוון מאוד בהשפעותיו ושאב השראה מאמנות מצרית עתיקה, אצטקית ואמנות מרכז אמריקאית עתיקה אחרת, כמו גם מעיצוב ספינות מודרניות, רכבות ומכוניות מנוע.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     },
+     {
+      "t": "הוא גם התבסס על הארכיטקטורה והעיצוב המודרניים של הבאוהאוס, ושל אדריכלים כמו לה קורבוזיה ומיז ואן דה רוהה.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 8",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "שעון בסגנון אר דקו, שנגחאי",
+      "title": "Clock",
+      "maker": "B. E. Co.",
+      "date": "בערך 1935",
+      "img": "/_blob/4b08d17b75fa1a33c4ad9963c5e774e8",
+      "url": "https://collections.vam.ac.uk/item/O152349/",
+      "acc": "FE.565:1, 2-2007",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, השעון בסגנון אר דקו נעשה בשנגחאי, העיר האופנתית והמתקדמת ביותר בסין בשנות ה־30.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-streamline",
+    "he": "הקו הזורם",
+    "en": "Streamline Moderne",
+    "period": "שנות ה־30 וה־40, בעיקר ארה״ב",
+    "def_": "מעצבים תעשייתיים בארה״ב באותן שנים, ובהם ריימונד לואי, הנרי דרייפוס ונורמן בל גדס. לואי זכור בעיקר בזכות עיצוב כלי תחבורה, כמו קטר S1 (1937).",
+    "quote": "At this time several outstanding industrial designers were at work in the United States—among them Donald Deskey, Henry Dreyfuss, Walter Dorwin Teague, Raymond Loewy, and Norman Bel Geddes ... he is perhaps best remembered for his transportation design, from the S1 locomotive (1937) for the Pennsylvania Railroad",
+    "url": "https://www.britannica.com/topic/industrial-design/Modern-design-in-the-United-States",
+    "src": "Britannica, Industrial design",
+    "examples": [
+     "ריימונד לואי (1893–1986)",
+     "נורמן בל גדס (1893–1958)",
+     "הנרי דרייפוס (1904–1972)",
+     "וולטר דורווין טיג (1883–1960)",
+     "פול ג׳ראיי, מכונית Ley T6 בצורת טיפה",
+     "ריימונד לואי, שולחן גריל נייד, 1950 (MoMA)"
+    ],
+    "img": "design/img/mv_zephyr.webp",
+    "img_alt": "רכבת Pioneer Zephyr, 1934",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Zephyr_Front.jpg",
+    "img_license": "CC BY-SA 2.0",
+    "img_artist": "לא צוין",
+    "own_items": [
+     {
+      "t": "סגנון הקו הזורם, הידוע גם בשם Streamline Moderne, אוArt Moderne, היה תנועת עיצוב רבת השפעה בשנות ה-1930-1940.",
+      "ev": "pre",
+      "note": "המקור שציינת הוא בלוג. לא מצאתי עדיין מקור אמין להגדרת הסגנון"
+     },
+     {
+      "t": "הוא קיבל השראה מהעקרונות האווירודינמיים שנולדו מתוך ייעול בזרימת נוזלים.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "סגנון זה הוא מעין שלוחה של ארט דקו, שהופיעה לאחר השפל הגדול (קריסת הבורסה), במטרה להוסיף קצת מינימליזם לסגנון המקורי.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "התוצאה הייתה מראה רזה יותר וחשיבות הפונקציה על פני הקישוט.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "סגנון עיצוב זה הוא תמונת מצב ויזואלית בלתי ניתנת למחיקה של אמריקה והעולם שעבר משנות העשרים השואגות דרך השפל הגדול ואל אמצע המאה ואילך.",
+      "ev": "pre",
+      "note": ""
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 9",
+    "own_key": "her_history",
+    "imgs": [
+     {
+      "img": "design/img/her_grill.webp",
+      "alt": "שולחן גריל נייד, ריימונד לואי, 1950",
+      "o": "int",
+      "src": "מתוך תרגיל 9 שלך. המקור שציינת: MoMA",
+      "page": "https://www.moma.org/collection/works/142443"
+     }
+    ],
+    "img_mine": true,
+    "objs": [
+     {
+      "he": "מכונת פריסה Streamliner",
+      "title": "Streamliner, meat slicer",
+      "maker": "Egmont Arens, Theodore C. Brookhart",
+      "date": "אחרי 1944 (עוצבה ב־1940)",
+      "img": "/_blob/b48c6a4e5a32a0686e81e06b1e33a5db",
+      "url": "https://collections.vam.ac.uk/item/O297815/",
+      "acc": "M.222-2011",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, העיצוב האמריקאי של שנות ה־30 הושפע מרעיון הסטיילינג, והקו הזורם היה אחד הכלים שלו, סמל של מדע ורציונליות שגם פנה לרצונות לא רציונליים.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-ww2",
+    "he": "עיצוב בזמן מלחמת העולם השנייה",
+    "en": "Design in World War II",
+    "period": "1939–1945",
+    "def_": "במלחמת העולם השנייה מעצבים תעשייתיים יצרו פתרונות ומוצרים לצורכי המלחמה, כמו מכשיר הקשר ווקי־טוקי, שפותח ב־1943.",
+    "quote": "During World War II (1939–45) industrial designers came into their own, creating design solutions and products to help win the war, such as the Walkie-Talkie, a two-way FM radio invented by Galvin Manufacturing (later called Motorola, Inc.) in 1943",
+    "url": "https://www.britannica.com/topic/industrial-design/Modern-design-in-the-United-States",
+    "src": "Britannica, Industrial design",
+    "examples": [
+     "ווקי־טוקי של מוטורולה",
+     "כרזות תעמולה בבריטניה",
+     "Keep Calm and Carry On, משרד המידע הבריטי, 1939",
+     "אליזבת ארדן, Velva Leg Film",
+     "בגד ים בשני חלקים"
+    ],
+    "homage": "וונדר וומן היא דמות מהסרט שמייצגת את הנשים ונותנת השראה לנשים ברחבי העולם להילחם על הזכויות שלהן. הפוסטר הינו מחווה לפוסטר מקורי שעוצב על ידי המעצב הגרפי האמריקאי ג׳יי הווארד מילר בשנת 1943 עבור תאגיד וסטינגהאוס אלקטריק כדימוי מעורר השראה להעלאת מורל העובדות באותה תקופה.",
+    "imgs": [
+     {
+      "img": "design/img/mv_rosie.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] We Can Do It!, ג׳יי הווארד מילר, 1943",
+      "page": "https://commons.wikimedia.org/wiki/File:We_Can_Do_It!_NARA_535413_-_Restoration_2.jpg",
+      "license": "Public domain",
+      "artist": "J. Howard Miller"
+     }
+    ],
+    "img": "design/img/mv_keepcalm.webp",
+    "img_alt": "הכרזה המקורית Keep Calm and Carry On",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Keep_Calm_And_Carry_On_-_Original_poster_-_Barter_Books_-_17-Oct-2011.jpg",
+    "img_license": "Public domain",
+    "img_artist": "UK Government",
+    "own_items": [
+     {
+      "t": "שנות המלחמה מ-1939 עד 1945 השפיעו על כל תחומי החיים הציבוריים והשפעתם על העיצוב הייתה משמעותית.",
+      "ev": "pre",
+      "note": "המקור שציינת הוא בלוג"
+     },
+     {
+      "t": "במהלך המלחמה, כל המשאבים הופנו לפיתוח ציוד צבאי ואמצעי תקשורת, שדרשו גישות חדשות לתכנון.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "נדרשה מודרניזציה של הייצור, סטנדרטיזציה של תהליכים ושימוש בחומרים וטכנולוגיות חדשות.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "העיצוב היה צריך להיות רציונלי ומפושט בשל משאבים מוגבלים והרצון להגדיל את הפרודוקטיביות.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "לסמליות צבאית, שהוצבה כמעט בכל מקום, הייתה השפעה משמעותית.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "עידן המלחמה ראה בפיתוח הפלסטיק חומר חדש, שהכניס אינספור אפשרויות לעיצוב.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "עיצוב קידם פרקטיות ופונקציונליות, נוחות ופשטות בחפצים יומיומיים.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "במהלך מלחמת העולם השנייה מעצבים תעשייתיים בנו ויצרו פתרונות עיצוב ומוצרים שיעזרו לנצח במלחמה כמו רדיו דו כיווני, ווקי טוקי שהומצא בשנת 1943 לשימוש צבא ארה\"ב.",
+      "ev": "est",
+      "note": "Britannica"
+     },
+     {
+      "t": "מעצבים אלה עזרו גם להוביל תרבות צריכה גדולה שהופיעה לאחר המלחמה, אחרי ההפסקה הארוכה בהוצאות הפרט שהחלה עם השפל הגדול של שנות ה-30.",
+      "ev": "pre",
+      "note": "Britannica מזכיר שהמפעלים הוסבו לכלכלה האזרחית, לא את שאר הפרטים"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 10",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "מזנון מתוכנית רהיטי Utility",
+      "title": "Sideboard",
+      "maker": "Heal & Son Ltd",
+      "date": "1942 עד 1946",
+      "img": "/_blob/af317fa7a1078117e1d5ae76178b726c",
+      "url": "https://collections.vam.ac.uk/item/O123774/",
+      "acc": "W.10:1 to 3-1996",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, תוכנית רהיטי Utility התחילה ב־1942 כדי לקצב ייצור ומכירה של רהיטים בזמן המלחמה. יצרנים הורשו לייצר רק לפי עיצובים מאושרים, והמזנון הזה הופיע בקטלוג הראשון.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-postwar",
+    "he": "עיצוב אחרי המלחמה, שנות ה־40 וה־50",
+    "en": "Post-war design",
+    "period": "1945 עד סוף שנות ה־50",
+    "def_": "בתום המלחמה הוסבו המפעלים של ארה״ב לכלכלה האזרחית.",
+    "quote": "During the war the country had established a reputation for large industrial production, and afterward its wartime factories were adapted for the civilian consumer economy.",
+    "url": "https://www.britannica.com/topic/industrial-design/Modern-design-in-the-United-States",
+    "src": "Britannica, Industrial design",
+    "examples": [
+     "צ׳ארלס וריי איימס",
+     "איסאמו קנמוצ׳י, כיסא סל מבמבוק",
+     "איקו פריסי, מזנון, 1955",
+     "ארנה יעקובסן, כיסא הברבור, 1958",
+     "סורי יאנאגי, שרפרף \"פרפר\", עוצב 1954 (המט)",
+     "טימו סרפנבה, זכוכית איטלה"
+    ],
+    "img": "design/img/mv_eames.webp",
+    "img_alt": "כיסא LCW, צ׳ארלס וריי איימס",
+    "img_page": "https://commons.wikimedia.org/wiki/File:LCW_(Lounge_Chair_Wood)_Chair_by_Charles_and_Ray_Eames,_Honolulu_Museum_of_Art_4410.1.JPG",
+    "img_license": "CC0",
+    "img_artist": "Hiart",
+    "own_items": [
+     {
+      "t": "מלחמת העולם השנייה הובילה לשינויים מסיביים ברחבי החברה - עד לפרטי עיצוב הפנים והאסתטיקה הביתית.",
+      "ev": "pre",
+      "note": "המקור שציינת הוא בלוג"
+     },
+     {
+      "t": "בשנת 1945 ראה דור חדש של ותיקים עם משפחות צעירות שעבד ללא לאות כדי לבנות מחדש את חייהם.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "הצורך הדוחק בדיור ובריהוט זולים עורר פריחה בעיצוב ובייצור.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "אופטימיות חדשה שררה שהובילה לטשטוש של אסתטיקה וטכנולוגיה מזרחית ומערבית שהביאה התמזגות תרבותית חדשה לגמרי.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "חוסר רשמיות וכושר הסתגלות החליפו את משקי הבית המפוארים של השנים שלפני המלחמה.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "התפוגג הצורך בריהוט יקר וקבוע כסמל למעמד ועלה תקופה של חדשנות - חומרים וטכנולוגיות חדשות, שרבים מהם פותחו בתקופת מלחמה.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "השינויים הבולטים ביותר התרחשו באמריקה, איטליה, סקנדינביה ויפן.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "בארה\"ב היה זרם של רהיטים איכותיים וזולים העשויים מחומרים חדשניים.",
+      "ev": "pre",
+      "note": ""
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 11",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "כיסא BA3 של ארנסט רייס",
+      "title": "BA3 chair",
+      "maker": "Ernest Race",
+      "date": "1946 עד 1948",
+      "img": "/_blob/38bb8d53e393a9d6344ec9894b7db4ae",
+      "url": "https://collections.vam.ac.uk/item/O1160024/",
+      "acc": "W.3-2010",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, הכיסא הוצג ב־1946 בתערוכה Britain Can Make It ב־V&A, שנועדה לחזק את המורל אחרי המלחמה. השלד מאלומיניום יצוק, אחד החומרים הבודדים שלא היו מוגבלים אז.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "he": "הסגנון השוויצרי",
+    "en": "International Typographic Style",
+    "def_": "אחרי מלחמת העולם השנייה מעצבים בשווייץ ובגרמניה גיבשו את העיצוב הגרפי המודרניסטי לתנועה אחת. הם חיפשו גישה ניטרלית ואובייקטיבית, שמדגישה תכנון רציונלי.",
+    "quote": "After World War II, designers in Switzerland and Germany codified Modernist graphic design into a cohesive movement called Swiss Design, or the International Typographic Style. These designers sought a neutral and objective approach that emphasized rational planning",
+    "src": "Britannica, \"International Typographic Style\"",
+    "url": "https://www.britannica.com/topic/International-Typographic-Style",
+    "img_alt": "דוגמת גופן Helvetica Neue",
+    "img_note": "דוגמה חזותית לגופן סן־סריף. המקור לא מזכיר את הגופן הזה",
+    "img": "design/img/mv_swiss.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Typeface_specimen_Helvetica_Neue.svg",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "ZoeB",
+    "id": "mv-swiss",
+    "objs": [],
+    "period": "אחרי מלחמת העולם השנייה, שווייץ וגרמניה"
+   },
+   {
+    "id": "mv-60s",
+    "he": "שנות ה־60",
+    "en": "1960s design",
+    "period": "שנות ה־60",
+    "def_": "אמנות הפופ צמחה בסוף שנות ה־50 ובשנות ה־60, בהשראת התרבות המסחרית והפופולרית.",
+    "quote": "Pop art emerged in the late 1950s and 1960s, drawing inspiration from commercial and popular culture.",
+    "url": "https://www.britannica.com/art/Pop-art",
+    "src": "Britannica, Pop art",
+    "examples": [
+     "Flower Power",
+     "אנדי וורהול, רוי ליכטנשטיין",
+     "אטורה סוטסאס ותנועת האנטי־עיצוב",
+     "ווס וילסון, כרזות פסיכדליות",
+     "ורנר פנטון, כיסא פנטון (1959, ייצור עם ויטרה 1967)",
+     "ג׳ורג׳ נלסון, ספת מרשמלו, 1956",
+     "ויקטור מוסקוסו, כרזה, 1967",
+     "היינץ אדלמן, עטיפת \"הצוללת הצהובה\" של הביטלס, 1968",
+     "עטיפת The Velvet Underground & Nico, 1967"
+    ],
+    "music_link": "נקודת מפגש עם מוזיקה: כרזות להקות ועטיפות תקליטים",
+    "music_href": "#music/beatles",
+    "music_href_label": "לביטלס בדף המוזיקה",
+    "img": "design/img/mv_panton.webp",
+    "img_alt": "כיסא פנטון, ורנר פנטון",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Ngv_design,_verner_panton,_panton_chair,_1960_01.JPG",
+    "img_license": "CC BY 2.5",
+    "img_artist": "sailko",
+    "own_items": [
+     {
+      "t": "שנות ה-60 היו עשור של תהפוכות חברתיות, תרבותיות ופוליטיות שהותירו השפעה מתמשכת על העיצוב.",
+      "ev": "pre",
+      "note": "המקור שציינת הוא בלוג"
+     },
+     {
+      "t": "מירוץ החלל בין ארה״ב לבריה״מ, שהגיע לשיאו בנחיתת הירח ב-1969, התבטא בעיצובים עתידניים עם צורות גיאומטריות, ערכות צבעים לבנים וכסף, ורהיטי פלסטיק מעוגלים.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "התפשטות תרבות הנגד, מחאות סטודנטים ועלייתה של תת-תרבות היפית הביאו לדחיית ערכים מסורתיים ורצון להתנסות ולהביא את הדמיון והחושניות החזותית בעיצוב.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "מה שהוביל להקמתם של תנועת האמנות הפסיכדלית, תנועת הפופ ארט, תנועת האנטי-עיצוב והתנועה הסביבתית שעיצבו ושינו באופן משמעותי את האסתטיקות והפילוסופיות במהלך עשור זה.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "תנועת הפופ ארט צמחה בשנות ה-50 ושגשגה בשנות ה-60, בעיקר בארה״ב ובבריטניה.",
+      "ev": "pre",
+      "note": "Britannica: סוף שנות ה־50 ושנות ה־60. ארה״ב ובריטניה לא נבדקו"
+     },
+     {
+      "t": "זו הייתה תגובה נגד הגישות והשקפות מסורתיות על מה שאמנות צריכה להיות.",
+      "ev": "pre",
+      "note": "Britannica מתאר תגובה לערכים הצרכניים של אחרי המלחמה"
+     },
+     {
+      "t": "אמני פופ שאבו השראה מתרבות פופולרית ומסחרית, כמו פרסום, אריזות מוצרים, סרטים הוליוודיים, מוזיקת ​​פופ וחוברות קומיקס.",
+      "ev": "est",
+      "note": "Britannica"
+     },
+     {
+      "t": "התנועה, בראשות אמנים כמו אנדי וורהול ורוי ליכטנשטיין, חגגה אסתטיקה בייצור המוני, ארעית ואירונית .",
+      "ev": "pre",
+      "note": "לא נבדק"
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 12",
+    "own_key": "her_history"
+   },
+   {
+    "id": "mv-70s",
+    "he": "שנות ה־70",
+    "en": "1970s design",
+    "period": "שנות ה־70",
+    "def_": "באמצע ובסוף שנות ה־70 אדריכלים ברחבי העולם התחילו לפקפק בכך שאדריכלות ועיצוב מודרניסטיים מינימליים הם הפתרון האחיד לכל סביבה.",
+    "quote": "In the mid- to late 1970s, architects around the world began to question the validity of minimal Modernist architecture and design as providing the universal solution to all environments.",
+    "url": "https://www.britannica.com/topic/industrial-design/Postmodern-design-and-its-aftermath",
+    "src": "Britannica, Industrial design",
+    "examples": [
+     "Atelier A, 1970",
+     "ארמן, מאפרות",
+     "אראטה איסוזאקי, כיסא \"מרילין\", 1972",
+     "דיאן פון פירסטנברג, שמלת מעטפת, 1974",
+     "ויקו מג׳יסטרטי, מנורת Atollo, 1977"
+    ],
+    "homage": "השיר ״שוב הדיסקו כאן״ של להקת הדורבנים יצא בשנת 2003 ומציג מספר אלמנטים מאפיינים מרוח התקופה של שנות ה־70. החל מסגנון המוזיקה המשלב דיסקו־פופ־רוק ועוד, החולצות המכופתרות עם ההדפסים בצבעים עזים ופטרנים שחוזרים על עצמם, מכנסי הפדלפון והגוונים האדמתיים.",
+    "homage_check": {
+     "url": "https://www.youtube.com/watch?v=WkMuZGM0WZM",
+     "src": "הקליפ ביוטיוב, הקישור מהתרגיל שלך",
+     "note": "קישור בלבד. שנת היציאה לא נבדקה"
+    },
+    "music_link": "נקודת מפגש עם מוזיקה: דיסקו",
+    "music_href": "#music/disco",
+    "music_href_label": "לדיסקו בדף המוזיקה",
+    "imgs": [
+     {
+      "img": "design/img/her_durbanim.webp",
+      "alt": "הדורבנים, \"שוב הדיסקו כאן\", צילום מסך מהקליפ",
+      "o": "int",
+      "src": "מתוך תרגיל 13 שלך. הקליפ ביוטיוב",
+      "page": "https://www.youtube.com/watch?v=WkMuZGM0WZM"
+     },
+     {
+      "img": "design/img/mv_dvf.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] שמלה של דיאן פון פירסטנברג במט",
+      "page": "https://commons.wikimedia.org/wiki/File:Diane_von_Furstenberg_dress_at_the_Met_(52695).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Rhododendrites",
+      "mine": true
+     },
+     {
+      "img": "design/img/mv_oil73.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] שלט בתחנת דלק במשבר הנפט, 1973",
+      "page": "https://commons.wikimedia.org/wiki/File:FLAG_POLICY_DURING_THE_1973_oil_crisis.gif",
+      "license": "Public domain",
+      "artist": "David Falconer",
+      "mine": true
+     }
+    ],
+    "img": "design/img/mv_atollo.webp",
+    "img_alt": "מנורת Atollo, ויקו מג׳יסטרטי",
+    "img_page": "https://commons.wikimedia.org/wiki/File:%22_11_-_ITALY_-_Atollo_-_Oluce_-_Vico_Magistretti_1977.jpg",
+    "img_license": "CC BY-SA 3.0 it",
+    "img_artist": "Pava",
+    "own_items": [
+     {
+      "t": "בהמשך לחקר החלל ולשינויים של שנות ה60, בשנת 1973 העולם חווה משבר אנרגיה עולמי כאשר ארצות ערב השתמשו בנפט ככלי פוליטי וצמצמו את אספקתו לעולם המערבי.",
+      "ev": "pre",
+      "note": "המקור שציינת: NPR ו־imm cologne. לא נבדק"
+     },
+     {
+      "t": "הדבר הוביל גם למשבר כלכלי ולצורך ביצירת פתרונות עיצוב מעשיים וחסכוניים יותר.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "בלטו מאוד ארכיטקטורה חסכונית באנרגיה ושימוש בחומרים ממוחזרים בעיצוב מוצרים, המשקפים את הצורך בקיימות ובמחיר סביר.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "בנוסף, בשנים אלה תנועת שחרור האישה שהעצימה את הנשים החלה יותר ויותר להשפיע על עיצוב האופנה, תוך התמקדות בלבוש נוח ומעשי שאפשר חופש תנועה וביטוי גדול יותר.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "עשור זה הביא לשילוב מגוון ואקלקטי של סגנונות שנעו בין עתידני וניסיוני לטבעי ובעבודת יד.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "בעיצוב השתמשו בצבעים נועזים ומתנגשים וגוונים בהירים כמו כתום, ירוק אבוקדו, צהוב חרדל ואדום עמוק.",
+      "ev": "pre",
+      "note": "המקור שציינת הוא בלוג"
+     },
+     {
+      "t": "צורות גיאומטריות, כמו עיגולים, משולשים ומרובעים, היו נפוצות לעתים קרובות בשימוש בדפוסים שחוזרים על עצמם או בשילוב עם צורות אורגניות.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "נעשה שימוש נרחב בחומרים פלסטיים וסינתטיים בעיצוב מוצרים ובריהוט מאחר והיו סבירים, עמידים ואפשרו ניסויים וצורות לא שגרתיות.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "בנוסף, נתן לראות גם אימוץ של חומרים אדמתיים וטבעיים כמו עץ, קש ומקרמה - תנועת החזרה לטבע והתודעה הסביבתית שגברה.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "חלק מהעיצוב שאב השראה מסגנונות רטרו וינטג', במיוחד מתנועות הארט דקו והארט נובו, כחלק מגישת העיצוב הפוסט-מודרנית שאימצה את האקלקטיות ודחתה את המינימליזם הקפדני של המודרניזם.",
+      "ev": "pre",
+      "note": ""
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 13",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "כורסת פרוסט של אלסנדרו מנדיני",
+      "title": "Poltrona di Proust",
+      "maker": "Alessandro Mendini",
+      "date": "1978",
+      "img": "/_blob/6ce1ff2ecaa4ad49b8136f2163d0016e",
+      "url": "https://collections.vam.ac.uk/item/O1247425/",
+      "acc": "W.9-2012",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, זה ליקוט פוסט־מודרני. כורסה בסגנון בארוק עם עיטור מציור פוינטיליסטי, שנצבע ביד לפי שקופית של ציור של פול סיניאק.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "id": "mv-postmodern",
+    "he": "פוסט־מודרניזם",
+    "en": "Postmodernism",
+    "period": "משנות ה־70",
+    "def_": "באמצע ובסוף שנות ה־70 התחילו לפקפק במודרניזם המינימלי. פיליפ סטארק עיצב את כיסא Costes ב־1982.",
+    "quote": "One exception is French designer Philippe Starck, whose plywood bucket chair called the Costes chair (1982) was popularized after he used it extensively in the Café Costes in Paris (1984).",
+    "url": "https://www.britannica.com/topic/industrial-design/Postmodern-design-and-its-aftermath",
+    "src": "Britannica, Industrial design",
+    "examples": [
+     "רוברט ונטורי, \"Less is a bore\", בית ואנה ונטורי, 1964",
+     "שירו קורמטה, כיסא How High the Moon, 1986",
+     "אטורה סוטסאס וקבוצת ממפיס, 1981",
+     "פיליפ סטארק, כיסא Costes, 1982",
+     "ברברה קרוגר"
+    ],
+    "imgs": [
+     {
+      "img": "design/img/mv_costes.webp",
+      "alt": "[לא אומת, מ־Wikimedia Commons] כיסא Costes, פיליפ סטארק",
+      "page": "https://commons.wikimedia.org/wiki/File:Philippe_starck,_sedia_costes,_1981.JPG",
+      "license": "CC BY 3.0",
+      "artist": "Sailko"
+     }
+    ],
+    "img": "design/img/mv_venturi.webp",
+    "img_alt": "בית ואנה ונטורי, פילדלפיה",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Vanna_Venturi_House_in_Chestnut_Hill,_Philadelphia,_Pennsylvania_LCCN2011631329.tif",
+    "img_license": "Public domain",
+    "img_artist": "Carol M. Highsmith",
+    "own_items": [
+     {
+      "t": "פוסטמודרניזם הוא גישה של סוף המאה העשרים באמנות, אדריכלות וספרות שבדרך כלל מערבבת סגנונות, רעיונות והתייחסויות לחברה המודרנית, לעתים קרובות בצורה אירונית.",
+      "ev": "pre",
+      "note": "הגדרה ממילון Collins, לא נבדקה"
+     },
+     {
+      "t": "מספר מגמות או תנועות באומנויות ובספרות שהתפתחו בשנות ה-70 בתגובה או כדחייה לעקרונות או לפרקטיקות של המודרניזם.",
+      "ev": "est",
+      "note": "Britannica: אמצע ושלהי שנות ה־70"
+     },
+     {
+      "t": "תנועה בארכיטקטורה ובאומנויות דקורטיביות המנוגדת לתרגול ולהשפעתו של הסגנון הבינלאומי, ומעודדת שימוש באלמנטים מסגנונות עממיים היסטוריים ולעתים קרובות אשליה, קישוט ומורכבות שובבה.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     },
+     {
+      "t": "בתגובה לאידיאלים מגבילים וצורות פשטניות ומינימליסטיות של מודרניזם, פוסט מודרניזם הייתה תנועה שתוארה תחילה בספר בשם 'מורכבות וסתירה באדריכלות' מאת רוברט ונטורי.",
+      "ev": "pre",
+      "note": "לא נבדק"
+     },
+     {
+      "t": "שם טען שהמודרניזם, בחיפושיו אחר \"טוהר\"",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "באמצעות שימוש בחומרים מינימליים ואסתטיקה מונעת פונקציונלית, היה רדוקטיבי, וקורא במקום זאת להחזרת שנינות, קישוט והתייחסות היסטורית.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "הבנייה והעיצוב הפוסט-מודרני התאפיינו בצורות פיסוליות מופשטות, אסימטריות, אלמנטים דקורטיביים והתנגשות של סגנונות.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "חומרים חדשים יותר היו זמינים עבור מעצבים לשימוש.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "לא היה חומר מסוים ששלט בתנועת הפוסט-מודרניזם.",
+      "ev": "pre",
+      "note": ""
+     },
+     {
+      "t": "הכל, החל מלבנים ובטון ועד זכוכית ופלדה שומש ונוצל עד הסוף.",
+      "ev": "pre",
+      "note": ""
+     }
+    ],
+    "own_from": "תולדות העיצוב",
+    "own_loc": "תרגיל 14",
+    "own_key": "her_history",
+    "objs": [
+     {
+      "he": "קומקום של מנדיני ל־Alessi",
+      "title": "Teapot",
+      "maker": "Alessandro Mendini",
+      "date": "1983",
+      "img": "/_blob/0f4aa595aaf0c6050593e44aac00e79f",
+      "url": "https://collections.vam.ac.uk/item/O96997/",
+      "acc": "M.55A-1988",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "ev": "est",
+      "why": "לפי ה־V&A, זה אב טיפוס מסדרה של 11 מערכות תה וקפה ש־Alessi הזמינה מאדריכלים בינלאומיים, בכסף ובמהדורה של 99.",
+      "why_ev": "est"
+     }
+    ]
+   },
+   {
+    "he": "ממפיס",
+    "en": "Memphis, 1981",
+    "def_": "קבוצה שייסד אטורה סוטסאס ב־1981, עם גישה אירונית לעיצוב שבה עיטור פני השטח הוא העיקר. השם נלקח משיר של בוב דילן שהתנגן בערב שבו הקבוצה נפגשה.",
+    "quote": "In 1981, Ettore Sottsass formed a loosely organized group to pursue an ironic approach to design in which surface decoration was paramount. When the group met one evening at Sottsass’ home, Bob Dylan’s song “Stuck Inside of Mobile with the Memphis Blues Again” was playing.",
+    "src": "The Metropolitan Museum of Art, Heilbrunn Timeline: \"Design, 1975–2000\". אוסף מוזיאוני",
+    "url": "https://www.metmuseum.org/toah/hd/dsgn4/hd_dsgn4.htm",
+    "music_link": "נקודת מפגש עם מוזיקה: שם התנועה לקוח משיר של בוב דילן",
+    "img_alt": "ספריית Carlton של סוטסאס, 1981",
+    "img": "design/img/mv_memphis.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Ettore_sottsass_per_memphis_srl.,_libreria_carlton,_milano_1981.jpg",
+    "img_license": "CC BY 3.0",
+    "img_artist": "Sailko",
+    "id": "mv-memphis",
+    "objs": [
+     {
+      "he": "קומקום Anchorage",
+      "title": "Anchorage, teapot",
+      "maker": "Peter Shire for Memphis, made by Rossi & Arcandi",
+      "date": "1982",
+      "img": "/_blob/b241ee9d3999a682d9df949499901a83",
+      "url": "https://collections.vam.ac.uk/item/O1175472/",
+      "acc": "M.36:1 to 2-2010",
+      "mus": "V&A",
+      "lic": "© Victoria and Albert Museum, London",
+      "sty": "Memphis",
+      "ev": "est",
+      "why_ev": "est",
+      "why": "לפי מאמר ה־V&A, Teapot design through time, פיטר שייר השתמש בזרבובית ובידית, החלקים שמגדירים קומקום, כדי להרחיק את הצורה מהתפקוד ולהפוך אותה לפיסול."
+     }
+    ],
+    "period": "1981"
+   }
+  ]
+ },
+ "colour_theory": {
+  "rows": [
+   {
+    "he": "מערכת הצבע של מנסל",
+    "en": "Munsell colour system, 1913",
+    "def_": "שיטה שמגדירה כל צבע לפי שלושה צירים מדודים: גוון, ערך (בהירות) ורוויה (כרומה). מנסל פרסם אותה ב־1913.",
+    "quote": "It defines colours by measured scales of hue, value, and chroma, which correspond respectively to dominant wavelength, brightness, and strength or purity.",
+    "src": "Britannica, \"Munsell colour system\", עודכן 1.12.2026",
+    "url": "https://www.britannica.com/science/Munsell-color-system",
+    "img": "design/img/e_color.webp",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Twenty_hues_of_the_Munsell_color_system_at_maximum_chroma.png",
+    "img_license": "CC BY-SA 4.0",
+    "img_artist": "8-leaf clover",
+    "img_alt": "גלגל הגוונים של מנסל"
+   }
+  ]
+ }
+}

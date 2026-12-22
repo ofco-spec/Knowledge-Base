@@ -1,0 +1,481 @@
+{
+ "Camellia sinensis": {
+  "he": "תה (Camellia sinensis)",
+  "sections": [
+   {
+    "title": "מה זה",
+    "text": "העלים והניצנים של שיח התה הם חומר הגלם של כל סוגי התה מהצמח הזה. תקן ISO 20715 מסווג את התה לשישה סוגים, שחור, ירוק, לבן, אולונג, כהה וצהוב. ברשימת THIE מופיעים גם הפרחים והגבעולים של הצמח.",
+    "src": [
+     "ISO20715",
+     "THIE"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד, תה שחור",
+    "text": "נבילה שבה העלים מאבדים לחות, גלגול או ריסוק שפוגע בתאים וחושף אותם לאוויר, חמצון (נקרא בתעשייה \"תסיסה\") ובסופו ייבוש שעוצר את פעילות האנזימים ומוריד את הלחות ל־3 עד 4 אחוזים. בחמצון, הקטכינים הופכים בעזרת אנזימים לתאפלבינים ולתארוביגינים. לפי הסקירה, חמצון נעשה בדרך כלל ב־20 עד 30 מעלות במשך 30 עד 120 דקות.",
+    "src": [
+     "AAQIL",
+     "ABUD"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד, תה ירוק",
+    "text": "העלים עוברים \"קיבוע\" בחום גבוה, על גלילי מתכת חמים, באדים או באוויר חם. החום משבית את האנזימים polyphenol oxidase ו־peroxidase, ולכן העלים לא משחימים כמו בתה שחור. אחר כך מגלגלים ומייבשים. במחקר אחד, קיבוע במחבת נעשה ב־180 עד 200 מעלות במשך 8 עד 10 דקות, וקיבוע באדים נמשך 7 עד 8 שניות.",
+    "src": [
+     "XUE",
+     "LI"
+    ]
+   },
+   {
+    "title": "התפקיד בתה (טעם, ארומה, צבע)",
+    "text": "בתה שחור, התאפלבינים נותנים צבע זהוב, בהירות וטעם חד ועפיצי, והתארוביגינים נותנים צבע חום־אדמדם ותחושת מלאות בפה. המרירות מיוחסת לקפאין (1,3,7-methylxanthine). חומרים נדיפים כמו geraniol ו־linalool קשורים לארומה טובה. בתה ירוק, שיטת הקיבוע משנה את הארומה. קיבוע במחבת קשור לארומה קלויה, דמוית ערמונים, ואדים לנימה \"ירוקה\".",
+    "src": [
+     "AAQIL",
+     "LI"
+    ]
+   },
+   {
+    "title": "כמויות",
+    "text": "בתקן ISO 3103 משתמשים ב־2 גרם תה לכל 100 מ\"ל מים רותחים, וחליטה של 6 דקות. זו שיטה להכנת דוגמה לבדיקת טעימה, לא המלצת הכנה לצרכן.",
+    "src": [
+     "ISO3103"
+    ]
+   },
+   {
+    "title": "שימוש במצבים שונים",
+    "text": "לא נמצא מקור אמין בשלב זה.",
+    "src": []
+   },
+   {
+    "title": "עם מה הוא עובד",
+    "text": "לא נמצא מקור אמין בשלב זה.",
+    "src": []
+   },
+   {
+    "title": "בטיחות",
+    "text": "לא נבדק בשלב זה.",
+    "src": []
+   }
+  ],
+  "proc": [
+   {
+    "img": "img/proc-00122615-sencha-tea-leaves-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] תה ירוק (סנצ׳ה), עלים מעובדים",
+    "page": "https://commons.wikimedia.org/wiki/File:00122615-Sencha-tea-Leaves.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "El mosati"
+   },
+   {
+    "img": "img/proc-assam-mangalam-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] תה שחור (אסאם), עלים מעובדים",
+    "page": "https://commons.wikimedia.org/wiki/File:Assam-mangalam.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Oraola"
+   }
+  ],
+  "sources": {
+   "AAQIL": {
+    "label": "Aaqil M. ואחרים (2023). Tea Harvesting and Processing Techniques and Its Effect on Phytochemical Profile and Final Quality of Black Tea, A Review. Foods 12(24), 4467",
+    "url": "https://doi.org/10.3390/foods12244467"
+   },
+   "ABUD": {
+    "label": "Abudureheman B. ואחרים (2022). Enzymatic Oxidation of Tea Catechins and Its Mechanism. Molecules 27(3), 942",
+    "url": "https://doi.org/10.3390/molecules27030942"
+   },
+   "ISO20715": {
+    "label": "ISO 20715:2023 Tea, Classification of tea types (תוכן עניינים)",
+    "url": "https://www.din.de/de/mitwirken/normenausschuesse/nal/veroeffentlichungen/wdc-beuth:din21:366277374/toc-3428113/download"
+   },
+   "ISO3103": {
+    "label": "ISO 3103:1980 Tea, Preparation of liquor for use in sensory tests (דף תצוגה מקדימה רשמי). קיימת מהדורה 2019 שלא נקראה",
+    "url": "https://cdn.standards.iteh.ai/samples/8250/088c17772ea24732bed3f071408968ef/ISO-3103-1980.pdf"
+   },
+   "LI": {
+    "label": "Li Y. ואחרים (2022). Effect of Fixation Methods on Biochemical Characteristics of Green Teas. Foods 11(11), 1582",
+    "url": "https://doi.org/10.3390/foods11111582"
+   },
+   "THIE": {
+    "label": "THIE Inventory List of Herbals Considered as Food, 22.6.2023",
+    "url": "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf"
+   },
+   "XUE": {
+    "label": "Xue J. ואחרים (2023). Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea. Food Chemistry X, 100943",
+    "url": "https://doi.org/10.1016/j.fochx.2023.100943"
+   }
+  }
+ },
+ "Matricaria chamomilla": {
+  "he": "בבונג דו־גוני (קמומיל)",
+  "sections": [
+   {
+    "title": "מה זה",
+    "text": "חומר הגלם הוא הקרקפות (התפרחות) המיובשות של הצמח, לפי ההגדרה של הפרמקופיאה האירופית שמובאת בדוח של EMA. ברשימת THIE מופיעים גם העשב, שמשמש רק בשילוב עם הפרחים, והזרעים.",
+    "src": [
+     "CHAM_AR",
+     "THIE"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד",
+    "text": "הקרקפות מיובשות, ולפעמים גם נחתכות לחלקים קטנים. לשתייה מכינים חליטה במים רותחים. פרטים על הקטיף ועל תנאי הייבוש לא נמצאו במקורות שנקראו.",
+    "src": [
+     "CHAM_AR",
+     "CHAM_MONO"
+    ]
+   },
+   {
+    "title": "התפקיד בתה (טעם, ארומה, צבע)",
+    "text": "הפרחים מכילים שמן אתרי כחול, ובו α-bisabolol (עד 50 אחוזים מהשמן), תחמוצות ביסבולול ו־chamazulene, וגם פלבונואידים כמו apigenin-7-glucoside. בחליטה עצמה יש בעיקר פלבונואידים וחומרים ריריים, ורק כ־10 עד 15 אחוזים ממרכיבי השמן האתרי. תיאור ישיר של הטעם או הצבע של החליטה לא נמצא במקורות שנקראו.",
+    "src": [
+     "CHAM_AR"
+    ]
+   },
+   {
+    "title": "כמויות",
+    "text": "לפי EMA, למבוגרים ולמתבגרים 1.5 עד 4 גרם ב־150 מ\"ל מים רותחים, 3 עד 4 פעמים ביום. לילדים בגיל 6 חודשים עד שנתיים 0.5 עד 1 גרם, בגיל 2 עד 6 1 עד 1.5 גרם, ובגיל 6 עד 12 1.5 עד 3 גרם, 2 עד 4 פעמים ביום. אלה מינונים של מוצר צמחי רפואי.",
+    "src": [
+     "CHAM_MONO"
+    ]
+   },
+   {
+    "title": "שימוש במצבים שונים",
+    "text": "EMA מכירה בשימוש מסורתי, שמבוסס רק על שימוש ממושך, בחמישה מצבים. תלונות עיכול קלות כמו נפיחות, תסמיני הצטננות (בשאיפת אדים), כיבים ודלקות קלים בפה ובגרון, גירוי עור וריריות באזור פי הטבעת ואיברי המין, ודלקות עור קלות, כוויות שמש ופצעים שטחיים. לשתייה מתאים רק השימוש הראשון.",
+    "src": [
+     "CHAM_MONO"
+    ]
+   },
+   {
+    "title": "עם מה הוא עובד",
+    "text": "הבבונג נכלל ברשימת הצמחים של EMA לתערובות תה לעיכול, לצד נענע חריפה, מליסה, שומר, אניס, כרוויה, ליקוריץ, לואיזה ועוד.",
+    "src": [
+     "SPECDIG"
+    ]
+   },
+   {
+    "title": "בטיחות",
+    "text": "אסור לרגישים לצמחים ממשפחת המורכבים (Asteraceae). דווחו תגובות אלרגיות. השתייה לא נבדקה בתינוקות מתחת לגיל 6 חודשים. לפי EMA, הבטיחות של תה בבונג בהריון ובהנקה נקבעה.",
+    "src": [
+     "CHAM_MONO"
+    ]
+   }
+  ],
+  "proc": [
+   {
+    "img": "img/proc-flores-matricariae-by-danny-s-002-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] פרחי בבונג מיובשים",
+    "page": "https://commons.wikimedia.org/wiki/File:Flores_Matricariae_by_Danny_S._-_002.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Danny Steven S."
+   }
+  ],
+  "sources": {
+   "CHAM_AR": {
+    "label": "EMA, Assessment report on Matricaria recutita L., flos, סופי, 7.7.2015, EMA/HMPC/55837/2011",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf"
+   },
+   "CHAM_MONO": {
+    "label": "EMA, European Union herbal monograph on Matricaria recutita L., flos, סופי, 7.7.2015, EMA/HMPC/55843/2011",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf"
+   },
+   "SPECDIG": {
+    "label": "EMA, European Union herbal monograph on Species digestivae (תערובות תה לעיכול), סופי, 21.3.2022, EMA/HMPC/180400/2018",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-species-digestivae_en.pdf"
+   },
+   "THIE": {
+    "label": "THIE Inventory List of Herbals Considered as Food, 22.6.2023",
+    "url": "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf"
+   }
+  }
+ },
+ "Mentha × piperita": {
+  "he": "נענע חריפה (Peppermint)",
+  "sections": [
+   {
+    "title": "מה זה",
+    "text": "העלה המיובש, שלם או חתוך. הצמח נחשב להכלאה בין Mentha spicata לנענת המים (Mentha aquatica).",
+    "src": [
+     "MINT_AR"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד",
+    "text": "העלים מיובשים ולפעמים נחתכים. הפרמקופיאה דורשת לפחות 12 מ\"ל שמן אתרי לק\"ג בעלה שלם, ולפחות 9 מ\"ל לק\"ג בעלה חתוך.",
+    "src": [
+     "MINT_AR"
+    ]
+   },
+   {
+    "title": "התפקיד בתה (טעם, ארומה, צבע)",
+    "text": "הצמח מתואר כארומטי מאוד. המרכיבים העיקריים בשמן האתרי הם מנתול (30 עד 55 אחוזים) ומנתון (14 עד 32 אחוזים). בחליטה של עלים מיובשים נמצאו כ־21 אחוזים מהשמן האתרי המקורי.",
+    "src": [
+     "MINT_AR"
+    ]
+   },
+   {
+    "title": "כמויות",
+    "text": "למבוגרים 1.5 עד 3 גרם ב־150 מ\"ל מים רותחים, 3 פעמים ביום. למתבגרים 1 עד 2 גרם, ולילדים בגיל 4 עד 11 1 עד 1.5 גרם. לא מומלץ מתחת לגיל 4. הנתונים לקוחים מטיוטה של EMA.",
+    "src": [
+     "MINT_MONO"
+    ]
+   },
+   {
+    "title": "שימוש במצבים שונים",
+    "text": "EMA מכירה בשימוש מסורתי להקלה על הפרעות עיכול כמו קשיי עיכול וגזים, על סמך שימוש ממושך בלבד.",
+    "src": [
+     "MINT_MONO"
+    ]
+   },
+   {
+    "title": "עם מה הוא עובד",
+    "text": "נענע חריפה נכללת ברשימת הצמחים של EMA לתערובות תה לעיכול, לצד בבונג, מליסה, שומר, אניס, כרוויה ועוד. ברשימה מופיע העשב (herba) ולא רק העלה.",
+    "src": [
+     "SPECDIG"
+    ]
+   },
+   {
+    "title": "בטיחות",
+    "text": "מי שסובל מצרבת (רפלוקס) צריך להימנע, כי הצרבת עלולה להחמיר. מי שיש לו אבני מרה צריך להיזהר. בהריון ובהנקה לא מומלץ, בגלל מחסור בנתונים.",
+    "src": [
+     "MINT_MONO"
+    ]
+   }
+  ],
+  "proc": [
+   {
+    "img": "img/proc-menthae-piperitae-folium-008182-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] עלי נענע חריפה מיובשים",
+    "page": "https://commons.wikimedia.org/wiki/File:Menthae_piperitae_folium_008182.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "artist": "Rillke"
+   }
+  ],
+  "sources": {
+   "MINT_AR": {
+    "label": "EMA, Assessment report on Mentha x piperita L., folium and aetheroleum, Revision 1, 15.1.2020, EMA/HMPC/522409/2013",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-mentha-x-piperita-l-folium-and-aetheroleum-revision-1_en.pdf"
+   },
+   "MINT_MONO": {
+    "label": "EMA, European Union herbal monograph on Mentha x piperita L., folium, טיוטה (Revision 1), 23.2.2017, EMA/HMPC/572705/2014",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/draft-european-union-herbal-monograph-mentha-x-piperita-l-folium-revision-1_en.pdf"
+   },
+   "SPECDIG": {
+    "label": "EMA, European Union herbal monograph on Species digestivae (תערובות תה לעיכול), סופי, 21.3.2022, EMA/HMPC/180400/2018",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-species-digestivae_en.pdf"
+   }
+  }
+ },
+ "Hibiscus sabdariffa": {
+  "he": "היביסקוס (רוזלה, כרכדה)",
+  "sections": [
+   {
+    "title": "מה זה",
+    "text": "החלק שמשמש למשקה הוא גביעי הפרח האדומים (calyces). בעולם המשקה נקרא בשמות שונים, כמו hibiscus tea, sorrel tea, flor de jamaica ו־bissap.",
+    "src": [
+     "THIE",
+     "JOS"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד",
+    "text": "הגביעים נקטפים כשלושה עד ארבעה חודשים אחרי שהצמח מתחיל לגדול. את הגביעים הטריים מקפיאים או מייבשים בשמש, באוויר או בהקפאה־ייבוש. בסודן מכינים \"תה חמוץ\" מגביעים מיובשים טחונים.",
+    "src": [
+     "JOS"
+    ]
+   },
+   {
+    "title": "התפקיד בתה (טעם, ארומה, צבע)",
+    "text": "בהשריה במים הגביעים נותנים צבע אדום עז וטעם חמצמץ נעים, ולכן משמשים גם כחומר טעם וצבע טבעי. הגביעים עשירים באנתוציאנינים ובחומצות אורגניות. הסקירה מונה ארבעה אנתוציאנינים בגביע, delphinidin-3-sambubioside, cyanidin-3-sambubioside, delphinidin-3-glucoside ו־cyanidin-3-glucoside.",
+    "src": [
+     "JOS"
+    ]
+   },
+   {
+    "title": "כמויות",
+    "text": "כמות לכוס לא נמצאה במקור שנקרא.",
+    "src": []
+   },
+   {
+    "title": "שימוש במצבים שונים",
+    "text": "הסקירה מציינת שהתה בסודן נחשב לבעל תכונות רפואיות, בלי פירוט. לא מצאתי מונוגרפיה של EMA על הצמח.",
+    "src": [
+     "JOS"
+    ]
+   },
+   {
+    "title": "עם מה הוא עובד",
+    "text": "לא נמצא מקור אמין בשלב זה.",
+    "src": []
+   },
+   {
+    "title": "בטיחות",
+    "text": "לא נבדק בשלב זה.",
+    "src": []
+   }
+  ],
+  "proc": [
+   {
+    "img": "img/proc-dried-herbs-2026-05-24-philippines-01-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] גביעי היביסקוס מיובשים",
+    "page": "https://commons.wikimedia.org/wiki/File:Dried_herbs_2026-05-24_Philippines_01.jpg",
+    "license": "CC BY 4.0",
+    "artist": "P1898"
+   }
+  ],
+  "sources": {
+   "JOS": {
+    "label": "Chew L.Y. ואחרים (2024). The Potential of Roselle (Hibiscus sabdariffa) Plant in Industrial Applications. Journal of Oleo Science 73(3), 275",
+    "url": "https://doi.org/10.5650/jos.ess23111"
+   },
+   "THIE": {
+    "label": "THIE Inventory List of Herbals Considered as Food, 22.6.2023",
+    "url": "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf"
+   }
+  }
+ },
+ "Aspalathus linearis": {
+  "he": "רויבוס",
+  "sections": [
+   {
+    "title": "מה זה",
+    "text": "העלים והגבעולים המיובשים של Aspalathus linearis, שגדל באזורי הפינבוס עם גשמי חורף בדרום אפריקה. יש שתי צורות, רויבוס מחומצן (אדום) ורויבוס ירוק שלא עבר חמצון.",
+    "src": [
+     "ROOI"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד, רויבוס אדום",
+    "text": "החומר מגיע למשטח העיבוד עד 72 שעות מהקטיף, ונחתך לחלקים של 1 עד 10 מ\"מ. מסדרים אותו בערימות בשמש, מרטיבים עד ש־60 אחוזים מהמשקל הם מים, מועכים והופכים כדי לעודד חמצון. הטמפרטורה לא עולה על 42 מעלות. אחרי 12 עד 16 שעות, כשיש ריח מתקתק וצבע אדום־לבנה, פורשים את החומר לייבוש בשמש עד לחות של פחות מ־10 אחוזים. לפני הייצוא מערבבים אצוות, מנפים, מטפלים באדים כדי להוריד את העומס המיקרוביאלי ומייבשים שוב.",
+    "src": [
+     "ROOI"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד, רויבוס ירוק",
+    "text": "החומר מגיע לעיבוד עד 5 שעות מהקטיף, נחתך ונפרש מיד לייבוש, בלי חמצון בכלל. הלחות הסופית נמוכה מ־5 אחוזים.",
+    "src": [
+     "ROOI"
+    ]
+   },
+   {
+    "title": "התפקיד בתה (טעם, ארומה, צבע)",
+    "text": "השם (שיח אדום) נובע מהצבע האדום שנוצר בחמצון של האנזימים בצמח. הפלבונואיד העיקרי ברויבוס ירוק הוא aspalathin, וכמותו יורדת בחמצון. בדרום אפריקה פותח \"גלגל טעמים\" עם 27 תיאורי טעם ותחושה.",
+    "src": [
+     "ROOI"
+    ]
+   },
+   {
+    "title": "כמויות",
+    "text": "כמות לכוס לא נמצאה במקור שנקרא.",
+    "src": []
+   },
+   {
+    "title": "שימוש במצבים שונים",
+    "text": "לא נמצא מקור אמין בשלב זה.",
+    "src": []
+   },
+   {
+    "title": "עם מה הוא עובד",
+    "text": "לפי מסמך ה־PDO, הרויבוס עצמו לא מכיל חומרים משמרים או צבע, אבל מערבבים אותו לעיתים קרובות עם צמחים אחרים או עם תה, ולפעמים מוסיפים לו טעמים. תערובת יכולה להשתמש ב\"רויבוס\" כשם המוביל רק אם הרויבוס הוא הרכיב העיקרי והאחוזים מופיעים על האריזה.",
+    "src": [
+     "ROOI"
+    ]
+   },
+   {
+    "title": "בטיחות",
+    "text": "לא נבדק בשלב זה.",
+    "src": []
+   }
+  ],
+  "proc": [
+   {
+    "img": "img/proc-rooibos-tea-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] רויבוס אדום מעובד",
+    "page": "https://commons.wikimedia.org/wiki/File:Rooibos_tea.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "KENPEI"
+   }
+  ],
+  "sources": {
+   "ROOI": {
+    "label": "South African Rooibos Council, בקשה להגנת השם Rooibos / Red Bush כ־PDO לפי תקנה (EU) 1151/2012, ZA/PDO/0005/02427, 2018",
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/64210"
+   }
+  }
+ },
+ "Zingiber officinale": {
+  "he": "זנגביל",
+  "sections": [
+   {
+    "title": "מה זה",
+    "text": "קנה השורש (rhizome) של הזנגביל, שלם או חתוך, אחרי הסרה של שכבת השעם החיצונית, לפי הגדרת הפרמקופיאה שמובאת בדוח של EMA. ברשימת THIE הוא מופיע כשורשים.",
+    "src": [
+     "GING_AR",
+     "THIE"
+    ]
+   },
+   {
+    "title": "תהליך עיבוד",
+    "text": "מסירים את השעם ומייבשים. בזמן הייבוש והאחסון חלק מהגינג׳רולים הופכים לשוגאולים.",
+    "src": [
+     "GING_AR"
+    ]
+   },
+   {
+    "title": "התפקיד בתה (טעם, ארומה, צבע)",
+    "text": "החריפות מגיעה מהגינג׳רולים (4 עד 7.5 אחוזים), ובעיקר 6-gingerol. בנוסף יש שמן נדיף (1 עד 4 אחוזים) עם יותר ממאה חומרים, כמו α-zingiberene. הרכב השמן תלוי במקור הגידול.",
+    "src": [
+     "GING_AR"
+    ]
+   },
+   {
+    "title": "כמויות",
+    "text": "המונוגרפיה של EMA לא עוסקת בחליטה. היא נותנת מינונים לאבקת זנגביל, למשל 0.18 עד 1 גרם 3 פעמים ביום לתלונות עיכול. לכן אין כאן כמות לכוס תה.",
+    "src": [
+     "GING_MONO"
+    ]
+   },
+   {
+    "title": "שימוש במצבים שונים",
+    "text": "EMA מכירה בשימוש מסורתי, על סמך שימוש ממושך בלבד, בחמישה מצבים. מחלת תנועה, תלונות עיכול קלות ועוויתיות כמו נפיחות וגזים, ירידה זמנית בתיאבון, כאבי מפרקים קלים ותסמיני הצטננות.",
+    "src": [
+     "GING_MONO"
+    ]
+   },
+   {
+    "title": "עם מה הוא עובד",
+    "text": "לא נמצא מקור אמין בשלב זה.",
+    "src": []
+   },
+   {
+    "title": "בטיחות",
+    "text": "לא מומלץ מתחת לגיל 18, חוץ מהשימוש למחלת תנועה, שאפשרי מגיל 6. כאמצעי זהירות עדיף להימנע בהריון. הבטיחות בהנקה לא נקבעה.",
+    "src": [
+     "GING_MONO"
+    ]
+   }
+  ],
+  "proc": [
+   {
+    "img": "img/proc-dried-ginger-slices-1-jpg.webp",
+    "caption": "[לא אומת, מ־Wikimedia Commons] פרוסות זנגביל מיובשות",
+    "page": "https://commons.wikimedia.org/wiki/File:Dried_ginger_slices_(1).jpg",
+    "license": "CC0",
+    "artist": "Fumikas Sagisavas"
+   }
+  ],
+  "sources": {
+   "GING_AR": {
+    "label": "EMA, Assessment report on Zingiber officinale Roscoe, rhizoma, Revision 1, EMA/HMPC/765220/2022",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf"
+   },
+   "GING_MONO": {
+    "label": "EMA, European Union herbal monograph on Zingiber officinale Roscoe, rhizoma, Revision 1, EMA/HMPC/885789/2022",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf"
+   },
+   "THIE": {
+    "label": "THIE Inventory List of Herbals Considered as Food, 22.6.2023",
+    "url": "https://thie-online.eu/wp-content/uploads/THIE-Inventory-List.pdf"
+   }
+  }
+ }
+}

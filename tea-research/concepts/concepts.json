@@ -1,0 +1,785 @@
+[
+ {
+  "id": "belonging",
+  "he": "שייכות",
+  "en": "Belonging",
+  "def_": "התחושה שיש לי מקום בתוך קבוצה, תרבות או מרחב משותף.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "we highlight some of the problems of thinking about musical practices via notions of community and solidarity and suggest that equal attention should be paid to instances when music is associated with ambivalence and detachment rather than belonging.",
+    "note": "המאמר מוסיף צד נגדי חשוב: מוזיקה יכולה לייצר גם ריחוק ואמביוולנטיות, לא רק שייכות",
+    "src": "Negus K. & Román Velázquez P. (2002). Belonging and detachment: musical experience and the limits of identity. Poetics. מתוך הקבצים שלך",
+    "url": ""
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "collective_identity",
+  "he": "זהות קולקטיבית",
+  "en": "Collective identity",
+  "def_": "האופן שבו אנשים מזהים את עצמם כחלק מקבוצה בעלת מאפיינים ומשמעויות משותפים.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Fan activities directed toward pop music stars provide fans with a collective identity and a sense of belonging that surpasses their personal identities.",
+    "note": "דוגמה לזהות קולקטיבית סביב מוזיקה, מתוך מחקר על מעריצי K־פופ. לא הגדרה כללית של המושג",
+    "src": "Choi H.-j. et al. (2024). Behavioral Sciences 14(12):1136. גישה פתוחה",
+    "url": "https://doi.org/10.3390/bs14121136"
+   }
+  ],
+  "ev": {
+   "img": "/_blob/b0fc0462b929711e32484f5ac8680886",
+   "page": "https://doi.org/10.3390/bs14121136",
+   "license": "CC BY 4.0",
+   "artist": "Choi H.-j. et al. (2024), Behavioral Sciences",
+   "cap": "איור 3 מתוך המאמר, תוצאות בדיקת ההשערות. קו שחור רציף מובהק סטטיסטית, קו אדום מקווקו לא מובהק",
+   "note": "האיור מתוך המאמר שמצוטט במושג. הוא מראה את תוצאות המחקר, ולא את הזהות הקולקטיבית עצמה."
+  }
+ },
+ {
+  "id": "identification",
+  "he": "הזדהות",
+  "en": "Identification",
+  "def_": "זיהוי של משהו מעצמי במוזיקה, באדם אחר או בקבוצה.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "collective_memory",
+  "he": "זיכרון קולקטיבי",
+  "en": "Collective memory",
+  "def_": "זיכרונות וסיפורים שקבוצה משמרת ומעבירה באמצעות שירים ומסורות.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Maurice Halbwachs",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Halbwachs’ study of collective memory among musicians emphasized the importance of social frameworks of memory, without which the formation of musical memories (individual and collective) would be impossible",
+    "note": "הלבווקס עצמו חקר זיכרון קולקטיבי של מוזיקאים (1939). ההגדרה שלך מדברת על שירים ומסורות שקבוצה מעבירה, והמקור מדגיש את המסגרות החברתיות שמאפשרות זיכרון",
+    "src": "Orianne J.-F. & Eustache F. (2023). Collective memory: between individual systems of consciousness and social systems. Frontiers in Psychology. גישה פתוחה",
+    "url": "https://doi.org/10.3389/fpsyg.2023.1238272"
+   }
+  ],
+  "ev": {
+   "img": "/_blob/fd56d9eead526c964cdc73f73fb29ba3",
+   "page": "https://doi.org/10.3389/fpsyg.2023.1238272",
+   "license": "CC BY 4.0",
+   "artist": "Orianne J.-F. & Eustache F. (2023), Frontiers in Psychology",
+   "cap": "איור 1 מתוך המאמר, \"הזיכרון הקולקטיבי של המוזיקאים (Halbwachs, 1939)\"",
+   "note": "האיור מתוך המאמר שמצוטט במושג."
+  }
+ },
+ {
+  "id": "imagined",
+  "he": "קהילות מדומיינות",
+  "en": "Imagined communities",
+  "def_": "תחושת השתייכות לאנשים שאינני מכירה אישית, אך אני מרגישה שיש בינינו קשר.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Benedict Anderson",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "It is imagined because the members of even the smallest nation will never know most of their fellow-members, meet them, or even hear of them, yet in the minds of each lives the image of their communion.",
+    "note": "אנדרסון טבע את המושג לגבי האומה. ההרחבה לקהילות של מאזינים היא שלך",
+    "src": "Anderson B. (1983/2006). Imagined Communities, פרק המבוא. מתוך הקבצים שלך (Benedict Anderson.pdf)",
+    "url": ""
+   }
+  ],
+  "ev": {
+   "img": "concepts/img/p_anderson.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:Benedict_Anderson_at_the_UCD_School_of_Sociology_(3%C3%974_crop).png",
+   "license": "CC BY 3.0",
+   "artist": "UCD School of Sociology",
+   "cap": "[לא אומת, מ־Wikimedia Commons] בנדיקט אנדרסון",
+   "note": "דיוקן של ההוגה שהמקור במושג מזכיר."
+  }
+ },
+ {
+  "id": "subculture",
+  "he": "תת־תרבות",
+  "en": "Subculture",
+  "def_": "קבוצה המפתחת זהות, סמלים, ערכים וסגנון ייחודיים, לעיתים סביב מוזיקה.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "A subculture is a group within a larger culture that possesses distinct beliefs and behaviors.",
+    "note": "המקור לא מזכיר מוזיקה במפורש",
+    "src": "Britannica, \"subculture\", Encyclopaedia Britannica, עודכן 1.11.2026",
+    "url": "https://www.britannica.com/topic/subculture"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "taste",
+  "he": "טעם תרבותי",
+  "en": "Cultural taste",
+  "def_": "כיצד העדפות מוזיקליות מבטאות זהות אישית, מעמד, רקע חברתי או השתייכות.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Pierre Bourdieu",
+  "status": "verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "one’s own particular taste comes from the milieu and social class in which one lives—that is, one’s field.",
+    "note": "",
+    "src": "Britannica, \"Pierre Bourdieu\", Encyclopaedia Britannica, עודכן 24.10.2026",
+    "url": "https://www.britannica.com/biography/Pierre-Bourdieu"
+   }
+  ],
+  "ev": {
+   "img": "concepts/img/p_bourdieu.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierre_Bourdieu_(1).jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bernard Lambert",
+   "cap": "[לא אומת, מ־Wikimedia Commons] פייר בורדייה",
+   "note": "דיוקן של ההוגה שהמקור במושג מזכיר."
+  }
+ },
+ {
+  "id": "capital",
+  "he": "הון תרבותי",
+  "en": "Cultural capital",
+  "def_": "ידע, מיומנויות והיכרות עם מוזיקה שעשויים להשפיע על מעמדו של אדם בקבוצה.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Pierre Bourdieu",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Bourdieu argued that those with high social and cultural capital (or status) are the arbiters of taste and that one’s own particular taste comes from the milieu and social class in which one lives",
+    "note": "בורדייה מתאר הון תרבותי וטעם באופן כללי. ההחלה על ידע מוזיקלי היא שלך",
+    "src": "Britannica, \"Pierre Bourdieu\", Encyclopaedia Britannica, עודכן 24.10.2026",
+    "url": "https://www.britannica.com/biography/Pierre-Bourdieu"
+   }
+  ],
+  "ev": {
+   "img": "concepts/img/p_bourdieu.webp",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierre_Bourdieu_(1).jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bernard Lambert",
+   "cap": "[לא אומת, מ־Wikimedia Commons] פייר בורדייה",
+   "note": "דיוקן של ההוגה שהמקור במושג מזכיר."
+  }
+ },
+ {
+  "id": "resonance",
+  "he": "תהודה רגשית",
+  "en": "Emotional resonance",
+  "def_": "תחושת חיבור שנוצרת כאשר מוזיקה מעוררת רגשות בעלי משמעות אצל אנשים שונים.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "synchrony",
+  "he": "סנכרון חברתי",
+  "en": "Social synchrony",
+  "def_": "תיאום בין אנשים דרך קצב, תנועה, שירה או פעילות מוזיקלית משותפת.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Tarr, Launay & Dunbar",
+  "status": "verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "we review evidence supporting two thus far independently investigated mechanisms for this social bonding effect: self-other merging as a consequence of inter-personal synchrony, and the release of endorphins during exertive rhythmic activities including musical interaction.",
+    "note": "",
+    "src": "Tarr B., Launay J. & Dunbar R.I.M. (2014). Music and social bonding: “self-other” merging and neurohormonal mechanisms. Frontiers in Psychology 5:1096. גישה פתוחה",
+    "url": "https://doi.org/10.3389/fpsyg.2014.01096"
+   }
+  ],
+  "ev": {
+   "img": "/_blob/961193ac0d2db2dc8282c16dcabdc2a7",
+   "page": "https://doi.org/10.3389/fpsyg.2014.01096",
+   "license": "CC BY 4.0",
+   "artist": "Tarr B., Launay J. & Dunbar R.I.M. (2014), Frontiers in Psychology",
+   "cap": "איור 1 מתוך המאמר, תרשים של הכיוון האפשרי של הסיבתיות והקשר בין המנגנונים שמאחורי ההשפעה של מוזיקה על קשר חברתי",
+   "note": "האיור מתוך המאמר שמצוטט במושג. התרשים מראה מוזיקה, מאמץ וסנכרון, מערכת האופיואידים ומיזוג עצמי־אחר, ובסוף קשר חברתי."
+  }
+ },
+ {
+  "id": "musical_identity",
+  "he": "זהות מוזיקלית",
+  "en": "Musical identity",
+  "def_": "התפקיד שמוזיקה ממלאת בהגדרה העצמית של אדם ובאופן שבו הוא מציג את עצמו לאחרים.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Simon Frith, Tia DeNora",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "Rereading these works, we can see music providing a resource in and through which agency and identity are produced.",
+    "note": "",
+    "src": "DeNora T. (2000). Music in Everyday Life. Cambridge University Press. מתוך הקבצים שלך (music in everyday life.pdf)",
+    "url": ""
+   },
+   {
+    "verdict": "partial",
+    "quote": "There is, or was, as Simon Frith (1996) has pointed out, an assumption about ‘‘a necessary flow’’ from social identity to musical expression.",
+    "note": "Negus ו־Román Velázquez מבקרים את ההנחה שזהות חברתית \"זורמת\" ישר לטעם מוזיקלי",
+    "src": "Negus K. & Román Velázquez P. (2002). Belonging and detachment: musical experience and the limits of identity. Poetics. מתוך הקבצים שלך",
+    "url": ""
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "place",
+  "he": "תחושת מקום",
+  "en": "Sense of place",
+  "def_": "האופן שבו מוזיקה מעניקה משמעות למקום פיזי או מחזקת קשר רגשי אליו.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "third_space",
+  "he": "מרחב שלישי",
+  "en": "Third space",
+  "def_": "מרחב מפגש חברתי מחוץ לבית ולעבודה, למשל מועדון מוזיקה או מקום מפגש קבוע.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Ray Oldenburg",
+  "status": "verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "“The first place” refers to home living space, “the second place” refers to the workplace, and “the third place” refers to informal public gathering places apart from the first and second places.",
+    "note": "המונח המקורי של אולדנבורג הוא third place. המאמר מצטט את ספרו The Great Good Place",
+    "src": "Tu J.-C., Lin K.-C. & Chen H.-Y. (2020). Investigating the Relationship between the Third Places and the Level of Happiness for Seniors in Taiwan. IJERPH 17(4):1172. גישה פתוחה",
+    "url": "https://doi.org/10.3390/ijerph17041172"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "rituals",
+  "he": "טקסים קולקטיביים",
+  "en": "Collective rituals",
+  "def_": "פעולות חוזרות ומשותפות, כמו שירה בהופעה, המחזקות זהות וחוויה קבוצתית.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "nostalgia",
+  "he": "נוסטלגיה קולקטיבית",
+  "en": "Collective nostalgia",
+  "def_": "געגוע לעבר שמזוהה עם קבוצה, דור או תרבות, לעיתים באמצעות מוזיקה.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Experiencing nostalgia may improve self-esteem, increase positive moods, and create a stronger sense of belonging.",
+    "note": "המקור מתאר נוסטלגיה אישית. הממד הקולקטיבי, של קבוצה או דור, לא מוזכר. הקשר לשייכות מאושר",
+    "src": "Britannica, \"nostalgia\" (psychology)",
+    "url": "https://www.britannica.com/science/nostalgia"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "recognition",
+  "he": "הכרה הדדית",
+  "en": "Mutual recognition",
+  "def_": "התחושה שאחרים רואים, מבינים ומכירים בזהות או בחוויה שלי.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "emotional_comm",
+  "he": "קהילות רגשיות",
+  "en": "Emotional communities",
+  "def_": "קבוצות שחולקות דרכים דומות לבטא, לפרש או לייחס משמעות לרגשות.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "boundaries",
+  "he": "גבולות שייכות",
+  "en": "Boundaries of belonging",
+  "def_": "מה קובע מי נחשב חלק מקבוצה מוזיקלית, ומי מרגיש מחוץ לה.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "self_rep",
+  "he": "ייצוג עצמי",
+  "en": "Self-representation",
+  "def_": "השימוש במוזיקה כדי לבטא זהות אישית או קבוצתית ולהשמיע קול במרחב החברתי.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "strangers",
+  "he": "אינטימיות בין זרים",
+  "en": "Intimacy between strangers",
+  "def_": "תחושת קרבה רגעית או משמעותית בין אנשים שאינם מכירים, בעקבות חוויה משותפת.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "tech_self",
+  "he": "מוזיקה כטכנולוגיה של העצמי",
+  "en": "Music as a technology of the self",
+  "def_": "אנשים משתמשים במוזיקה ככלי אקטיבי לוויסות מצב רוח, לבניית זהות, לזיכרון ולמעבר בין מצבים (מתוך תרגיל 4 שלך).",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "Tia DeNora",
+  "status": "verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "Using music as a resource for creating and sustaining ontological security, and for entraining and modulating mood and levels of distress ... Building and deploying musical montages is part of a repertory of strategies for coping and for generating pleasure, creating occasion, and affirming self- and group identity.",
+    "note": "\"Music as a technology of self\" הוא שם הפרק השלישי בספר",
+    "src": "DeNora T. (2000). Music in Everyday Life. Cambridge University Press. מתוך הקבצים שלך (music in everyday life.pdf)",
+    "url": ""
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "scene",
+  "he": "סצנה מוזיקלית",
+  "en": "Music scene",
+  "def_": "",
+  "def_from": "",
+  "thinker": "Will Straw, Andy Bennett & Richard Peterson",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Many struggles around “authenticity” in contemporary music scenes (Peterson 1997; Bennett and Peterson 2004), as they have been defined following initial work by Will Straw (2004), also are based on the binary between the pure and the impure.",
+    "note": "אין הגדרה למושג בקבצים שלך. המקור מזכיר את ההוגים שהגדירו \"סצנה\" ואת המאבק על אותנטיות בתוכה",
+    "src": "Picaud M. (2022). Framing performance and fusion: how music venues’ materiality and intermediaries shape music scenes. American Journal of Cultural Sociology. גישה פתוחה",
+    "url": "https://doi.org/10.1057/s41290-022-00151-8"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "neotribe",
+  "he": "ניאו־שבטיות",
+  "en": "Neo-tribalism",
+  "def_": "",
+  "def_from": "",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "omnivore",
+  "he": "אומניווריות תרבותית",
+  "en": "Cultural omnivorousness",
+  "def_": "",
+  "def_from": "",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "post_sub",
+  "he": "פוסט־תת־תרבות",
+  "en": "Post-subculture",
+  "def_": "",
+  "def_from": "",
+  "thinker": "",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Post-subcultural researchers argued that the previous subcultural theory was too rigid in its interpretation of youth cultures as mere products of class and believed that they were better positioned to exemplify how media and consumerism had given rise to “new reflexive forms of cultural identity”",
+    "note": "אין הגדרה למושג בקבצים שלך. זה מה שהמקור אומר על הגישה",
+    "src": "Pereira Soares M. (2025). Revisiting the subcultural/post-subcultural debate. Journal of Youth Studies / SAGE. גישה פתוחה",
+    "url": "https://doi.org/10.1177/13678779251330915"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "hybridity",
+  "he": "היברידיות",
+  "en": "Hybridity",
+  "def_": "כשתרבויות מוזיקליות נפגשות, לא נוצרת פשרה אלא זהות חדשה בעלת אופי משלה (מתוך תרגיל 4 שלך).",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "In anthropology, hybridity refers to the fusion of diverse cultures or traditions. This concept explores the dissolution of rigid cultural boundaries and the intermixture of various identities.",
+    "note": "המקור מדבר על תרבויות באופן כללי. ההחלה על מוזיקה היא שלך",
+    "src": "Britannica, \"hybridity\" (anthropology)",
+    "url": "https://www.britannica.com/topic/hybridity"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "participatory",
+  "he": "תרבות משתתפת",
+  "en": "Participatory culture",
+  "def_": "",
+  "def_from": "",
+  "thinker": "Henry Jenkins",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Initially developed in reference to television fandoms, Henry Jenkins’ (1992, 2006) concept of participatory culture was popularized in the 2000s as shorthand for the Internet’s potential to radically democratize cultural production.",
+    "note": "אין הגדרה למושג בקבצים שלך. זה מה שהמקור אומר על מקורו",
+    "src": "Mannell K. & Smith E.T. (2022). Alternative Social Media and the Complexities of a More Participatory Culture. Social Media + Society. גישה פתוחה",
+    "url": "https://doi.org/10.1177/20563051221122448"
+   }
+  ],
+  "ev": {
+   "img": "/_blob/dac04fb4b2496586e3cc00b7705dc930",
+   "page": "https://commons.wikimedia.org/wiki/File:Dr._Henry_Jenkins_(14390001911).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Peabody Awards (חשבון ה־Flickr של הפרס)",
+   "cap": "[לא אומת, מ־Wikimedia Commons] הנרי ג׳נקינס בטקס פרסי פיבודי, 2014",
+   "note": "דיוקן של ההוגה שהמקור במושג מזכיר."
+  }
+ },
+ {
+  "id": "diaspora",
+  "he": "דיאספורה",
+  "en": "Diaspora",
+  "def_": "כיצד מוזיקה שומרת על קשר לארץ מוצא ובו־זמנית יוצרת זהות חדשה במקום החדש.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "partly_verified",
+  "checks": [
+   {
+    "verdict": "partial",
+    "quote": "Diasporas frequently maintain a relationship with their place of origin and between scattered groups.",
+    "note": "המקור מגדיר דיאספורה באופן כללי, לא דרך מוזיקה",
+    "src": "Britannica, \"diaspora\", Encyclopaedia Britannica, עודכן 26.11.2026",
+    "url": "https://www.britannica.com/topic/diaspora-social-science"
+   }
+  ],
+  "ev": null
+ },
+ {
+  "id": "fandom",
+  "he": "פאנדום",
+  "en": "Fandom",
+  "def_": "מרחבים פיזיים ודיגיטליים שבהם מעריצים יוצרים קהילה חזקה סביב אמנים או סגנונות.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "verified",
+  "checks": [
+   {
+    "verdict": "supported",
+    "quote": "Fan activities directed toward pop music stars provide fans with a collective identity and a sense of belonging that surpasses their personal identities.",
+    "note": "המחקר עוסק במעריצי K־פופ",
+    "src": "Choi H.-j. et al. (2024). Do K-Pop Consumers’ Fandom Activities Affect Their Happiness, Listening Intention, and Loyalty? Behavioral Sciences 14(12):1136. גישה פתוחה",
+    "url": "https://doi.org/10.3390/bs14121136"
+   }
+  ],
+  "ev": {
+   "img": "/_blob/a0ef97f38a694c7f81561f1bc9d92a9f",
+   "page": "https://doi.org/10.3390/bs14121136",
+   "license": "CC BY 4.0",
+   "artist": "Choi H.-j. et al. (2024), Behavioral Sciences",
+   "cap": "איור 2 מתוך המאמר, מודל המחקר, פעילויות פאנדום של צרכני K־פופ באינטרנט ומחוצה לו, והקשר שלהן לאושר, לכוונת ההאזנה ולנאמנות",
+   "note": "האיור מתוך המאמר שמצוטט במושג."
+  }
+ },
+ {
+  "id": "generations",
+  "he": "דוריות",
+  "en": "Generational identity",
+  "def_": "כיצד דורות שונים משתמשים במוזיקה כדי לבנות שייכות משלהם (ולעיתים להתנגד לדור הקודם).",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "glocal",
+  "he": "גלובליזציה מול לוקליות",
+  "en": "Globalization vs. locality",
+  "def_": "המתח בין מוזיקה גלובלית אחידה לבין ביטויים מקומיים שמחזקים זהות מקומית.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "exclusion",
+  "he": "נורמות והדרה",
+  "en": "Norms & exclusion",
+  "def_": "מי נחשב \"שלנו\" ומי נשאר בחוץ בתוך סצנות מוזיקליות (מגדר, מוצא, מעמד, גיל).",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null
+ },
+ {
+  "id": "cultural_identity",
+  "he": "זהות תרבותית",
+  "en": "Cultural Identity",
+  "def_": "הדרך שבה מוזיקה מעצבת ומבטאת \"מי אני\" כחלק מקבוצה תרבותית.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 7",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "collective_identity",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "group_belonging",
+  "he": "שייכות קבוצתית",
+  "en": "Group Belonging",
+  "def_": "התחושה של \"אני חלק מ…\" דרך סגנון מוזיקלי, לבוש, שפה, ריקוד או מנהגים.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 7",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "belonging",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "ritual",
+  "he": "ריטואל",
+  "en": "Ritual",
+  "def_": "הופעות חיות, שירה משותפת, מחולות, פסטיבלים ותפילות מוזיקליות כמעשים שמחזקים שייכות.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 7",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "rituals",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "authenticity",
+  "he": "אותנטיות",
+  "en": "Authenticity",
+  "def_": "השאלה \"מה נחשב מוזיקה 'אמיתית' של תרבות מסוימת?\" ואיך זה משפיע על תחושת השייכות. בתוך קבוצות מוזיקליות יש מאבק מתמיד על \"מי אמיתי\" ומי \"לא באמת שייך\". מתקשר לשייכות דרך גבולות: מה נחשב אותנטי ולכן מקנה שייכות, ומה נחשב מסחרי או מזויף.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמודים 6 ו־7",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "boundaries",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "spaces_belonging",
+  "he": "מרחבים של שייכות",
+  "en": "Spaces of Belonging",
+  "def_": "מועדונים, במות, רחובות, אפליקציות, פלייליסטים משותפים. המקומות שבהם השייכות מתרחשת.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 7",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "third_space",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "resistance",
+  "he": "מוזיקה כהתנגדות",
+  "en": "Music as Resistance",
+  "def_": "שימוש במוזיקה כדי לבטא מחאה, זהות מיעוט או התנגדות לתרבות ההגמונית. הרבה קבוצות משתמשות במוזיקה כדי לבטא התנגדות ולחזק את השייכות הפנימית שלהן. מתקשר דרך שייכות שנבנית סביב \"אנחנו נגד משהו\" (נגד המיינסטרים, נגד חברה, נגד נורמות).",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמודים 6 ו־7",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "self_rep",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "b_stable",
+  "he": "שייכות יציבה",
+  "en": "",
+  "def_": "שייכות שנשארת לאורך זמן (למשל דרך מסורת, קהילה קבועה או חזרה מתמשכת).",
+  "def_from": "המחקר שלך, \"מחקר ד׳ תרגיל 2\" (שנה ד)",
+  "def_loc": "עמוד 9",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "b_temp",
+  "he": "שייכות זמנית",
+  "en": "",
+  "def_": "שייכות שקיימת רק ברגע מסוים (קונצרט, הפגנה, מסיבה) ונעלמת אחר כך.",
+  "def_from": "המחקר שלך, \"מחקר ד׳ תרגיל 2\" (שנה ד)",
+  "def_loc": "עמוד 9",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "b_imag",
+  "he": "שייכות מדומיינת",
+  "en": "",
+  "def_": "תחושת חיבור לאנשים שלא פגשת, רק כי אתם חולקים את אותה מוזיקה.",
+  "def_from": "המחקר שלך, \"מחקר ד׳ תרגיל 2\" (שנה ד)",
+  "def_loc": "עמוד 9",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": "imagined",
+  "added": "2026-12-05"
+ },
+ {
+  "id": "b_fragile",
+  "he": "שייכות שברירית",
+  "en": "",
+  "def_": "שייכות שיכולה להיסדק בקלות (למשל כשהמוזיקה הופכת לפוליטית, או כשאין לה עוגן).",
+  "def_from": "המחקר שלך, \"מחקר ד׳ תרגיל 2\" (שנה ד)",
+  "def_loc": "עמוד 9",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "symbiosis",
+  "he": "סימביוזה מטאפורית",
+  "en": "",
+  "def_": "סימביוזה מטאפורית היא קשר הדוק ושיתוף פעולה בין שני גורמים שונים (כמו סגנונות, מותגים או רעיונות), המזינים ומעצימים זה את זה כדי ליצור שלם חדש, מאוזן ומוצלח יותר.",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 1",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "layers",
+  "he": "שכבות",
+  "en": "",
+  "def_": "",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 2",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "media_translation",
+  "he": "תרגום בין מדיומים",
+  "en": "",
+  "def_": "",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 2",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "transposition",
+  "he": "טרנספוזיציה",
+  "en": "",
+  "def_": "",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 2",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "mapping",
+  "he": "מיפוי",
+  "en": "",
+  "def_": "",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 2",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ },
+ {
+  "id": "old_new",
+  "he": "ישן עם חדש",
+  "en": "",
+  "def_": "",
+  "def_from": "המחקר שלך, \"מחקר תרגיל מס׳ 3\" (שנה ד)",
+  "def_loc": "עמוד 2",
+  "thinker": "",
+  "status": "own_description",
+  "checks": [],
+  "ev": null,
+  "rel": null,
+  "added": "2026-12-05"
+ }
+]

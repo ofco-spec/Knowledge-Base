@@ -1,0 +1,1039 @@
+{
+ "translation_intro": "17 מושגים, שלושה מהם נשענים על מחקר והשאר התאמה לפי מושג.",
+ "parts": [
+  {
+   "id": "r-ts",
+   "sec": "research",
+   "title": "טעם ↔ צליל",
+   "items": [
+    {
+     "title": "טעם ↔ גובה צליל",
+     "basis": "research",
+     "sides": [
+      "טעם",
+      "גובה צליל"
+     ],
+     "text": "מתוק וחמוץ מתאימים לצלילים גבוהים, מר, מלוח ואומאמי לצלילים נמוכים יותר. סוג הטעם קובע בעיקר איזה גובה צליל בוחרים. גם העוצמה הנתפסת משפיעה, אבל פחות. ייתכן שהקשר עובר דרך הנעימות הרגשית של הטעם ושל הצליל. הרשימה המלאה של חומרי הגלם, עם תמונות, מופיעה מתחת לכרטיס.",
+     "quotes": [
+      {
+       "q": "sweetness and sourness tend to correspond with sounds that are higher in pitch whereas bitterness corresponds with lower-pitched sounds",
+       "src": "Wang Q.J. et al. (2016). Chemical Senses",
+       "url": "https://doi.org/10.1093/chemse/bjw007"
+      },
+      {
+       "q": "Taste quality, not concentration levels, had a significant effect on participants’ choice of pitch, but a significant positive correlation was observed between individual perceived taste intensity and pitch choice.",
+       "src": "Wang Q.J., Wang S., Spence C. (2016). “Turn Up the Taste”. Chemical Senses 41(4). CC BY 3.0",
+       "url": "https://doi.org/10.1093/chemse/bjw007"
+      },
+      {
+       "q": "such correspondences may be mediated by valence/pleasantness",
+       "src": "Wang Q.J., Wang S., Spence C. (2016). “Turn Up the Taste”. Chemical Senses 41(4). CC BY 3.0",
+       "url": "https://doi.org/10.1093/chemse/bjw007"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/6513264bbee47fe9dc476780bc1aa07d",
+       "cap": "גובה הצליל והעוצמה שנבחרו לכל טעם, Wang et al. 2016, איור 1, CC BY 3.0"
+      },
+      {
+       "img": "tea/img/t_china.webp",
+       "cap": "שולחן גונגפו צ׳ה"
+      },
+      {
+       "img": "design/img/s_freq.webp",
+       "cap": "גלי סינוס בתדרים שונים"
+      }
+     ],
+     "anchor": "x-taste"
+    },
+    {
+     "title": "פסקולים שהולחנו לטעם",
+     "basis": "research",
+     "sides": [
+      "מוזיקה",
+      "טעם"
+     ],
+     "text": "100 משתתפים שמעו 24 פסקולים שהולחנו כדי לעורר טעם מסוים, ובחרו איזה טעם מתאים לכל אחד. פסקולים מתוקים זוהו הכי טוב, 56.9% לעומת 25% במקרה. פסקולים מרים זוהו הכי פחות, 31.4%. בניסוי השני נמצא שהקשר עובר בחלקו דרך הנעימות (במתוק ובמר) ודרך רמת העוררות (בחמוץ). כלומר, מתוק קל יותר לתרגם לצליל ממר.",
+     "quotes": [
+      {
+       "q": "the sweet soundtracks most effectively evoked the taste intended by the composer (participants chose sweet 56.9% of the time for the sweet soundtracks), whereas the bitter soundtracks were the least effective (participants chose bitter 31.4% of the time for the bitter soundtracks)",
+       "src": "Wang Q.J., Woods A.T., Spence C. (2015). “What’s Your Taste in Music?”. i-Perception 6(6). CC BY 3.0",
+       "url": "https://doi.org/10.1177/2041669515622001"
+      },
+      {
+       "q": "Associations between soundtracks and tastes were partly mediated by pleasantness for the sweet and bitter tastes and partly by arousal for the sour tastes.",
+       "src": "Wang Q.J., Woods A.T., Spence C. (2015). “What’s Your Taste in Music?”. i-Perception 6(6). CC BY 3.0",
+       "url": "https://doi.org/10.1177/2041669515622001"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/17900cc7d016a05f2cfe35927c522ce9",
+       "cap": "התפלגות הבחירות לכל סוג פסקול, Wang, Woods & Spence 2015, איור 2, CC BY 3.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-tv",
+   "sec": "research",
+   "title": "טעם ↔ צבע, צורה ומרקם",
+   "items": [
+    {
+     "title": "טעם ↔ צבע, צורה ומרקם",
+     "basis": "research",
+     "sides": [
+      "טעם",
+      "צבע, צורה ומרקם"
+     ],
+     "text": "במחקר של Wan ואחרים (2014), עם 452 משתתפים מסין, הודו, מלזיה וארצות הברית, ורוד נקשר למתוק, ירוק לחמוץ, שחור למר ולבן למלוח. צלב, מלבן וריבוע התאימו למר, וענן, לב וכוכב למתוק. שני המרקמים התאימו למלוח, ואומאמי לא התאים לשום דבר. החוקרים משערים שסינים חושבים על תה חזק כשהם קוראים \"מר\". ההתאמה של אדום למתוק וצהוב לחמוץ נמצאה בשלושה מחקרים קודמים, אבל במחקר הזה היא לא הייתה מובהקת. במחקר של Ngo ואחרים (2013), כפי ש־Wan מסכמים אותו, משתתפים בריטים וקולומביאנים התאימו מיצים מתוקים יותר לצורות עגולות, וחמוצים יותר לצורות זוויתיות. החוקרים משערים שההבדל נובע מהצורות שהוצגו בכל מחקר. ההתאמות משתנות גם בין תרבויות, ואצל שבט ההימבה נמצא דפוס הפוך בשוקולד מר. את המאמר המקורי של Ngo לא הצלחתי לפתוח.",
+     "quotes": [
+      {
+       "q": "some colors were certainly more strongly associated with one taste than with other tastes, including black with bitter, green with sour, pink with sweet, and white with salty.",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "By contrast, the crossmodal associations consistently observed in these three previous studies, i.e., the red-sweet and yellow-sour associations, failed to reach significance in the present study.",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "there is some consistency between the results of these two studies (red-sweet and yellow-sour associations, for example), but also discrepancies",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "British and Colombian participants were found to associate sweeter fruit juices with rounder shapes while associating sourer-tasting fruit juices with more angular abstract shapes instead.",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "some shapes were more strongly associated with one taste than the others, including cross/rectangle/square with bitter, and cloud/heart/star with sweet.",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "one possible reason for the discrepancy between our results and the results of previous studies might be that these taste-shape correspondences depend to some degree on the particular shapes that are presented and on the total number of shapes presented.",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "For example, when seeing the word bitter, the Chinese might think of strong tea or traditional Chinese medicine, whereas people from the USA might think of black coffee.",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Front Psychol 5. CC BY",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/3865ae7f291b98d3ea4fec7c2540d078",
+       "cap": "15 הצורות ו־2 המרקמים במחקר, Wan et al. 2014, איור 1, CC BY"
+      },
+      {
+       "img": "/_blob/5f174920e2a546991313111d60be8675",
+       "cap": "אחוז הבחירה בכל טעם לכל צבע וצורה, Wan et al. 2014, איור 3, CC BY"
+      }
+     ],
+     "svg": [
+      "colour",
+      "shape"
+     ]
+    },
+    {
+     "title": "למה צבע מתקשר לטעם (סקירה)",
+     "basis": "research",
+     "sides": [
+      "צבע",
+      "טעם"
+     ],
+     "text": "מאמר סקירה מסכם שהקשר בין צבעים לטעמים בסיסיים עקבי באופן מפתיע בין אנשים. הוא מציע שני הסברים אפשריים. האחד, שלמדנו מהסביבה אילו צבעים מופיעים יחד עם אילו טעמים. השני, שהקשר עובר דרך הרגש. המחברים כותבים במפורש שהממצאים רלוונטיים במיוחד למעצבים.",
+     "quotes": [
+      {
+       "q": "While the internalization of the crossmodal statistics of the environment provides one appealing account for the existence of colour–taste correspondences, emotional mediation may also be relevant.",
+       "src": "Spence C., Levitan C.A. (2021). Explaining Crossmodal Correspondences Between Colours and Tastes. i-Perception 12(2). CC BY 4.0",
+       "url": "https://doi.org/10.1177/20416695211018223"
+      },
+      {
+       "q": "the growing awareness of the robustness of colour–taste correspondences would currently seem to be of particular relevance to those working in the fields of design and multisensory experiential marketing.",
+       "src": "Spence C., Levitan C.A. (2021). Explaining Crossmodal Correspondences Between Colours and Tastes. i-Perception 12(2). CC BY 4.0",
+       "url": "https://doi.org/10.1177/20416695211018223"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/24089f131108f7569e1798e98e52f470",
+       "cap": "תדירות הבחירה בכל צבע לכל טעם, מתוך Spence & Levitan 2021, איור 1, CC BY 4.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-shape",
+   "sec": "research",
+   "title": "צורה וטיפוגרפיה ↔ טעם",
+   "items": [
+    {
+     "title": "צורה עגולה ↔ מתוק, צורה זוויתית ↔ חמוץ",
+     "basis": "research",
+     "sides": [
+      "צורה",
+      "טעם"
+     ],
+     "text": "במחקר שנערך בבריטניה ובקולומביה, משתתפים התאימו צורות לטעמים. צורות עגולות, סימטריות ועם פחות רכיבים נבחרו כמתוקות ונעימות. צורות זוויתיות, א־סימטריות ועם יותר רכיבים נבחרו כחמוצות ולא נעימות. כלומר לא רק העיגול לעומת הזווית משפיע, אלא גם הסימטריה ומספר הרכיבים. המחקר בדק רק מתוק מול חמוץ.",
+     "quotes": [
+      {
+       "q": "The participants were more likely to judge those shapes that were rounder, symmetrical, and those shapes that had fewer elements as both pleasant and sweet.",
+       "src": "Salgado-Montejo A. et al. (2015). The sweetest thing. Frontiers in Psychology 6:1382. CC BY 4.0",
+       "url": "https://doi.org/10.3389/fpsyg.2015.01382"
+      },
+      {
+       "q": "Those shapes that were more angular, asymmetrical, and that had a greater number of elements, were more likely to be judged as both unpleasant and sour instead.",
+       "src": "Salgado-Montejo A. et al. (2015). The sweetest thing. Frontiers in Psychology 6:1382. CC BY 4.0",
+       "url": "https://doi.org/10.3389/fpsyg.2015.01382"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/2bda3286d4caa879cb4d817daeaf4818",
+       "cap": "שמונה הצורות שהוצגו למשתתפים, Salgado-Montejo et al. 2015, איור 1, CC BY 4.0"
+      }
+     ]
+    },
+    {
+     "title": "גופן עגול ↔ מתוק, גופן זוויתי ↔ מר, מלוח וחמוץ",
+     "basis": "research",
+     "sides": [
+      "טיפוגרפיה",
+      "טעם"
+     ],
+     "text": "משתתפים התאימו מילות טעם ל־12 גופנים על גביע מזון. גופנים עגולים הותאמו למילה מתוק, וגופנים זוויתיים למר, מלוח וחמוץ. בניסוי השני הגופנים העגולים גם נאהבו יותר ונקראו בקלות רבה יותר. החוקרים מסיקים שהאהדה לגופן היא חלק מההסבר לקשר בין גופן לטעם.",
+     "quotes": [
+      {
+       "q": "the participants matched rounder typefaces with the word “sweet,” while matching more angular typefaces with the taste words “bitter,” “salty,” and “sour.”",
+       "src": "Velasco C., Woods A.T., Hyndman S., Spence C. (2015). The Taste of Typeface. i-Perception 6(4). CC BY 3.0",
+       "url": "https://doi.org/10.1177/2041669515593040"
+      },
+      {
+       "q": "rounder typefaces are liked more and are judged easier to read than their more angular counterparts",
+       "src": "Velasco C., Woods A.T., Hyndman S., Spence C. (2015). The Taste of Typeface. i-Perception 6(4). CC BY 3.0",
+       "url": "https://doi.org/10.1177/2041669515593040"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/8c7ca01416e2bed85aef64a7a8127286",
+       "cap": "12 הגופנים, מעגולים (1 עד 6) לזוויתיים (7 עד 12), Velasco et al. 2015, איור 1, CC BY 3.0"
+      }
+     ]
+    },
+    {
+     "title": "אותו דפוס בגופנים סיניים",
+     "basis": "research",
+     "sides": [
+      "טיפוגרפיה",
+      "טעם"
+     ],
+     "text": "מחקר על אריזות עם גופנים סיניים מצא את אותו כיוון. גופן Yuan העגול בקו דק נטה למתוק. גופני Song בקו עבה נטו למר או לחריף, וגופני Hei בקו עבה למלוח. עובי הקו שינה את התוצאה, כך שהצורה לבדה לא מסבירה הכול. החוקרים רואים בזה אישור לדפוס עגול ↔ מתוק גם מחוץ לכתב הלטיני, לצד מאפיינים שתלויים בתרבות.",
+     "quotes": [
+      {
+       "q": "The rounded Yuan typeface with thin strokes tended toward sweetness. Bold Song typefaces tend toward bitterness or spiciness, while bold Hei typefaces tend toward saltiness.",
+       "src": "Sha C., Zhang Y., Zhong Q. (2026). Sweet Round, Spicy Sharp. Behavioral Sciences 16(6):913. CC BY 4.0",
+       "url": "https://doi.org/10.3390/bs16060913"
+      },
+      {
+       "q": "This confirms the common cross-modal perceptual pattern of ‘curvature-sweetness, angularity-non-sweetness’ across Chinese and English writing systems",
+       "src": "Sha C., Zhang Y., Zhong Q. (2026). Sweet Round, Spicy Sharp. Behavioral Sciences 16(6):913. CC BY 4.0",
+       "url": "https://doi.org/10.3390/bs16060913"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/6928949780c8fe79f703ddc77b28b084",
+       "cap": "האריזות שנבדקו לכל טעם, Sha et al. 2026, איור 2, CC BY 4.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-sv",
+   "sec": "research",
+   "title": "צליל ↔ צורה, גודל ובהירות",
+   "items": [
+    {
+     "title": "גובה צליל ↔ גודל, בהירות, צורה וניגודיות",
+     "basis": "research",
+     "sides": [
+      "גובה ועוצמת צליל",
+      "גודל, בהירות, צורה וניגודיות"
+     ],
+     "text": "מחקר רב מראה שגובה צליל מתאים לממדים חזותיים. אנשים מתאימים באופן עקבי צלילים גבוהים לעצמים קטנים, בהירים וגבוהים במרחב, וצלילים חזקים יותר לגירויים חזותיים בניגודיות גבוהה יותר. לגבי גוון הצבע אין הסכמה.",
+     "quotes": [
+      {
+       "q": "the literature reveals a multitude of crossmodal correspondences between, for instance, auditory pitch and a variety of visually-presented dimensions: These include size ... shape/angularity ... lightness, brightness ... hue ... and elevation",
+       "src": "Spence C. (2025). Augmenting art crossmodally. Frontiers in Psychology. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2025.1605110"
+      },
+      {
+       "q": "For example, people consistently match high-pitched sounds with small, bright objects that are located high up in space.",
+       "src": "Spence C. (2011). Crossmodal correspondences, A tutorial review. Attention, Perception, & Psychophysics 73",
+       "url": "https://doi.org/10.3758/s13414-010-0073-7"
+      },
+      {
+       "q": "People also match high-pitched tones with brighter surfaces (Marks, 1974; Wicker, 1968) and louder sounds with visual stimuli that have a higher contrast (Wicker, 1968).",
+       "src": "Spence C. (2011). Crossmodal correspondences, A tutorial review. Attention, Perception, & Psychophysics 73",
+       "url": "https://doi.org/10.3758/s13414-010-0073-7"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "design/img/s_freq.webp",
+       "cap": "גלי סינוס"
+      },
+      {
+       "img": "design/img/e_color.webp",
+       "cap": "גלגל הגוונים של מנסל"
+      }
+     ]
+    },
+    {
+     "title": "צליל של מילה ↔ צורה (בובה וקיקי)",
+     "basis": "research",
+     "sides": [
+      "צליל",
+      "צורה"
+     ],
+     "text": "דוברי 25 שפות שמעו את המילים bouba ו־kiki והתאימו אותן לצורה עגולה או קוצנית. ברוב השפות bouba הותאמה לעגול ו־kiki לקוצני, והאפקט כמעט לא היה תלוי בכתב. bouba הותאמה בעקביות רבה יותר מ־kiki. החוקרים מסבירים את זה בתכונות הקול עצמו, למשל צליל רציף לעומת צליל שנקטע.",
+     "quotes": [
+      {
+       "q": "Overall, we found strong evidence for the effect across languages, with bouba eliciting more congruent responses than kiki .",
+       "src": "Ćwiek A. et al. (2022). The bouba/kiki effect is robust across cultures and writing systems. Phil. Trans. R. Soc. B 377. CC BY 4.0",
+       "url": "https://doi.org/10.1098/rstb.2020.0390"
+      },
+      {
+       "q": "These results confirm that the bouba/kiki phenomenon is rooted in crossmodal correspondence between aspects of the voice and visual shape, largely independent of orthography.",
+       "src": "Ćwiek A. et al. (2022). The bouba/kiki effect is robust across cultures and writing systems. Phil. Trans. R. Soc. B 377. CC BY 4.0",
+       "url": "https://doi.org/10.1098/rstb.2020.0390"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/6c7d2314aa00c691854d82df5d38c9a7",
+       "cap": "הצורות bouba ו־kiki, Ćwiek et al. 2022, איור 1, CC BY 4.0"
+      }
+     ]
+    },
+    {
+     "title": "מוזיקה ↔ צבע, דרך הרגש",
+     "basis": "research",
+     "sides": [
+      "מוזיקה",
+      "צבע"
+     ],
+     "text": "משתתפים מארה״ב וממקסיקו בחרו צבעים ל־18 קטעים של מוזיקה קלאסית. מוזיקה מהירה במז׳ור הובילה לצבעים רוויים, בהירים וצהובים יותר, ומוזיקה איטית במינור לצבעים דהויים, כהים וכחולים יותר. הרגש שהמוזיקה עוררה והרגש שהצבעים עוררו היו מתואמים מאוד. המחקר בדק רק מוזיקה קלאסית, ולא ז׳אנרים כמו אלה שבאתר. קראתי את התקציר בלבד. האיור הוא סכמה שלי לפי התיאור במאמר, לא הצבעים מהניסוי.",
+     "quotes": [
+      {
+       "q": "In both cultures, faster music in the major mode produced color choices that were more saturated, lighter, and yellower whereas slower, minor music produced the opposite pattern (choices that were desaturated, darker, and bluer).",
+       "src": "Palmer S.E., Schloss K.B., Xu Z., Prado-León L.R. (2013). Music–color associations are mediated by emotion. PNAS 110(22) (תקציר)",
+       "url": "https://doi.org/10.1073/pnas.1212562110"
+      }
+     ],
+     "svg": [
+      "musiccol"
+     ],
+     "imgs": []
+    }
+   ]
+  },
+  {
+   "id": "r-mt",
+   "sec": "research",
+   "title": "מוזיקה ↔ חוויית הטעם",
+   "items": [
+    {
+     "title": "מוזיקה משנה את חוויית הטעם",
+     "basis": "research",
+     "sides": [
+      "מוזיקה",
+      "חוויית הטעימה"
+     ],
+     "text": "מוזיקה שמותאמת במכוון לטעם יכולה לחזק או לשנות את חוויית הטעימה (תיבול קולי). רוב המחקרים בדקו מזון ומשקאות אחרים. מחקר אחד שמצאתי בדק תה. מוזיקה חיובית העלתה את המתיקות הצפויה והנתפסת של תה חלב באריזה בצבע ניטרלי, וההתאמה בין הרגש של המוזיקה לרגש של צבע האריזה השפיעה על המתיקות. מהמחקר הזה קראתי רק את התקציר, כי המאמר המלא לא פתוח.",
+     "quotes": [
+      {
+       "q": "The term “sonic seasoning” refers to the deliberate pairing of sound/music with taste/flavour in order to enhance, or modify, the multisensory tasting experience.",
+       "src": "Spence C. et al. (2021). Commercializing Sonic Seasoning... Frontiers in Psychology. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2021.740354"
+      },
+      {
+       "q": "The results showed that positive (vs. negative) music led to higher sweetness expectations and perceptions for milk teas with neutral packaging color.",
+       "src": "Lin X., Liu Y., Huang J. (2024). Reducing sweetness expectation in milk tea by crossmodal visuo-auditory interaction. Appetite 192 (תקציר בלבד)",
+       "url": "https://doi.org/10.1016/j.appet.2023.107107"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "tea/img/t_britain.webp",
+       "cap": "תה בהיי טי, מלון סבוי"
+      },
+      {
+       "img": "design/img/s_soundscape.webp",
+       "cap": "האזנה עם אוזניות"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-sens",
+   "sec": "research",
+   "title": "הערכה חושית של תה",
+   "items": [
+    {
+     "title": "פירוק התה למאפיינים מדידים",
+     "basis": "research",
+     "sides": [
+      "תה",
+      "הערכה חושית"
+     ],
+     "text": "בשיטה הסינית המסורתית מעריכים חמישה דברים, את העלים היבשים, צבע החליטה, הארומה, הטעם והעלים אחרי החליטה. בשיטה הכמותית (QDA) צוות מאומן בונה אוצר מילים ומדרג עוצמה בסולם, למשל סולם של 10 נקודות, מול תמיסות ייחוס לכל טעם.",
+     "quotes": [
+      {
+       "q": "The CTSEM protocol encompasses standardized requirements for evaluation environments, specialized equipment, and stepwise procedures for assessing dry leaves, infusion color, aroma, taste, and infused leaves across six tea categories.",
+       "src": "Liu Y., Luo L., Zeng L. (2025). Guidelines for Sensory Evaluation of Tea. AgriFood 1(1). CC BY 4.0",
+       "url": "https://doi.org/10.1002/agf2.70001"
+      },
+      {
+       "q": "Reference solutions are prepared according to Table 1 (on a 10-point scale): bitter taste is referenced using quinine monohydrochloride dihydrate, astringent taste is referenced using tannic acid, umami taste is referenced using sodium glutamate, sweet taste is referenced using sucrose, and sour taste is referenced using citric acid",
+       "src": "Liu Y., Luo L., Zeng L. (2025). Guidelines for Sensory Evaluation of Tea. AgriFood 1(1). CC BY 4.0",
+       "url": "https://doi.org/10.1002/agf2.70001"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/90fe7d67c442e250c003bfd048805979",
+       "cap": "כוסות וקערות הערכה לתה, Liu et al. 2025, איור 1, CC BY 4.0"
+      }
+     ]
+    },
+    {
+     "title": "מילון חושי לתערובות תה",
+     "basis": "research",
+     "sides": [
+      "תה",
+      "שפה"
+     ],
+     "text": "שישה טועמים מאומנים הגדירו 37 מאפיינים לתערובות של תה מותסס עם צמחים, 24 של טעם ו־13 של ארומה. רוב המאפיינים נגזרו מהתה עצמו, כמו חום, חריף, מצנן, אדמתי, אגוזי, מתוק ומר.",
+     "quotes": [
+      {
+       "q": "The 37 sensory attributes of blended tea were identified, defined, and referenced by six highly trained panelists.",
+       "src": "Kim J.H. et al. (2018). A Lexicon for Descriptive Sensory Evaluation of Blended Tea. Prev Nutr Food Sci 23(4). CC BY-NC 4.0",
+       "url": "https://doi.org/10.3746/pnf.2018.23.4.364"
+      },
+      {
+       "q": "Most of the lexicon attributes were derived from the constituents found in the tea: brown, spicy, cooling, earthy, nutty, sweet, and bitter.",
+       "src": "Kim J.H. et al. (2018). A Lexicon for Descriptive Sensory Evaluation of Blended Tea. Prev Nutr Food Sci 23(4). CC BY-NC 4.0",
+       "url": "https://doi.org/10.3746/pnf.2018.23.4.364"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "/_blob/853afb6fd4a8e54880186ba0a5199f83",
+       "cap": "מפת המאפיינים והתערובות, Kim et al. 2018, איור 1, CC BY-NC 4.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-dm",
+   "sec": "research",
+   "title": "עיצוב ↔ מוזיקה",
+   "items": [
+    {
+     "title": "ריתמוס חזותי ↔ מוזיקה",
+     "basis": "research",
+     "sides": [
+      "עיצוב: ריתמוס",
+      "מוזיקה: מקצב"
+     ],
+     "text": "מוזיאון Getty מגדיר ריתמוס בעיצוב כחזרה שיוצרת תנועה מאורגנת, ומשווה אותו במפורש למוזיקה ולריקוד.",
+     "quotes": [
+      {
+       "q": "Rhythm creates a mood like music or dancing.",
+       "src": "J. Paul Getty Museum, Principles of Design (PDF, 2011)",
+       "url": "https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "design/img/pr_rhythm.webp",
+       "cap": "פריז הפרשים מהפרתנון"
+      },
+      {
+       "img": "design/img/s_rhythm.webp",
+       "cap": "מטרונום"
+      }
+     ]
+    },
+    {
+     "title": "ממפיס: תנועת עיצוב שנקראה על שם שיר",
+     "basis": "research",
+     "sides": [
+      "עיצוב: ממפיס, 1981",
+      "מוזיקה: בוב דילן"
+     ],
+     "text": "קבוצת העיצוב של סוטסאס לקחה את שמה משיר של בוב דילן שהתנגן בערב שבו נפגשה.",
+     "quotes": [
+      {
+       "q": "When the group met one evening at Sottsass’ home, Bob Dylan’s song “Stuck Inside of Mobile with the Memphis Blues Again” was playing.",
+       "src": "The Metropolitan Museum of Art, \"Design, 1975–2000\"",
+       "url": "https://www.metmuseum.org/toah/hd/dsgn4/hd_dsgn4.htm"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "design/img/mv_memphis.webp",
+       "cap": "ספריית Carlton, 1981"
+      },
+      {
+       "img": "music/img/m_folk.webp",
+       "cap": "ג׳ואן באאז ובוב דילן, 1963"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-all",
+   "sec": "research",
+   "title": "שלושת החושים יחד",
+   "items": [
+    {
+     "title": "המשולש: טעם, צליל וצורה",
+     "basis": "research",
+     "sides": [
+      "מתוק",
+      "צליל גבוה",
+      "צורה עגולה"
+     ],
+     "text": "שני מחקרים נפרדים מחברים את המתוק לצליל גבוה ולצורה עגולה. את הקשר לצורה עגולה מצא Ngo ואחרים (2013), כפי ש־Wan מסכמים אותו. במחקר של Wan עצמו, ענן, לב וכוכב התאימו למתוק. מחקר שלישי מאשר שיש התאמה בין גובה צליל לזוויתיות של צורה, אבל לא מפרט כאן את הכיוון שלה, ולכן הצלע השלישית של המשולש עוד לא סגורה. עדכון, Ćwiek ואחרים (2022) מזכירים ממצא קודם שלפיו צליל נמוך מתקשר לצורה עגולה. אם כך, הצלעות לא מתחברות בפשטות. מתוק מתקשר לצליל גבוה ולצורה עגולה, אבל עגול מתקשר לצליל נמוך. ייתכן שכל התאמה עוברת בנפרד דרך הרגש, ולא דרך שרשרת אחת.",
+     "quotes": [
+      {
+       "q": "sweetness and sourness tend to correspond with sounds that are higher in pitch",
+       "src": "Wang Q.J. et al. (2016). Chemical Senses",
+       "url": "https://doi.org/10.1093/chemse/bjw007"
+      },
+      {
+       "q": "British and Colombian participants were found to associate sweeter fruit juices with rounder shapes",
+       "src": "Wan X. et al. (2014). Cross-cultural differences in crossmodal correspondences between basic tastes and visual features. Frontiers in Psychology 5:1365. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01365"
+      },
+      {
+       "q": "auditory pitch and a variety of visually-presented dimensions: These include size ... shape/angularity",
+       "src": "Spence C. (2025). Augmenting art crossmodally. Frontiers in Psychology. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2025.1605110"
+      },
+      {
+       "q": "Given previous findings indicating that low pitch is associated with roundness",
+       "src": "Ćwiek A. et al. (2022). The bouba/kiki effect is robust across cultures and writing systems. Phil. Trans. R. Soc. B 377. CC BY 4.0 (מצטטים את O’Boyle & Tarte 1980)",
+       "url": "https://doi.org/10.1098/rstb.2020.0390"
+      }
+     ],
+     "imgs": [],
+     "svg": "triangle"
+    }
+   ]
+  },
+  {
+   "id": "interp",
+   "sec": "interp",
+   "title": "פרשנות עיצובית",
+   "items": [
+    {
+     "title": "פשטות בטקס התה ↔ פשטות בעיצוב",
+     "basis": "interpretation",
+     "sides": [
+      "תה: וואבי־צ׳ה",
+      "עיצוב: מינימליזם"
+     ],
+     "text": "סגנון הוואבי־צ׳ה מעריך פשטות ושקט. הקבלה לעקרונות של פשטות בעיצוב היא פרשנות, ולא נמצא מקור שמחבר ביניהם.",
+     "quotes": [
+      {
+       "q": "Sen Rikyū, a 16th-century aesthete, notably codified the ceremony into wabi-cha, which values simplicity and quietude.",
+       "src": "Britannica, \"tea ceremony\"",
+       "url": "https://www.britannica.com/topic/tea-ceremony"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "tea/img/t_japan.webp",
+       "cap": "טקס התה, הדפס עץ"
+      },
+      {
+       "img": "design/img/mv_bauhaus.webp",
+       "cap": "בניין הבאוהאוס בדסאו"
+      }
+     ]
+    },
+    {
+     "title": "טקס התה ↔ טקס מוזיקלי",
+     "basis": "concept",
+     "sides": [
+      "תה: טקס וקבלת אורחים",
+      "מוזיקה: סנכרון ושירה משותפת"
+     ],
+     "text": "בשני הצדדים יש מקור שמחבר פעולה משותפת לתחושת קשר: תה בסין יוצר \"זהות משותפת והמשכיות\", ומוזיקה מסונכרנת יוצרת קשר חברתי. ההקבלה בין השניים היא שלך, ולא נבדקה במחקר אחד.",
+     "quotes": [
+      {
+       "q": "providing a sense of shared identity and continuity for the communities",
+       "src": "UNESCO, Traditional tea processing techniques and associated social practices in China (2022)",
+       "url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884"
+      },
+      {
+       "q": "self-other merging as a consequence of inter-personal synchrony, and the release of endorphins during exertive rhythmic activities including musical interaction",
+       "src": "Tarr B., Launay J. & Dunbar R.I.M. (2014). Frontiers in Psychology 5:1096. גישה פתוחה",
+       "url": "https://doi.org/10.3389/fpsyg.2014.01096"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "tea/img/t_japan.webp",
+       "cap": "טקס התה, הדפס עץ"
+      },
+      {
+       "img": "concepts/img/p_dance.webp",
+       "cap": "ריקוד משותף"
+      }
+     ]
+    },
+    {
+     "title": "עוצמה חושית ↔ עובי קו, צפיפות, גודל וחזרתיות",
+     "basis": "interpretation",
+     "sides": [
+      "פרופיל חושי",
+      "שפה חזותית"
+     ],
+     "text": "הצעה שלי לתרגום. הערכה כמותית נותנת לכל מאפיין של התה מספר בסולם. את המספר אפשר לתרגם לעובי קו, לצפיפות, לגודל או למספר החזרות. הבחירה נשענת בעקיפין על הממצא שעוצמת צליל מתאימה לניגודיות, אבל אף מחקר לא בדק עובי קו או צפיפות מול עוצמת טעם של תה. זו פרשנות עיצובית, לא ממצא.",
+     "quotes": [],
+     "imgs": [
+      {
+       "img": "design/img/e_line.webp",
+       "cap": "קו, מיסודות העיצוב באתר"
+      },
+      {
+       "img": "design/img/pr_repetition.webp",
+       "cap": "חזרה, מעקרונות העיצוב באתר"
+      }
+     ]
+    },
+    {
+     "title": "מקרה בוחן, מילון סמלים לאלבום 22, A Million",
+     "basis": "interpretation",
+     "sides": [
+      "מוזיקה",
+      "מערכת חזותית"
+     ],
+     "text": "המעצב אריק טימותי קרלסון יצר לאלבום של Bon Iver מערכת שלמה של סמלים. הוא שרטט 100 רישומים שנדרשו להיראות כמו סמלים אמיתיים, וחיבר בין חומרים פיזיים ודיגיטליים, כמו שהמוזיקה מחברת בין קול וכלים אקוסטיים לבין אווירה דיגיטלית. זה מקור עיצובי ולא מדעי. החיבור לתה הוא שלי, שיטה דומה של חילוץ מושגים ובניית מילון יכולה לשמש לפרופילים החושיים.",
+     "quotes": [
+      {
+       "q": "Eric sketched 100 drawings, they needed to read like real symbols in order to hold significance.",
+       "src": "Moore P. (2026). Decoding 22, A Million, Eric Timothy Carlson. It’s Nice That, 10 בנובמבר 2026 (ריאיון עם המעצב, לא מקור מדעי)",
+       "url": "https://www.itsnicethat.com/articles/eric-timothy-carlson-bon-iver-22-a-million-graphic-design-101126"
+      },
+      {
+       "q": "This duality of aesthetic tones exists within the music; an earthy physical analog (the voice, strings and saxophones) alongside the thick and expertly produced digital atmospheres,",
+       "src": "Moore P. (2026). Decoding 22, A Million, Eric Timothy Carlson. It’s Nice That, 10 בנובמבר 2026 (ריאיון עם המעצב, לא מקור מדעי)",
+       "url": "https://www.itsnicethat.com/articles/eric-timothy-carlson-bon-iver-22-a-million-graphic-design-101126"
+      }
+     ],
+     "imgs": [
+      {
+       "img": "design/img/s_graphic.webp",
+       "cap": "תיווי גרפי, להמחשה בלבד. העטיפה של קרלסון מוגנת בזכויות יוצרים, ולכן רק קישור"
+      }
+     ]
+    },
+    {
+     "title": "מהמחקר לאריזה, לפי הטעמים בקטלוג",
+     "basis": "interpretation",
+     "sides": [
+      "טעמי הקטלוג",
+      "צורה, גופן וצבע"
+     ],
+     "text": "פרשנות עיצובית שלי, לא ממצא. בקטלוג יש 32 חומרי גלם שמתוארים כמתוקים, 24 כמרים, 13 כעפיצים ו־10 כחמוצים. לפי שלושת המחקרים על צורה וגופן, לתערובות מתוקות מתאימים צורה עגולה, סימטרית ופשוטה וגופן מעוגל בקו דק. לתערובות מרות או חמוצות מתאימים צורה זוויתית, יותר רכיבים וגופן זוויתי או עבה. לעפיצות אין התאמה במחקרים האלה, ולכן היא נשארת פתוחה. כדאי לזכור שבמחקר של Wang ואחרים (2015) מר היה הטעם שהכי קשה לתרגם לצליל.",
+     "quotes": [],
+     "imgs": [
+      {
+       "img": "/_blob/2bda3286d4caa879cb4d817daeaf4818",
+       "cap": "צורות עגולות וזוויתיות, Salgado-Montejo et al. 2015, CC BY 4.0"
+      },
+      {
+       "img": "/_blob/8c7ca01416e2bed85aef64a7a8127286",
+       "cap": "גופנים עגולים וזוויתיים, Velasco et al. 2015, CC BY 3.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyp",
+   "sec": "hyp",
+   "title": "השערות לבדיקה וניסויים",
+   "items": [
+    {
+     "title": "ז׳אנר מוזיקלי ↔ פרופיל טעם של תה",
+     "basis": "hypothesis",
+     "sides": [
+      "ז׳אנר",
+      "תה"
+     ],
+     "text": "השערה לבדיקה. לא מצאתי מחקר שמתאים ז׳אנרים לטעמי תה. מה שכן נמצא הוא שהנעימות הרגשית של מוזיקה משפיעה על המתיקות הנתפסת של תה חלב, ושהקשר בין טעם לצליל עשוי לעבור דרך הרגש. מכאן אפשר לנסח השערה, שז׳אנרים שנשמעים חיוביים יותר יגבירו את המתיקות הנתפסת. כדי לבדוק אותה צריך ניסוי טעימה עם קבוצות ז׳אנרים ומדידה בסולם.",
+     "quotes": [],
+     "imgs": [
+      {
+       "img": "tea/img/t_china.webp",
+       "cap": "שולחן גונגפו צ׳ה"
+      }
+     ]
+    },
+    {
+     "title": "ניסויים דו־ממדיים ותלת־ממדיים",
+     "basis": "hypothesis",
+     "sides": [
+      "פרופיל חושי",
+      "חומר וצורה"
+     ],
+     "text": "השערות לבדיקה בסטודיו. בדו־ממד, לשרטט כל תערובת לפי הפרופיל שלה, ולבדוק אם טועמים מזהים איזה שרטוט שייך לאיזה תה. בתלת־ממד, לבדוק אם מרקם של חומר מחוספס או חלק מתאים לעפיצות, מאפיין שהמחקר על מרקמים לא בדק. בשני המקרים התוצאה תהיה ממצא ראשוני של הפרויקט, ולא עובדה מבוססת.",
+     "quotes": [],
+     "imgs": [
+      {
+       "img": "design/img/e_shape.webp",
+       "cap": "צורה ונפח, מיסודות העיצוב באתר"
+      },
+      {
+       "img": "design/img/e_texture.webp",
+       "cap": "מרקם, מיסודות העיצוב באתר"
+      }
+     ]
+    },
+    {
+     "title": "הרגש כמתווך משותף",
+     "basis": "hypothesis",
+     "sides": [
+      "טעם",
+      "צליל",
+      "צבע וצורה"
+     ],
+     "text": "השערה לבדיקה. חמישה מחקרים באתר מצביעים על רגש כחלק מההסבר, נעימות בטעם ↔ צליל (Wang 2016, Wang 2015), רגש במוזיקה ↔ צבע (Palmer 2013), אהדה בגופן ↔ טעם (Velasco 2015) ורגש בצבע ↔ טעם (Spence & Levitan 2021). מכאן השערה, שאם מדרגים תה, קטע מוזיקה ופלטת צבעים על אותם שני סולמות, נעימות ועוררות, הם יתאימו זה לזה לפי הקרבה בדירוג. בדיקה אפשרית, קבוצת טועמים מדרגת כמה תערובות, כמה קטעים מז׳אנרים שונים וכמה פלטות על שני הסולמות, ואחר כך בוחרת התאמות. אם הבחירות קרובות לדירוגים, ההשערה מתחזקת. גם אז זה יהיה ממצא ראשוני של הפרויקט.",
+     "quotes": [],
+     "imgs": [
+      {
+       "img": "/_blob/17900cc7d016a05f2cfe35927c522ce9",
+       "cap": "פסקולים לטעמים, Wang et al. 2015, CC BY 3.0"
+      },
+      {
+       "img": "/_blob/6c7d2314aa00c691854d82df5d38c9a7",
+       "cap": "bouba ו־kiki, Ćwiek et al. 2022, CC BY 4.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shared",
+   "sec": "shared",
+   "title": "נתונים משותפים",
+   "items": [
+    {
+     "title": "מקום: מדינה אחת, שלושה עולמות",
+     "basis": "shared",
+     "sides": [
+      "חומרי גלם שגדלים שם",
+      "ז׳אנר שצמח שם"
+     ],
+     "text": "ארצות הברית, בריטניה וג׳מייקה, עם הז׳אנרים שצמחו בהן וחומרי הגלם שגדלים בהן. מיפוי גיאוגרפי, לא טענה על קשר תרבותי. הרשימה המלאה למטה.",
+     "quotes": [],
+     "imgs": [
+      {
+       "img": "music/img/m_reggae.webp",
+       "cap": "בוב מארלי"
+      },
+      {
+       "img": "music/img/ev_reg_flag.webp",
+       "cap": "דגל אתיופיה"
+      }
+     ],
+     "anchor": "x-place"
+    },
+    {
+     "title": "צבע עובר בין שלושת הדפים",
+     "basis": "shared",
+     "sides": [
+      "צבע החליטה",
+      "צבעי הז׳אנר",
+      "יסוד הצבע"
+     ],
+     "text": "אותה מילת צבע בקטלוג, בשדות הצבע של הז׳אנרים וביסודות העיצוב. הרשימה המלאה למטה.",
+     "quotes": [],
+     "imgs": [],
+     "anchor": "x-colour"
+    }
+   ]
+  }
+ ],
+ "history": {
+  "title": "תולדות התה מול תולדות המוזיקה",
+  "topic": "השוואה בין ההיסטוריה של התה להיסטוריה של המוזיקה",
+  "intro": "התשובה הקצרה, אלה שתי היסטוריות בקני מידה שונים מאוד, אבל הן נפגשות. שלושה מפגשים מתועדים במקורות, וחמש הקבלות הן השוואה שלי. בכל הקבלה יש מקור לכל צד, והחיבור עצמו מסומן כהשערה.",
+  "meets": [
+   {
+    "id": "xh-gardens",
+    "when": "המאה ה־18, לונדון",
+    "title": "תה בגני העונג, מקומות המוזיקה של לונדון",
+    "text": "גני העונג של לונדון הציעו מוזיקה, ריקודים, שתייה ואוכל בתשלום כניסה. באחד מהם, Marylebone, הוגשה ארוחת בוקר עם תה. התחריט מ־1754 מראה גן אחר, Ranelagh, עם תזמורת ועם קהל שאוכל ארוחת בוקר.",
+    "quotes": [
+     {
+      "q": "And Marylebone also offered food to its visitors – including breakfast served with tea, coffee, cream and butter.",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/pleasure-gardens-londons-early-restaurants/"
+     },
+     {
+      "q": "you could mingle under the stars with the city’s fashionable clientele for a night of music, dancing, drinking and eating.",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/what-were-londons-pleasure-gardens/"
+     }
+    ],
+    "note": "המקור מזכיר תה רק ב־Marylebone. ברשומת התחריט של Ranelagh כתוב ארוחת בוקר ותזמורת, בלי המילה תה.",
+    "img": {
+     "img": "/_blob/bf01ae0b5adeb50cc3e323b9752cad6e",
+     "cap": "הרוטונדה בגני Ranelagh עם הקהל בארוחת הבוקר, תחריט של תומס באולס, 1754, V&A, S.2367-2009",
+     "url": "https://collections.vam.ac.uk/item/O1136320/"
+    },
+    "go": "#history/h-timeline"
+   },
+   {
+    "id": "xh-tango",
+    "when": "1912 עד 1914, פריז, לונדון וניו יורק",
+    "title": "Tango Tea, טנגו עם כוס תה",
+    "text": "לפי מוזיאון Wiener, אופנת הטנגו התחילה ב־1912 במסיבות התה של פריז, ושתו בהן תה בין הריקודים. בנובמבר 1913 פתח בית האופנה Paquin בלונדון סדרה של Tango Teas, שבהן הוגש תה בין הדגמות הטנגו לתצוגת האופנה. באוקטובר 1914 עלה בניו יורק מחזמר עם תפאורה בשם \"חנות התה והטנגו של טוואנקי\".",
+    "quotes": [
+     {
+      "q": "The craze for the Argentine tango began in 1912 at the Paris thé dansants , where refreshing tea was sipped between dances.",
+      "url": "https://www.wmoda.com/tango-teas/"
+     },
+     {
+      "q": "In the interval between the demonstrations and the fashion parade, tea was served in both the foyer and the auditorium, where the theatre seats had been removed and replaced with tea tables and chairs.",
+      "url": "http://problemata.org/en/articles/3366"
+     },
+     {
+      "q": "Ground plan by Wilhelm (William John Charles Pitcher) for 'Twankey's Tango Tea-Shop Scene 3'.",
+      "url": "https://collections.vam.ac.uk/item/O1438706/"
+     }
+    ],
+    "note": "יש פער בין המקורות. מוזיאון Wiener כותב ש־1912 היא ההתחלה, ותקציר המאמר של קרוליין אוונס אומר שהריקודים החדשים, ובהם הטנגו, היו פופולריים באירופה מ־1911.",
+    "img": {
+     "img": "/_blob/88b8264b45900a6bab4549da69ddfdb3",
+     "cap": "תוכנית הבמה של \"Twankey's Tango Tea-Shop\", 1914, V&A, S.142-2021",
+     "url": "https://collections.vam.ac.uk/item/O1438706/"
+    },
+    "go": "#music/tango"
+   },
+   {
+    "id": "xh-disco",
+    "when": "1966 ועד היום",
+    "title": "מה־Tea Dance לדיסקו",
+    "text": "ה־Tea Dance של פייר איילנד נוצר ב־1966. לפי האגודה ההיסטורית המקומית הוא היה למוקד של האי כשהדיסקו התפוצץ בשנות ה־70, והוא נמשך גם היום. השם ממשיך להופיע גם במקומות אחרים, למשל בסדרת צילומים מ־2001 באוסף ה־V&A.",
+    "quotes": [
+     {
+      "q": "The Tea Dance created in 1966 becomes the epicenter of Fire Island as the Disco revolution explodes throughout the 1970’s.",
+      "url": "https://www.pineshistory.org/the-archives/the-history-of-disco"
+     },
+     {
+      "q": "'Tea Dance', photograph by Elaine Constantine, from 'SHOWstudio' portfolio, London 2001",
+      "url": "https://collections.vam.ac.uk/item/O83851/"
+     }
+    ],
+    "note": "מה שעבר הלאה הוא השם והשעה, ולא בהכרח המשקה. המקור לא אומר שהוגש שם תה. המשפט הזה הוא המסקנה שלי מהשוואת שלושת המפגשים.",
+    "img": {
+     "img": "/_blob/f8a9aba9274683036492e8c0dfe56ae2",
+     "cap": "מתוך הסדרה \"Tea Dance\", צילום של איליין קונסטנטין, לונדון 2001, V&A, E.1097:29-2002",
+     "url": "https://collections.vam.ac.uk/item/O83851/"
+    },
+    "go": "#music/disco"
+   }
+  ],
+  "pairs": [
+   {
+    "id": "xh-labour",
+    "title": "עבודה משועבדת ברקע של שתי ההיסטוריות",
+    "tea": {
+     "when": "סוף המאה ה־18, בריטניה",
+     "text": "התה התפשט לכל המעמדות עם חלב וסוכר, שהיו זמינים בזכות עבודת אנשים משועבדים באיי הודו המערבית.",
+     "quote": "The British made tea more palatable by adding cream, milk and sugar, which became widely available through Britain's reliance on the labour of enslaved people in the sugar plantations of the West Indies.",
+     "url": "https://www.vam.ac.uk/articles/teapots-through-time",
+     "img": {
+      "img": "/_blob/732e8dc86e2492bdcb3653c2788afb97",
+      "cap": "קומקום של ראלף וג׳ווד עם הדפס מסיבת תה, V&A",
+      "url": "https://www.vam.ac.uk/articles/teapots-through-time"
+     },
+     "go": "#history/h-timeline",
+     "verified": ""
+    },
+    "music": {
+     "when": "אחרי 1865, דרום ארצות הברית",
+     "text": "הבלוז נוצר בידי אנשים שהיו משועבדים ובידי צאצאיהם, מתוך שירי עבודה והולרים.",
+     "quote": "formerly enslaved African Americans and their descendants created this genre while working on Southern plantations",
+     "url": "https://www.britannica.com/art/blues-music",
+     "img": {
+      "img": "/_blob/fffa7126ecfe9c4f3ad94f3cd4e06ab9",
+      "cap": "כרזה להופעה עם Howlin' Wolf, 1968, V&A, E.406-2004",
+      "url": "https://collections.vam.ac.uk/item/O108848/"
+     },
+     "go": "#music/blues",
+     "verified": "site"
+    },
+    "same": "שני המקורות מזכירים במפורש שיעבוד ומטעים.",
+    "diff": "בתה, השיעבוד נמצא מאחורי המוצר ונסתר מהשותה. בבלוז, מי שהיו משועבדים וצאצאיהם הם היוצרים עצמם.",
+    "how": "שמתי זה ליד זה שני משפטים שעוסקים באותה תופעה היסטורית. אף אחד מהמקורות לא מחבר בין תה לבלוז."
+   },
+   {
+    "id": "xh-class",
+    "title": "מי שתה ומי ניגן, תנועה בין מעמדות",
+    "tea": {
+     "when": "המאה ה־17 עד סוף המאה ה־18, בריטניה",
+     "text": "התה התחיל כפריבילגיה של עשירים, וירד בהדרגה לכל השכבות.",
+     "quote": "By the late 18th century, tea-drinking had filtered down through all social levels and was no longer the privilege of the wealthy.",
+     "url": "https://www.vam.ac.uk/articles/teapots-through-time",
+     "img": {
+      "img": "/_blob/1f49685309b27f8a25a98daca7bdac12",
+      "cap": "הקומקום הבריטי הראשון מכסף, 1670 עד 1671, V&A",
+      "url": "https://www.vam.ac.uk/articles/teapots-through-time"
+     },
+     "go": "#history/h-timeline",
+     "verified": ""
+    },
+    "music": {
+     "when": "סוף שנות ה־60 ועד היום, ג׳מייקה",
+     "text": "הרגאיי התחיל כקול של קבוצות מודרות, והיום מנגנים אותו בכל שכבות החברה.",
+     "quote": "While in its embryonic state Reggae music was the voice of the marginalized, the music is now played and embraced by a wide cross-section of society",
+     "url": "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+     "img": {
+      "img": "design/img/vis/O1783733.webp",
+      "cap": "בוב מארלי בלונדון, 1975, צילום של דניס מוריס, V&A, PH.532-2025",
+      "url": "https://collections.vam.ac.uk/item/O1783733/"
+     },
+     "go": "#music/reggae",
+     "verified": ""
+    },
+    "same": "בשני המקרים משהו ששייך לקבוצה אחת הופך לנחלת החברה כולה.",
+    "diff": "הכיוון הפוך. התה ירד מהעשירים אל כולם, והרגאיי עלה מהשוליים אל כולם.",
+    "how": "חיפשתי בכל ציר משפט שאומר למי הדבר היה שייך בהתחלה ולמי אחר כך, והשוויתי את הכיוון."
+   },
+   {
+    "id": "xh-move",
+    "title": "הגירה שמשנה את הצורה",
+    "tea": {
+     "when": "המאות ה־17 וה־18, בריטניה",
+     "text": "התה הגיע מסין, והבריטים התאימו אותו לטעם שלהם עם שמנת, חלב וסוכר.",
+     "quote": "The British made tea more palatable by adding cream, milk and sugar",
+     "url": "https://www.vam.ac.uk/articles/teapots-through-time",
+     "img": {
+      "img": "/_blob/65e95e9477ffd22ad6b71514a6ec5224",
+      "cap": "קופסת תה נעולה, אנגליה, 1750 עד 1770, V&A",
+      "url": "https://www.vam.ac.uk/articles/teapots-through-time"
+     },
+     "go": "#history/h-timeline",
+     "verified": ""
+    },
+    "music": {
+     "when": "שנות ה־60, לונדון",
+     "text": "מהגרים מהקריביים הביאו ללונדון את הסאונד סיסטם. הוא התחיל במסיבות בבתים ועבר למועדונים.",
+     "quote": "British Caribbean migrants brought the sound system concept to London in the 1960s, beginning at house parties known as 'Blues Dance' and later moving into clubs.",
+     "url": "https://collections.vam.ac.uk/item/O1178681/",
+     "img": {
+      "img": "design/img/vis/O1178681.webp",
+      "cap": "Count Shelly Sound System במועדון Four Aces, האקני, 1974, צילום של דניס מוריס, V&A, E.1490-2010",
+      "url": "https://collections.vam.ac.uk/item/O1178681/"
+     },
+     "go": "#music/reggae",
+     "verified": ""
+    },
+    "same": "מנהג עובר למקום חדש, ושם הוא מקבל צורה או מסגרת אחרת.",
+    "diff": "התה עבר בעיקר דרך מסחר ואימפריה, והמקומיים שינו אותו. הסאונד סיסטם עבר עם האנשים שיצרו אותו.",
+    "how": "בחרתי בשני הצירים אירוע של מעבר ממקום למקום, ובדקתי מי הביא ומה השתנה."
+   },
+   {
+    "id": "xh-tech",
+    "title": "טכניקה חדשה יוצרת תרבות חדשה",
+    "tea": {
+     "when": "המאה ה־14, סין",
+     "text": "כשהתקבעה השריית עלים במים חמים, פותח כלי חדש במיוחד בשבילה, הקומקום.",
+     "quote": "As this method spread across China, a purpose-made vessel in which to brew tea was developed.",
+     "url": "https://www.vam.ac.uk/articles/teapots-through-time",
+     "img": {
+      "img": "/_blob/acfa2c90322081d1a914c91a81b53c7b",
+      "cap": "קומקומים מחרס ייסינג, 1625 עד 1655, V&A",
+      "url": "https://www.vam.ac.uk/articles/teapots-through-time"
+     },
+     "go": "#utensils/u-china",
+     "verified": ""
+    },
+    "music": {
+     "when": "11 באוגוסט 1973, הברונקס",
+     "text": "DJ Kool Herc ניגן אותו תקליט על שני פטיפונים והאריך את קטע התופים.",
+     "quote": "he introduced the technique of playing the same album on two turntables and extending the drum section",
+     "url": "https://www.britannica.com/art/hip-hop",
+     "img": {
+      "img": "design/img/vis/O1726505.webp",
+      "cap": "גרנדמאסטר פלאש בעמדת הדי־ג׳יי, ניו יורק, 1980 עד 1982, V&A, S.77-2022",
+      "url": "https://collections.vam.ac.uk/item/O1726505/"
+     },
+     "go": "#music/hiphop",
+     "verified": "site"
+    },
+    "same": "שינוי קטן בדרך ההכנה או הנגינה פותח מנהג שלם.",
+    "diff": "בתה, הטכניקה הולידה כלי חדש. בהיפ־הופ, כלי שכבר היה קיים קיבל שימוש חדש.",
+    "how": "חיפשתי בשני הצירים אירועים שהמקור מתאר בהם שיטה או טכניקה, ולא סגנון."
+   },
+   {
+    "id": "xh-identity",
+    "title": "מנהג שהופך לזהות משותפת",
+    "tea": {
+     "when": "2022, סין",
+     "text": "אונסק״ו רשם את תרבות התה הסינית, וכתב שהיא נותנת תחושה של זהות משותפת והמשכיות.",
+     "quote": "providing a sense of shared identity and continuity for the communities",
+     "url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+     "img": {
+      "img": "/_blob/e1eab55c65bd3d6880569b5dc62a1bea",
+      "cap": "נשיאת עלי תה שנקטפו, סין, 1780 עד 1790, V&A",
+      "url": ""
+     },
+     "go": "#history/rituals",
+     "verified": ""
+    },
+    "music": {
+     "when": "2009, ארגנטינה ואורוגוואי",
+     "text": "אונסק״ו רשם את הטנגו, וכתב שמפגש של מהגרים, צאצאי משועבדים וילידי האזור הפך לזהות תרבותית מובחנת.",
+     "quote": "a wide range of customs, beliefs and rituals were merged and transformed into a distinctive cultural identity.",
+     "url": "https://ich.unesco.org/en/RL/tango-00258",
+     "img": {
+      "img": "/_blob/8a13f29700e89db05b149f728f571efc",
+      "cap": "בנדוניאון, 1929, Musical Instruments Museum, בריסל, CC BY-NC-SA 4.0",
+      "url": ""
+     },
+     "go": "#music/tango",
+     "verified": ""
+    },
+    "same": "אותו גוף, אותה רשימה ואותה מילה, זהות.",
+    "diff": "בתה הדגש הוא על המשכיות. בטנגו הדגש הוא על מיזוג של קבוצות שונות לזהות חדשה.",
+    "how": "השוויתי את הניסוח של אונסק״ו לשני המנהגים. זו ההקבלה הקרובה ביותר לנושא השייכות במחקר שלך."
+   }
+  ],
+  "limits": [
+   "ציר המוזיקה באתר הוא לא תולדות המוזיקה. הוא מתחיל בבלוז, אחרי 1865, וכולל רק ז׳אנרים מהמחקר. המוזיקה עצמה עתיקה הרבה יותר, ולכן אי אפשר להסיק מהציר מי קדם למי.",
+   "קרבה בזמן היא לא קשר. למשל, הבלוז והתה בציילון מופיעים באותן שנים, ואין באתר מקור שמחבר ביניהם.",
+   "לא מצאתי מחקר שמשווה בין שתי ההיסטוריות כולן. חמש ההקבלות הן הצעה לבדיקה, לא ממצא."
+  ]
+ }
+}

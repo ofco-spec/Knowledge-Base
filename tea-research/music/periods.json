@@ -1,0 +1,106 @@
+{
+ "classic_rock": [
+  {
+   "mv": "mv-nouveau",
+   "basis": "source",
+   "ev": "est",
+   "why": "בכרזה של ווס וילסון ל־Bill Graham, 1966, סגנון האותיות עובד מתערוכה של אר נובו.",
+   "src": "V&A, Bill Graham Presents (Poster, 1966), S.732-2010",
+   "url": "https://collections.vam.ac.uk/item/O1171225/"
+  }
+ ],
+ "reggae": [],
+ "blues": [],
+ "folk": [
+  {
+   "mv": "mv-memphis",
+   "basis": "source",
+   "ev": "est",
+   "why": "שם קבוצת ממפיס נלקח משיר של בוב דילן שהתנגן בערב שבו הקבוצה נפגשה. בוב דילן מופיע בטקסט שלך על הפולק.",
+   "src": "The Metropolitan Museum of Art, Heilbrunn Timeline: \"Design, 1975–2000\"",
+   "url": "https://www.metmuseum.org/toah/hd/dsgn4/hd_dsgn4.htm"
+  }
+ ],
+ "beatles": [
+  {
+   "mv": "mv-60s",
+   "basis": "source",
+   "ev": "est",
+   "why": "עטיפת Sgt. Pepper (1967) נבנתה על ידי אמן הפופ־ארט פיטר בלייק וג׳אן הוורת׳. בדף התנועות, שנות ה־60 מקושרות לכרזות להקות ועטיפות תקליטים.",
+   "src": "V&A, Sgt. Pepper's Lonely Hearts Club Band (Record Sleeve, 1967), E.1803-1990",
+   "url": "https://collections.vam.ac.uk/item/O88532/"
+  }
+ ],
+ "disco": [
+  {
+   "mv": "mv-70s",
+   "basis": "source",
+   "ev": "pre",
+   "why": "בדף התנועות, שנות ה־70 מקושרות לדיסקו כנקודת מפגש עם מוזיקה.",
+   "src": "דף התנועות באתר",
+   "url": ""
+  }
+ ],
+ "jazz": [
+  {
+   "mv": "mv-swiss",
+   "basis": "source",
+   "ev": "est",
+   "why": "בכרזה לפסטיבל הג׳אז במונטרה 1971 הטקסט מעוצב בבהירות הטיפוגרפית של הסגנון השוויצרי.",
+   "src": "V&A, Montreux Jazz Festival, 1971 (Poster), E.1319-1974",
+   "url": "https://collections.vam.ac.uk/item/O558713/"
+  }
+ ],
+ "punk": [],
+ "goth": [],
+ "hiphop": [],
+ "pop": [],
+ "rock": [
+  {
+   "mv": "mv-destijl",
+   "basis": "source",
+   "ev": "pre",
+   "why": "בדף התנועות, דה סטייל מקושר לאלבום של The White Stripes כנקודת מפגש עם מוזיקה.",
+   "src": "דף התנועות באתר, Britannica, De Stijl",
+   "url": "https://www.britannica.com/art/De-Stijl"
+  }
+ ],
+ "rap": [],
+ "country": [],
+ "mods": [],
+ "northern_soul": [],
+ "new_romantics": [],
+ "rave": [],
+ "kpop": [],
+ "mizrahi": [],
+ "tango": [
+  {
+   "mv": null,
+   "basis": "gap",
+   "ev": "",
+   "why": "אין במקורות באתר תאריך התחלה לז׳אנר הזה, ולכן לא הותאמה תקופה. צריך מקור לתאריך."
+  }
+ ],
+ "nueva_cancion": [],
+ "latin": [
+  {
+   "mv": null,
+   "basis": "gap",
+   "ev": "",
+   "why": "אין במקורות באתר תאריך התחלה לז׳אנר הזה, ולכן לא הותאמה תקופה. צריך מקור לתאריך."
+  }
+ ],
+ "bomba_reggaeton": [
+  {
+   "mv": null,
+   "basis": "gap",
+   "ev": "",
+   "why": "אין במקורות באתר תאריך התחלה לז׳אנר הזה, ולכן לא הותאמה תקופה. צריך מקור לתאריך."
+  }
+ ],
+ "ambient": [],
+ "house": [],
+ "techno": [],
+ "trance": [],
+ "drum_and_bass": []
+}

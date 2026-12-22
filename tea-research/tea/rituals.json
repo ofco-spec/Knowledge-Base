@@ -1,0 +1,170 @@
+{
+ "rituals": [
+  {
+   "id": "japan",
+   "he": "טקס התה היפני (צ׳אנויו)",
+   "place": "יפן",
+   "text": "טקס שמקורו בבודהיזם זן ומדגיש הרמוניה, כבוד, ניקיון ושלווה. המארח מכין ומגיש מאצ׳ה בכלים מסוימים ובסדר קבוע. במאה ה־16 סן ריקיו ניסח את סגנון הוואבי־צ׳ה, שמעריך פשטות ושקט.",
+   "quote": "The Japanese tea ceremony is a traditional custom rooted in Zen Buddhism that emphasizes harmony, respect, cleanliness, and tranquility. ... Sen Rikyū, a 16th-century aesthete, notably codified the ceremony into wabi-cha, which values simplicity and quietude.",
+   "src": "Britannica, \"tea ceremony\", Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/tea-ceremony",
+   "links": [
+    "טקסים קולקטיביים"
+   ],
+   "ev": {
+    "img": "tea/img/t_japan.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Chanoyu_Mizuno_Toshikata.jpg",
+    "license": "Public domain",
+    "artist": "Toshikata Mizuno",
+    "cap": "[לא אומת, מ־Wikimedia Commons] \"תה סמיך\", הדפס עץ של מיזונו טושיקטה"
+   }
+  },
+  {
+   "id": "china",
+   "he": "תה בחיי היומיום ובטקסים בסין",
+   "place": "סין",
+   "text": "תה מוגש בבתים, במקומות עבודה, בבתי תה, במסעדות ובמקדשים, והוא חלק מחתונות ומטקסים. קבלת אורחים ובניית קשרים דרך תה יוצרת תחושת זהות משותפת והמשכיות. נרשם ב־2022 ברשימת המורשת התרבותית הבלתי מוחשית של אונסק״ו.",
+   "quote": "Tea is ubiquitous in the Chinese people’s daily life ... It is an important part of socialization and of ceremonies such as weddings and sacrifices. The practice of greeting guests and building relationships within families and among neighbours through tea-related activities ... providing a sense of shared identity and continuity for the communities.",
+   "src": "UNESCO, Intangible Cultural Heritage: Traditional tea processing techniques and associated social practices in China (נרשם 2022)",
+   "url": "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884",
+   "links": [
+    "שייכות",
+    "זהות קולקטיבית",
+    "זיכרון קולקטיבי",
+    "דוריות"
+   ],
+   "ev": {
+    "img": "tea/img/t_china.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Gong_fu_cha.jpg",
+    "license": "Public domain",
+    "artist": "Neptunati",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שולחן גונגפו צ׳ה"
+   }
+  },
+  {
+   "id": "britain",
+   "he": "תה של אחר הצהריים",
+   "place": "בריטניה",
+   "text": "ארוחה קלה בין הארוחות, שזכתה לפופולריות בזכות אנה, הדוכסית השביעית מבדפורד. הבריטים גם הביאו את תרבות התה להודו (1836) ולציילון (1867).",
+   "quote": "Afternoon tea, popularized by Anna, the 7th Duchess of Bedford, is a substantial snack served between meals with gossip. ... The British introduced tea culture into India in 1836 and into Ceylon (Sri Lanka) in 1867.",
+   "src": "Britannica, \"tea\", Encyclopaedia Britannica, עודכן 29.11.2026",
+   "url": "https://www.britannica.com/topic/tea-beverage",
+   "links": [
+    "טקסים קולקטיביים",
+    "מרחב שלישי"
+   ],
+   "ev": {
+    "img": "tea/img/t_britain.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Camomile_tea,_High_Tea_at_the_Savoy_Hotel.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Payton Walton",
+    "cap": "[לא אומת, מ־Wikimedia Commons] תה בהיי טי במלון סבוי, לונדון"
+   }
+  },
+  {
+   "id": "turkey_azerbaijan",
+   "he": "תרבות הצ׳אי בטורקיה ובאזרבייג׳ן",
+   "place": "טורקיה ואזרבייג׳ן",
+   "text": "מנהג חברתי של הכנסת אורחים, שבונה ושומר על קשרים בין אנשים ומציין רגעים חשובים בחיי הקהילה. שותים בעיקר תה שחור, טרי וחם, בכוסות בצורת אגס מזכוכית, חרסינה או כסף, עם ממתקים, סוכר, פרוסות לימון, ריבות ופירות יבשים. נרשם ב־2022 ברשימת המורשת התרבותית הבלתי מוחשית של אונסק״ו.",
+   "quote": "Tea culture in Azerbaijan and Türkiye is an important social practice that shows hospitality, builds and maintains social ties, and is used to celebrate important moments in the lives of communities.",
+   "src": "UNESCO, Intangible Cultural Heritage: Culture of Çay (tea), a symbol of identity, hospitality and social interaction (Azerbaijan, Türkiye), נרשם ב־2022",
+   "url": "https://ich.unesco.org/en/RL/culture-of-cay-tea-a-symbol-of-identity-hospitality-and-social-interaction-01685",
+   "links": [
+    "מרחב שלישי",
+    "שייכות",
+    "זהות קולקטיבית"
+   ],
+   "ev": {
+    "img": "/_blob/d681a3aec66ade0a306f8ca76c68234a",
+    "page": "https://www.europeana.eu/item/864/https___atb_jhn_ngo_atb_22",
+    "license": "Public Domain Mark",
+    "artist": "Azerbaijan Tourism Board",
+    "cap": "בית תה ב־Red Settlement, אזרבייג׳ן, 2022, משחקים שש־בש ליד קומקום תה",
+    "img_local": "tea/img/t_azerbaijan_teahouse.webp"
+   }
+  },
+  {
+   "id": "russia",
+   "he": "הסמובר ברוסיה",
+   "place": "רוסיה",
+   "text": "הסמובר הוא מיחם מתכת עם ברז, ששימש ברוסיה להרתחת מים לתה. בסמובר מסורתי המים מתחממים בצינור עם פחם בוער שעובר במרכז, וקומקום התה עומד מעל הארובה ומשרה את התה. הסמובר שימש לכל צורכי המים החמים בבית, וכמעט לכל משפחה היה אחד.",
+   "quote": "Traditionally, a samovar was used for all household needs that required hot water, and almost all families possessed one.",
+   "src": "Britannica, \"samovar\", Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/samovar",
+   "links": [
+    "דוריות"
+   ],
+   "ev": {
+    "img": "/_blob/a828fb704822dadc99e77175411ba5bb",
+    "page": "https://www.muis.ee/museaalView/2343741",
+    "license": "CC BY 4.0",
+    "artist": "Estonian History Museum (Eesti Ajaloomuuseum)",
+    "cap": "סמובר ממפעל הסמוברים בטולה, 1901",
+    "img_local": "tea/img/t_russia_samovar.webp"
+   }
+  },
+  {
+   "id": "tibet",
+   "he": "תה חמאה בטיבט ובלדאק",
+   "place": "טיבט ולדאק",
+   "text": "בלדאק ובטיבט מרתיחים תה לבנים סיני בסיר עם סודה, ואחרי כמה דקות יוצקים אותו למחבצה מעץ. מוסיפים חמאה ומלח, ומערבלים בחוזקה במוט ארוך עד שהתערובת אחידה. רק אז מוזגים את התה לקומקום ומגישים.",
+   "quote": "In Ladakh and Tibet, tea is made by boiling Chinese brick tea in a cooking pot with soda. After a few minutes this is poured into a mixing churn such as this one, butter and salt are added and the whole mixture vigorously churned with the long plunger until the contents are emulsified.",
+   "src": "V&A, Tea-making churn (\"cha dong\"), Ladakh, 1960-1980, IS.4:1 to 3-2000",
+   "url": "https://collections.vam.ac.uk/item/O56609/",
+   "links": [],
+   "ev": {
+    "img": "/_blob/496c3a5807f4ac3c090c0fb002ca7667",
+    "page": "https://collections.vam.ac.uk/item/O56609/",
+    "license": "© Victoria and Albert Museum, London",
+    "artist": "V&A",
+    "cap": "מחבצת תה, \"צ׳ה דונג\", לדאק, 1960 עד 1980",
+    "img_local": "design/img/vis/O56609.webp"
+   }
+  },
+  {
+   "id": "iran",
+   "he": "מסיבת תה סביב סמובר באיראן",
+   "place": "איראן",
+   "text": "ציור של איסמעיל ג׳לאיר, שלימד בבית הספר לאמנות בטהרן, 1860 עד 1875. נשים מההרמון של בן השושלת השלטת מתכנסות למסיבת תה בביתן בגן מיוער. חלקן שותות תה מסמובר ומאזינות לנגינה בטאר.",
+   "quote": "The other women drink tea from a samovar and listen to the music of the tar – the instrument played by the woman on the right.",
+   "src": "V&A, Women Around a Samovar, Isma'il Jalayir, 1860-75, P.56-1941",
+   "url": "https://collections.vam.ac.uk/item/O81784/",
+   "links": [
+    "טקסים קולקטיביים"
+   ],
+   "ev": {
+    "img": "/_blob/71a6c271637b42fb7bc0150c64dce3b8",
+    "page": "https://collections.vam.ac.uk/item/O81784/",
+    "license": "© Victoria and Albert Museum, London",
+    "artist": "V&A",
+    "cap": "\"נשים סביב סמובר\", איסמעיל ג׳לאיר, 1860 עד 1875",
+    "img_local": "design/img/vis/O81784.webp"
+   }
+  },
+  {
+   "id": "mate",
+   "he": "מאטה בדרום אמריקה",
+   "place": "ארגנטינה, פרגוואי, אורוגוואי ודרום ברזיל",
+   "text": "חליטה דמוית תה מעלים מיובשים של עץ ממשפחת הקדרה. שמים את העלים בדלעת חלולה, יוצקים מים חמים ולא רותחים, ושותים בקש מתכת עם מסננת, הבומביז׳ה. ממלאים את הדלעת שוב ושוב, ולעתים קרובות שותים יחד, והמגיש ממלא ומעביר אותה מאחד לשני. הדלעות מקושטות לא פעם בכסף או בעור.",
+   "quote": "Mate is often shared communally, with the server continually refilling the gourd and passing it to each person in succession.",
+   "src": "Britannica, \"mate\", Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/topic/mate-beverage",
+   "links": [
+    "טקסים קולקטיביים",
+    "שייכות"
+   ],
+   "ev": {
+    "img": "/_blob/c91127312f3f1393c8b196490695c738",
+    "page": "https://collections.vam.ac.uk/item/O324084/",
+    "license": "© Victoria and Albert Museum, London",
+    "artist": "V&A",
+    "cap": "כלי מאטה מדלעת עם עיטורי כסף, כנראה פרגוואי או ארגנטינה, 1770 עד 1800",
+    "img_local": "design/img/vis/O324084.webp"
+   }
+  }
+ ],
+ "not_found": [
+  "תה נענע במרוקו: לא נמצא מקור אמין שתיאר את המנהג (נבדקו Britannica, הערך על מרוקו, וגם הקטלוג של V&A, שבו יש קומקום מפאס מ־1870 בלי תיאור של המנהג)",
+  "טקס התה הקוריאני, הצ׳אי בהודו והגונגפו בטייוואן: לא נמצא עדיין מקור אמין שמתאר את המנהג עצמו (נבדקו Britannica, ערכי \"חיי יומיום\" של המדינות, והקטלוג של V&A)"
+ ]
+}

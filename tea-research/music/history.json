@@ -1,0 +1,623 @@
+{
+ "lanes": [
+  {
+   "id": "us",
+   "he": "ארצות הברית"
+  },
+  {
+   "id": "uk",
+   "he": "בריטניה"
+  },
+  {
+   "id": "jm",
+   "he": "ג׳מייקה"
+  },
+  {
+   "id": "kr",
+   "he": "קוריאה"
+  },
+  {
+   "id": "il",
+   "he": "ישראל"
+  },
+  {
+   "id": "de",
+   "he": "גרמניה"
+  }
+ ],
+ "events": [
+  {
+   "y": 1865,
+   "when": "אחרי 1865",
+   "lane": "us",
+   "g": "blues",
+   "t": "הבלוז נולד בדרום",
+   "x": "אחרי מלחמת האזרחים יצרו אפריקאים־אמריקאים, שחלקם היו משועבדים בעבר, את הבלוז מתוך שירי עבודה והולרים.",
+   "q": "it is believed that after the American Civil War (1861–65), formerly enslaved African Americans and their descendants created this genre while working on Southern plantations, taking inspiration from hymns, minstrel show music, work songs and field hollers, ragtime",
+   "s": "https://www.britannica.com/art/blues-music",
+   "src": "Britannica Editors, \"blues\", Encyclopaedia Britannica, עודכן 28.10.2026",
+   "go": "#music/blues",
+   "v": "supported",
+   "im": {
+    "img": "music/img/ev_b_juke.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] ג׳וק ג׳וינט ליד קלארקסדייל, מיסיסיפי, 1939 (מריון פוסט וולקוט)",
+    "url": "https://commons.wikimedia.org/wiki/File:Jitterbugging_in_Negro_juke_joint,_Saturday_evening,_outside_Clarksdale,_Mississippi_LOC_3549665322.jpg",
+    "lic": "Marion Post Wolcott · Public domain",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1905,
+   "when": "תחילת המאה ה־20",
+   "lane": "us",
+   "g": "jazz",
+   "t": "הג׳אז בניו אורלינס",
+   "x": "הג׳אז נולד בניו אורלינס, מתוך מפגש של מוזיקות ותרבויות.",
+   "q": "More than a century ago, before recordings were made, jazz originated in New Orleans in a melting pot of music and cultural interplay.",
+   "s": "https://doi.org/10.2105/AJPH.2017.303983",
+   "src": "Samet J.M. (2017). Public Health and All That Jazz. American Journal of Public Health. ביקורת ספר, לא מחקר על ג׳אז",
+   "go": "#music/jazz",
+   "v": "partial",
+   "flag": "המקור לא נותן שנה",
+   "im": {
+    "img": "music/img/ev_jazz_bolden.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] באדי בולדן, ניו אורלינס, בערך 1905",
+    "url": "https://commons.wikimedia.org/wiki/File:Buddy_Bolden_001.png",
+    "lic": "לא ידוע · Public domain",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1932,
+   "when": "תחילת שנות ה־30",
+   "lane": "jm",
+   "g": "reggae",
+   "t": "הרסטפארי בג׳מייקה",
+   "x": "בג׳מייקה נולדת דת הרסטפארי, שתהיה המסר המרכזי של הרגאיי.",
+   "q": "a mentality that gave birth, in the early thirties, to a Jamaican religion called Rastafari.",
+   "s": "https://journals.openedition.org/etudescaribeennes/3665",
+   "src": "Kroubo Dagnini J. (2009). Rastafari: Alternative Religion and Resistance against \"White\" Christianity. Études caribéennes 12. גישה פתוחה",
+   "go": "#music/reggae",
+   "v": "supported",
+   "im": {
+    "img": "music/img/ev_reg_selassie.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שער L'Illustration על הכתרת היילה סלאסי, נובמבר 1930",
+    "url": "https://commons.wikimedia.org/wiki/File:Coronation_of_Haile_Selassie.jpg",
+    "lic": "L'Illustration · Public domain",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1945,
+   "when": "שנות ה־40",
+   "lane": "us",
+   "g": "jazz",
+   "t": "ביבופ בהארלם",
+   "x": "נגנים שמנגנים לעצמם במועדון Minton׳s Playhouse בהארלם יוצרים את הביבופ.",
+   "q": "would play for themselves at Minton’s Playhouse in Harlem in the 1940s. ... gave rise to a style called bebop",
+   "s": "https://doi.org/10.1136/bmj.317.7166.1162a",
+   "src": "Spence S.A. (1998). Thelonious Monk: His Life and Music. BMJ 317:1162. ביקורת ספר, לא מחקר על ג׳אז",
+   "go": "#music/jazz",
+   "v": "supported",
+   "im": {
+    "img": "music/img/ev_jazz_mintons.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] Minton's Playhouse בהארלם, בצילום עכשווי",
+    "url": "https://commons.wikimedia.org/wiki/File:Minton%27s_Playhouse.jpg",
+    "lic": "MR.119th. STREET from HARLEM, NEW YORK, UNITED STATES · CC BY-SA 2.0",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1949,
+   "when": "1949",
+   "lane": "us",
+   "g": "country",
+   "t": "\"קאנטרי אנד ווסטרן\"",
+   "x": "תעשיית התקליטים מאמצת את השם country and western במקום הכינוי המעליב hillbilly music.",
+   "q": "The term country and western music (later shortened to country music) was adopted by the recording industry in 1949 to replace the derogatory label hillbilly music.",
+   "s": "https://www.britannica.com/art/country-music",
+   "src": "Britannica Editors, \"country music\", Encyclopaedia Britannica, עודכן 16.11.2026",
+   "go": "#music/country",
+   "v": "partial",
+   "flag": "המקור תומך בחלק",
+   "im": {
+    "img": "music/img/m_country.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"JohnnyCash1969\"",
+    "url": "https://commons.wikimedia.org/wiki/File:JohnnyCash1969.jpg",
+    "lic": "Joel Baldwin · Public domain",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1950,
+   "when": "שנות ה־40 עד ה־60",
+   "lane": "us",
+   "g": "folk",
+   "t": "תחיית הפולק",
+   "x": "תחיית שירי העם הופכת אמנים כפריים, לבנים ואפריקאים־אמריקאים, לאהובי הקהל.",
+   "q": "The great folksong revival of the 1940s through 1960s made rural white and African American artists and their music favorites of audiences everywhere.",
+   "s": "https://www.si.edu/spotlight/american-folk-music/musicians",
+   "src": "Smithsonian Institution, American Folk Music spotlight, \"Folk Revival\". אוסף מוזיאוני",
+   "go": "#music/folk",
+   "v": "partial",
+   "flag": "המקור תומך בחלק",
+   "im": {
+    "img": "music/img/m_folk.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Joan Baez and Bob Dylan\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Joan_Baez_and_Bob_Dylan.jpg",
+    "lic": "Rowland Scherman, National Archives and Records Administration · Public domain",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1955,
+   "when": "אמצע שנות ה־50",
+   "lane": "us",
+   "g": "rock",
+   "t": "הרוקנרול",
+   "x": "הרוקנרול עולה בכל ארצות הברית, ואלביס פרסלי מגלם צורה חדשה של מוזיקה פופולרית.",
+   "q": "Elvis Presley, from Memphis, Tennessee, personified a new form of American popular music in the mid-1950s.",
+   "s": "https://www.britannica.com/art/rock-music",
+   "src": "Britannica, \"rock\", Encyclopaedia Britannica",
+   "go": "#music/rock",
+   "v": "supported",
+   "im": {
+    "img": "music/img/m_rock.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Elvis Presley promoting Jailhouse Rock\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+    "lic": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location:  · Public domain",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1962,
+   "when": "תחילת שנות ה־60",
+   "lane": "uk",
+   "g": "mods",
+   "t": "המודס בלונדון",
+   "x": "תת־תרבות המודס צומחת בלונדון, סביב מועדונים ובוטיקים.",
+   "q": "The Mod subculture emerged in London during the early 1960s. Mods created a vibrant, underground youth scene through a set of select nightclubs and boutiques throughout the city, with many located in the West End’s Soho district.",
+   "s": "https://www.museumofyouthculture.com/mods/",
+   "src": "Museum of Youth Culture, \"We Are the Mods\". אוסף מוזיאוני",
+   "go": "#music/mods",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_mods.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Bristol Mod Scooter Club 1\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Bristol_Mod_Scooter_Club_1.jpg",
+    "lic": "Tony Harrison · CC BY-SA 2.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1964,
+   "when": "7 בפברואר 1964",
+   "lane": "uk",
+   "g": "beatles",
+   "t": "ה־British Invasion",
+   "x": "התאריך נחשב לתחילה הרשמית של ה־British Invasion. הביטלס עלו מסצנת ה־Merseybeat של ליברפול.",
+   "q": "le 7 février 1964, marqua le début officiel de la British Invasion",
+   "s": "https://journals.openedition.org/volume/4842",
+   "src": "Inglis I. & Wilkins C. (2016). L’histoire, l’endroit et le moment : le déclenchement de la British Invasion. Volume ! Recherches sur les musiques populaires. גישה פתוחה (בצרפתית)",
+   "go": "#music/beatles",
+   "v": "supported",
+   "im": {
+    "img": "music/img/ev_beat_jfk.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] הביטלס נוחתים בנמל התעופה JFK, פברואר 1964",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Beatles_arrive_at_JFK_Airport.jpg",
+    "lic": "United Press International, photographer unknown · Public domain",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1967,
+   "when": "1967",
+   "lane": "us",
+   "g": "classic_rock",
+   "t": "קיץ האהבה",
+   "x": "סן פרנסיסקו היא מרכז סצנת ההיפים והמרד התרבותי של קיץ האהבה.",
+   "q": "San Francisco in the mid-1960s was the hub of the LSD and Hippie scene and the cultural and political rebellion of 1967's Summer of Love.",
+   "s": "https://collections.vam.ac.uk/item/O1175977/poster-moscoso-victor/",
+   "src": "V&A, Poster (Victor Moscoso, 1967), O1175977. אוסף מוזיאוני",
+   "go": "#music/classic_rock",
+   "v": "supported",
+   "im": {
+    "img": "music/img/ev_cr_sf.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] כתבה על ההיפים בהייט־אשברי, 1967",
+    "url": "https://commons.wikimedia.org/wiki/File:Hippies_on_Haight-Ashbury_-_The_Greenville_News_(1967).jpg",
+    "lic": "Greenville News/Associated Press · Public domain",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1968,
+   "when": "סוף שנות ה־60",
+   "lane": "jm",
+   "g": "reggae",
+   "t": "הרגאיי",
+   "x": "הרגאיי נולד בג׳מייקה, על בסיס הסקא.",
+   "q": "Reggae is a style of popular music that originated in Jamaica in the late 1960s. ... Reggae is based on ska, an earlier form of Jamaican pop music.",
+   "s": "https://www.britannica.com/art/reggae",
+   "src": "Britannica Editors, \"reggae\", Encyclopaedia Britannica, עודכן 27.11.2026",
+   "go": "#music/reggae",
+   "v": "partial",
+   "flag": "המקור תומך בחלק",
+   "im": {
+    "img": "music/img/m_reggae.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Bob-Marley-in-Concert Zurich 05-30-80\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Bob-Marley-in-Concert_Zurich_05-30-80.jpg",
+    "lic": "Ueli Frey · CC BY-SA 3.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1969,
+   "when": "1969",
+   "lane": "us",
+   "g": "classic_rock",
+   "t": "וודסטוק",
+   "x": "פסטיבל וודסטוק.",
+   "q": "Peace, love, music, health care, and irony at the 1969 Woodstock Music Festival",
+   "s": "https://doi.org/10.1080/08998280.2020.1847935",
+   "src": "Partin C. Peace, love, music, health care, and irony at the 1969 Woodstock Music Festival. Proceedings (Baylor University Medical Center). גישה פתוחה (PMC)",
+   "go": "#music/classic_rock",
+   "v": "supported",
+   "im": {
+    "img": "music/img/m_classic_rock.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Woodstock redmond stage\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Woodstock_redmond_stage.JPG",
+    "lic": "Derek Redmond and Paul Campbell · CC BY-SA 3.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1971,
+   "when": "תחילת שנות ה־70",
+   "lane": "us",
+   "g": "disco",
+   "t": "הדיסקו במחתרת",
+   "x": "הדיסקו נולד כסצנה מחתרתית במסיבות פרטיות בלואר איסט סייד של ניו יורק.",
+   "q": "these queer origin stories can be traced back to the early 70s with the birth of Disco as an underground scene in private members only parties in the Lower East Side of Manhattan.",
+   "s": "https://www.museumofyouthculture.com/club-kids-queer-pioneers-dance-music/",
+   "src": "Museum of Youth Culture, \"Club Kids & The Queer Pioneers of Electronic Dance Music\". אוסף מוזיאוני",
+   "go": "#music/disco",
+   "v": "supported",
+   "im": {
+    "img": "music/img/m_disco.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Mirrored Disco Ball with Light and Motor\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirrored_Disco_Ball_with_Light_and_Motor.jpg",
+    "lic": "Catboy69 · CC0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1971.5,
+   "when": "תחילת שנות ה־70",
+   "lane": "uk",
+   "g": "northern_soul",
+   "t": "נורת׳רן סול",
+   "x": "סצנת ריקודים סביב תקליטי סול אמריקאיים בצפון אנגליה. השיא באמצע העשור.",
+   "q": "Northern soul emerged as a distinctive music scene in the early 1970s ... Having reached a heyday of popularity in the mid-1970s",
+   "s": "https://www.museumofyouthculture.com/northern-soul/",
+   "src": "Museum of Youth Culture, \"Northern Soul\". אוסף מוזיאוני",
+   "go": "#music/northern_soul",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_soul.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"The Soul Partners - Oval Ball Club, Wilkinson St, Leigh, Lancs\"",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Soul_Partners_-_Oval_Ball_Club,_Wilkinson_St,_Leigh,_Lancs.jpg",
+    "lic": "John Harwood · CC BY 2.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1972,
+   "when": "מתחילת שנות ה־70",
+   "lane": "jm",
+   "g": "reggae",
+   "t": "הרגאיי מפיץ את הרסטפארי",
+   "x": "השפעת הרגאיי מפיצה את הרסטפארי בעולם.",
+   "q": "the general influence of reggae music, from the early 1970’s onwards, and to a lesser extent Jamaican migration have resulted in the worldwide spread of Rastafari",
+   "s": "https://journals.openedition.org/etudescaribeennes/3665",
+   "src": "Kroubo Dagnini J. (2009). Rastafari: Alternative Religion and Resistance against \"White\" Christianity. Études caribéennes 12. גישה פתוחה",
+   "go": "#music/reggae",
+   "v": "supported",
+   "im": {
+    "img": "music/img/m_reggae.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] בוב מארלי, ציריך 1980",
+    "url": "https://commons.wikimedia.org/wiki/File:Bob-Marley-in-Concert_Zurich_05-30-80.jpg",
+    "lic": "Ueli Frey · CC BY-SA 3.0",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1973,
+   "when": "11 באוגוסט 1973",
+   "lane": "us",
+   "g": "hiphop",
+   "t": "ההיפ־הופ בברונקס",
+   "x": "במסיבה בברונקס DJ Kool Herc מנגן אותו תקליט על שני פטיפונים ומאריך את הקטע הריקודי.",
+   "q": "At a back-to-school party in the Bronx, New York City, on August 11, 1973, he introduced the technique of playing the same album on two turntables and extending the drum section",
+   "s": "https://www.britannica.com/art/hip-hop",
+   "src": "Britannica Editors, \"hip-hop\", Encyclopaedia Britannica, עודכן 1.11.2026",
+   "go": "#music/hiphop",
+   "v": "supported",
+   "im": {
+    "img": "music/img/m_hiphop.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Grandmaster Flash - James Lavelle's Meltdown Festival 2014 (cropped)\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_(cropped).jpg",
+    "lic": "Victor Frankowski / Southbank Centre · CC BY 2.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1975,
+   "when": "1975 עד 1980",
+   "lane": "us",
+   "g": "punk",
+   "t": "הפאנק",
+   "x": "הפאנק מתגבש לתנועה בינלאומית, בעיקר אנגלו־אמריקאית. מועדון CBGB בניו יורק נחשב בעיני חלק למקום שבו הכל התחיל.",
+   "q": "punk... coalesced into an international (though predominantly Anglo-American) movement in 1975–80",
+   "s": "https://www.britannica.com/art/punk",
+   "src": "Savage J. & Britannica Editors, \"punk\", Encyclopaedia Britannica, עודכן 17.11.2026",
+   "go": "#music/punk",
+   "v": "partial",
+   "flag": "המקור תומך בחלק",
+   "im": {
+    "img": "music/img/ev_punk_cbgb.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] החזית של מועדון CBGB",
+    "url": "https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg",
+    "lic": "Adicarlo at English Wikipedia · CC BY-SA 3.0",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1977,
+   "when": "1977",
+   "lane": "us",
+   "g": "disco",
+   "t": "שיא הדיסקו",
+   "x": "פתיחת Studio 54 והסרט Saturday Night Fever.",
+   "q": "The opening of Studio 54 in New York City and the release of the film Saturday Night Fever marked disco’s mainstream peak in 1977.",
+   "s": "https://www.britannica.com/art/disco",
+   "src": "Britannica Editors, \"disco\", Encyclopaedia Britannica, עודכן 29.10.2026",
+   "go": "#music/disco",
+   "v": "supported",
+   "im": {
+    "img": "music/img/ev_disco_54.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] הבניין של Studio 54 בניו יורק, בצילום עכשווי",
+    "url": "https://commons.wikimedia.org/wiki/File:Studio_54_New_York_City.jpg",
+    "lic": "Eden, Janine and Jim · CC BY 2.0",
+    "b": "related"
+   }
+  },
+  {
+   "y": 1978,
+   "when": "סוף שנות ה־70",
+   "lane": "uk",
+   "g": "goth",
+   "t": "הגותיקה",
+   "x": "הגותיקה צומחת מסצנת הפאנק והניו־ווייב הבריטית, במועדונים כמו Batcave.",
+   "q": "the Goth scene developed in the late 70s through venues such as the Batcave.",
+   "s": "https://www.museumofyouthculture.com/goth/",
+   "src": "Museum of Youth Culture, \"Goth\". אוסף מוזיאוני",
+   "go": "#music/goth",
+   "v": "supported",
+   "im": {
+    "img": "music/img/m_goth.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Siouxsie and the Banshees-3\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Siouxsie_and_the_Banshees-3.jpg",
+    "lic": "Andwhatsnext Mantaray100 · CC BY-SA 3.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1979,
+   "when": "סוף שנות ה־70",
+   "lane": "uk",
+   "g": "new_romantics",
+   "t": "ניו רומנטיקס",
+   "x": "התנועה קשורה למועדונים בלונדון ובברמינגהם.",
+   "q": "The emergence of the New Romantics was closely linked to the British club scene, with the early movement being connected with a number of nightclubs in London and Birmingham, including Billy’s and The Blitz.",
+   "s": "https://www.museumofyouthculture.com/new-romantics/",
+   "src": "Museum of Youth Culture, \"New Romantics\". אוסף מוזיאוני",
+   "go": "#music/new_romantics",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_newrom.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Spandau Ballet first performed here 5 December 1979 at the Blitz Club\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Spandau_Ballet_first_performed_here_5_December_1979_at_the_Blitz_Club.jpg",
+    "lic": "Spudgun67 · CC BY-SA 4.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1981,
+   "when": "שנות ה־80",
+   "lane": "us",
+   "g": "pop",
+   "t": "קליפים ב־MTV",
+   "x": "שנות ה־80 מביאות את הקליפים ב־MTV ואלבומים של מייקל ג׳קסון ומדונה.",
+   "q": "The 1980s ... saw the introduction of music videos on MTV, and influential albums by Michael Jackson, Madonna",
+   "s": "https://doi.org/10.3389/fpsyg.2017.00431",
+   "src": "Krumhansl C.L. & Zupnick J.A. et al. (2017). Listening Niches across a Century of Popular Music. Frontiers in Psychology. גישה פתוחה",
+   "go": "#music/pop",
+   "v": "partial",
+   "flag": "המקור תומך בחלק",
+   "im": {
+    "img": "music/img/ev_pop_tv.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
+    "url": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
+    "lic": "Viacom International Inc. · Public domain",
+    "b": "check"
+   }
+  },
+  {
+   "y": 1988,
+   "when": "קיץ 1988",
+   "lane": "uk",
+   "g": "rave",
+   "t": "אסיד האוס",
+   "x": "מוזיקה חדשה מופיעה במועדונים, במחסנים ובשדות ברחבי בריטניה.",
+   "q": "In the summer of 1988, a new kind of music appeared in clubs, abandoned warehouses and fields across the UK and it became known as Acid House.",
+   "s": "https://www.museumofyouthculture.com/acid-house/",
+   "src": "Museum of Youth Culture, \"Acid House\". אוסף מוזיאוני",
+   "go": "#music/rave",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_rave.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Smiley00\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Smiley00.jpg",
+    "lic": "Nebelnoise · CC BY-SA 3.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1988.5,
+   "when": "1988",
+   "lane": "us",
+   "g": "rap",
+   "t": "Yo! MTV Raps",
+   "x": "עליית הראפ במצעדים מיוחסת לתוכנית Yo! MTV Raps.",
+   "q": "the rise of rap in the charts has been credited to the television show Yo, MTV Raps! first broadcast in 1988",
+   "s": "https://doi.org/10.1098/rsos.150081",
+   "src": "Mauch M. et al. (2015). The evolution of popular music: USA 1960–2010. Royal Society Open Science 2:150081. גישה פתוחה",
+   "go": "#music/rap",
+   "v": "partial",
+   "flag": "המקור תומך בחלק",
+   "im": {
+    "img": "music/img/m_rap.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Run DMC 1988 press photo\"",
+    "url": "https://commons.wikimedia.org/wiki/File:Run_DMC_1988_press_photo.png",
+    "lic": "Janette Beckman · Public domain",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1992,
+   "when": "11 באפריל 1992",
+   "lane": "kr",
+   "g": "kpop",
+   "t": "תחילת ה־K־פופ",
+   "x": "הופעת הבכורה של Seo Taiji and Boys.",
+   "q": "The origins of K-pop can be traced back to April 11, 1992, when the group Seo Taiji and Boys debuted",
+   "s": "https://www.britannica.com/art/K-pop",
+   "src": "Britannica, \"K-pop\", Encyclopaedia Britannica, עודכן 15.11.2026",
+   "go": "#music/kpop",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_kpop.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"BTS in concert at Wembley Stadium, 2 June 2019 01\"",
+    "url": "https://commons.wikimedia.org/wiki/File:BTS_in_concert_at_Wembley_Stadium,_2_June_2019_01.jpg",
+    "lic": "NenehTrainer · CC BY 3.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1975,
+   "when": "אמצע שנות ה־70",
+   "lane": "uk",
+   "g": "ambient",
+   "t": "אמביאנט",
+   "x": "בריאן אינו מתחיל לפתח את התיאוריה של מוזיקת אמביאנט.",
+   "q": "In the mid-1970s Eno began developing his theory of ambient music, creating subtle instrumentals to affect mood through sound.",
+   "s": "https://www.britannica.com/biography/Brian-Eno",
+   "src": "Britannica, \"Brian Eno\", Britannica Editors, עודכן 20.11.2026",
+   "go": "#music/ambient",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_ambient.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] בריאן אינו בדיון של Long Now Foundation, 2006",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Eno_Profile_Long_Now_Foundation_2006.jpg",
+    "lic": "aomarks · CC BY-SA 3.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1982,
+   "when": "תחילת שנות ה־80",
+   "lane": "us",
+   "g": "house",
+   "t": "האוס בשיקגו",
+   "x": "מוזיקת האוס נולדת במועדוני שיקגו.",
+   "q": "house, style of high-tempo, electronic dance music that originated in Chicago in the early 1980s and spread internationally.",
+   "s": "https://www.britannica.com/art/house-music",
+   "src": "Britannica, \"House\", Simon C.W. Reynolds",
+   "go": "#music/house",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_house.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] פרנקי נאקלס ב־The Mighty, סן פרנסיסקו, 2012",
+    "url": "https://commons.wikimedia.org/wiki/File:Frankie_Knuckles_at_The_Mighty_(SF),_2012_-2.jpg",
+    "lic": "HaeB · CC BY-SA 4.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1985,
+   "when": "1985",
+   "lane": "us",
+   "g": "techno",
+   "t": "טכנו בדטרויט",
+   "x": "דריק מיי, חואן אטקינס וקווין סונדרסון מתחילים למשוך תשומת לב.",
+   "q": "a clique of deejay-producers—Derrick May, Juan Atkins, and Kevin Saunderson—began drawing attention to their innovative music in 1985.",
+   "s": "https://www.britannica.com/art/techno-music",
+   "src": "Britannica, \"Techno\", Simon C.W. Reynolds, עודכן 9.11.2026",
+   "go": "#music/techno",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_techno.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] דריק מיי, 2015",
+    "url": "https://commons.wikimedia.org/wiki/File:Derrick_May_of_Transmat_Records_Detroit_Techno_Pioneer.jpg",
+    "lic": "ThatChickOverThere · CC BY-SA 4.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1992,
+   "when": "1992",
+   "lane": "de",
+   "g": "trance",
+   "t": "טראנס",
+   "x": "הרמיקס של Jam & Spoon ל־\"The Age of Love\". פרנקפורט היא מקור הטראנס.",
+   "q": "Trance began as hard, minimalist, and hypnotic—as on “The Age of Love (Watch Out for Stella Club Mix)” (1992)",
+   "s": "https://www.britannica.com/art/electronic-dance-music",
+   "src": "Britannica, \"Electronic dance music\", Michaelangelo Matos, עודכן 30.10.2026",
+   "go": "#music/trance",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_trance.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] רוברט מיילס, 2014",
+    "url": "https://commons.wikimedia.org/wiki/File:Robert_Miles_by_Salim_Lamrani_-_headshot.jpg",
+    "lic": "Salim Lamrani · CC BY-SA 4.0",
+    "b": "genre"
+   }
+  },
+  {
+   "y": 1993,
+   "when": "תחילת עד אמצע שנות ה־90",
+   "lane": "uk",
+   "g": "drum_and_bass",
+   "t": "ג׳אנגל",
+   "x": "ג׳אנגל ודראם אנד בייס בלונדון, לצד טראנס פסיכדלי וטכנו קשה.",
+   "q": "Other directions developed in the early-to-mid Nineties U.K. in parallel with jungle.",
+   "s": "https://www.museumofyouthculture.com/90s-rave/",
+   "src": "Museum of Youth Culture, \"90s Rave Culture\" (Simon Reynolds). אוסף מוזיאוני",
+   "go": "#music/drum_and_bass",
+   "v": "supported",
+   "im": {
+    "img": "music/img/n_dnb.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] רוני סייז באסטרופוליס, ברסט, 2009",
+    "url": "https://commons.wikimedia.org/wiki/File:Roni_Size_09.jpg",
+    "lic": "neomusicstore · CC BY 2.0",
+    "b": "genre"
+   }
+  }
+ ],
+ "undated": [
+  {
+   "g": "mizrahi",
+   "x": "מוזיקה מזרחית: המקור מתאר את שוק הקסטות בתחנה המרכזית הישנה, אבל לא נותן תאריך, ולכן היא לא על הציר."
+  }
+ ]
+}
