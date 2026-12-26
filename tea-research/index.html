@@ -1102,13 +1102,22 @@ img[src*="b976f9da3dba5662"],img[src*="O1175721"]{object-position:50% 14%}
 img[src*="db8b0684e6023b5b"],img[src*="O1783702_crop"]{object-position:50% 85%}
 /* חולצת המודס: לשמור את הצווארון בתוך החיתוך */
 img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
+/* 2026-12-26: the search bar sits beside the main menu, on every page (her request) */
+.navrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:var(--s3);width:100%}
+.navrow .tabs{grid-column:2;min-width:0}
+.navrow .tsearch{grid-column:3;justify-self:end;width:100%;max-width:300px;min-height:44px;background:var(--surface);border:1px solid #84877E;padding:7px 16px;color:var(--muted);font-weight:400;gap:8px;cursor:text;white-space:nowrap}
+.navrow .tsearch svg{flex:none}
+.navrow .tsearch:hover{background:var(--surface);border-color:var(--ink);color:var(--fg)}
+body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
+@media (max-width:1060px){.navrow{display:flex;justify-content:center}.navrow .tabs{flex:0 1 auto}.navrow .tsearch{flex:0 0 auto;width:auto}}
+@media (max-width:900px){.navrow .tabs{flex:1 1 0;width:auto;overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start;scrollbar-width:none}.navrow .tsearch{width:44px;height:44px;padding:0;justify-content:center;cursor:pointer}.navrow .tsearch span{display:none}body.hcompact .navrow .tsearch{width:40px;height:40px;min-height:0;padding:0}}
 </style>
 
 <div dir="rtl" lang="he">
 <a class="skiplink" href="#main-content">דילוג לתוכן</a>
 <header class="top"><div class="wrap hdr">
   <div class="brand"><h1><a href="#home">תה, מוזיקה ועיצוב</a></h1><p id="meta">מערכת ידע מחקרית עבור פרויקט גמר</p></div>
-  <nav class="tabs" aria-label="אזורי האתר">
+  <div class="navrow"><nav class="tabs" aria-label="אזורי האתר">
     <a href="#home" id="t-home">בית</a>
     <a href="#w-tea" id="t-tea">תה</a>
     <a href="#w-music" id="t-music">מוזיקה וסאונד</a>
@@ -1116,8 +1125,8 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
     <a href="#concepts" id="t-concepts">מושגים</a>
     <a href="#links" id="t-links">הצלבות ומסקנות</a>
     <a href="#sources" id="t-sources">מקורות</a>
-    <button type="button" class="tsearch" id="tsearch" aria-haspopup="dialog" aria-label="חיפוש בכל המערכת" title="חיפוש בכל המערכת (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>חיפוש</span></button>
   </nav>
+  <button type="button" class="tsearch" id="tsearch" aria-haspopup="dialog" aria-label="חיפוש בכל המערכת" title="חיפוש בכל המערכת (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>חיפוש בכל המערכת</span></button></div>
   <nav class="areanav" id="areanav" aria-label="דפים באזור" hidden></nav>
 </div></header>
 
@@ -1126,9 +1135,8 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
 <section class="view" id="v-home" hidden><div class="wrap">
   <div class="hero hhero"><h2>מערכת ידע לפרויקט הגמר</h2>
   <p class="lead">שלושה עולמות שנחקרים כל אחד בנפרד, ונפגשים בדף ההצלבות. חומרי הגלם של התה, תת־תרבויות במוזיקה ועקרונות עיצוב. כל נתון מופיע עם המקור שלו ועם תווית שאומרת כמה הוא מבוסס.</p>
-  <form class="gsearch" id="gsf" role="search" autocomplete="off"><label class="searchbox gbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gq" type="search" placeholder="חיפוש בכל המערכת, חומר גלם, ז׳אנר, מושג, תנועה או כלי תה" aria-label="חיפוש בכל המערכת" aria-controls="gres"></label></form>
   <p class="gsugg" id="gsugg"></p>
-  <div class="gres" id="gres"></div><p class="vh" id="gstat" role="status" aria-live="polite"></p></div>
+  </div>
   <h3 class="vh">שלושת העולמות</h3>
   <ul class="hworlds">
     <li class="hworld"><a class="hwt" href="#w-tea"><img src="tea/img/t_china.webp" alt="שולחן גונגפו צ׳ה"><b>תה</b></a><p class="hwc"><span id="hs-tea">חומרי גלם, עיבוד, טקסים והיסטוריה</span></p><nav class="hsubs" aria-label="דפים בתה"><a href="#catalog">קטלוג חומרי גלם</a><a href="#process">עיבוד התה</a><a href="#utensils">טקסים וכלים</a><a href="#history">היסטוריה</a></nav></li>
@@ -1169,7 +1177,7 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
     <li>כשמגיעים לדף מתוך כרטיס, קישור או חיפוש, הכפתור "חזרה" בראש הדף מחזיר צעד אחד, למצב שבו השארת את הדף הקודם. מעבר בתפריט העליון מתחיל מחדש, ולכן אין בו כפתור חזרה.</li>
     <li>בדפים ארוכים יש פס "בדף הזה" שנשאר למעלה בזמן הגלילה. הוא מראה את כל החלקים של הדף ואת מספר הפריטים בכל אחד, ומסמן איפה את נמצאת. לחיצה על חלק מקפיצה אליו.</li>
     <li>הכפתור "למעלה" בפינת המסך מחזיר לראש הדף.</li>
-    <li>החיפוש בראש דף הבית מחפש בכל המערכת. מכל דף אחר אפשר לפתוח אותו בכפתור "חיפוש" שבתפריט העליון, או בלחיצה על / או על Ctrl+K.</li>
+    <li>שורת החיפוש שלצד התפריט העליון מחפשת בכל המערכת, מכל דף. אפשר לפתוח אותה גם בלחיצה על / או על Ctrl+K.</li>
     <li>בכל שדה אפשר לפתוח את "מה המקור אומר" ולראות ציטוט, קישור ותמונה.</li>
     <li>קישורים קטנים בתחתית כרטיסים מובילים לאותו נושא בעולם אחר.</li>
   </ol>
@@ -2012,7 +2020,7 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
     if(g.img)add({img:g.img,cap:g.img_alt||g.he,url:g.img_page||'',lab:'תמונה ראשית',why:inArt(g.img_alt)?`התמונה הראשית של ${g.he}. ${g.img_alt} מופיע/ה בשדה "אמנים מייצגים" של הז׳אנר: "${art.length>160?art.slice(0,160)+'…':art}"`:`התמונה הראשית של ${g.he}, להמחשה.`,lic:[g.img_artist,g.img_license].filter(Boolean).join(' · '),t:tg('',g.img_o==='int'?'int':'ext')});
     MF.filter(([k])=>g.fields[k]).forEach(([k,l])=>(g.fields[k].checks||[]).forEach(c=>{const e=c.ev;if(e&&e.img)add({img:e.img,cap:e.cap||'',url:e.page||c.url||'',lab:l,why:`ממחישה את השדה "${l}": "${(g.fields[k].text||'').slice(0,180)}". המשפט נבדק מול ${c.src||'מקור'}.`,srcu:c.url,lic:lic(e),t:tg(chkEv(c),'ext')})}));
     (V.objs||[]).filter(o=>o.g===g.id).forEach(o=>add({img:o.img,cap:o.text,url:o.url,why:`${KINDL[o.kind]||'פריט'} שמייצג את השפה החזותית של ${g.he}. ${o.text} המקור: ${o.src}.`,srcu:o.src_url!==undefined?o.src_url:o.url,lab:KINDL[o.kind]||'',lic:o.img_credit||o.src,pal:o.pal,palnote:o.palnote,t:tg(o.ev||'est','ext'),note:o.note}));
-    (V.ext||[]).filter(o=>o.g===g.id).forEach(o=>add({img:o.img,cap:o.cap||o.text,url:o.url,why:`ממחישה את המשפט "${o.text}" (${o.src}).`,srcu:o.url,lab:'שפה חזותית',lic:o.src,t:tg(o.ev||'est','ext')}));
+    (V.ext||[]).filter(o=>o.g===g.id).forEach(o=>add({img:o.img,cap:o.cap||o.text,url:o.url,why:`${/התמונה לא מהמוזיאון הזה/.test(o.src)?'מופיעה ליד המשפט':'ממחישה את המשפט'} "${o.text}" (${o.src}).`,srcu:o.url,lab:'שפה חזותית',lic:o.src,t:tg(o.ev||'est','ext')}));
     ((MH&&MH.events)||[]).filter(e=>e.g===g.id&&e.im).forEach(e=>add({img:e.im.img,cap:`${e.when||e.y}: ${e.t}`,url:e.im.url,why:`אירוע מציר הזמן של המוזיקה: ${e.when||e.y}, ${e.t}`,lab:'ציר זמן',lic:e.im.lic,t:tg('','ext')}));
     if(!out.length)return '';const few=out.length<4?`<p class="small gap">עוד חסרות תמונות לז׳אנר הזה. לא נמצאו עד עכשיו פריטים חזותיים (עטיפות, כרזות, לבוש או חפצים) עם תמונה ורשומה במקור שנבדק.</p>`:'';
     return `<section class="ggal"><h3>שפה חזותית של ${esc(g.he)} <span class="small">${out.length} תמונות</span></h3><p class="gxl"><a href="#dvisual/v-${g.id}" data-go="1">השוואה לז׳אנרים אחרים בדף שפה חזותית לפי ז׳אנר ←</a></p><p class="small">כל התמונות שמחוברות לז׳אנר הזה באתר: מהבדיקות מול מקורות, מאוספי מוזיאונים (עטיפות, כרזות, לבוש וחפצים, עם הצבעים שחושבו מהתמונה) ומציר הזמן. מתחת לכל תמונה כתוב למה היא כאן. לחיצה על תמונה פותחת חלונית עם כל הפרטים. תמונות מ־Wikimedia Commons משמשות להמחשה בלבד, והכיתוב שלהן מזהה את התמונה ואינו מקור למידע.</p>${few}<div class="ggrid">${out.map(o=>{const im=`<img src="${esc(o.img)}" alt="${esc(o.cap)}" loading="lazy">`;return `<figure>${o.url?`<a href="${esc(o.url)}" target="_blank" rel="noopener">${im}</a>`:im}<figcaption><span class="glab">${esc(o.lab)}</span>${o.pal&&o.pal.length?swat(o.pal):o.palnote==='nobg'?'<span class="small gap">הרקע בתמונה לא אפשר לחשב צבעים אמינים</span>':''}<span class="gcap">${esc(o.cap.length>110?o.cap.slice(0,110)+'…':o.cap)}</span>${o.why?`<span class="gwhy"><b>למה כאן</b> ${esc(o.why)}</span>${o.srcu&&!/wiki/.test(o.srcu)?`<a class="small" href="${esc(o.srcu)}" target="_blank" rel="noopener">המקור הכתוב</a>`:''}`:''}${o.note?`<span class="small">${esc(o.note)}</span>`:''}<span class="fsum">${o.t}</span>${o.lic?`<span class="glic">${esc(o.lic.length>90?o.lic.slice(0,90)+'…':o.lic)}</span>`:''}</figcaption></figure>`}).join('')}</div></section>`}
@@ -2746,7 +2754,7 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
   /* CUT says that the page on screen starts a flow: it was opened from the header (menu, site name, pages row), or it is the home page. The stack itself stays whole, so the browser's own back keeps restoring every page */
   const NAV=[],FWD=[];let CUT=false,PRE=null,HASH=location.hash||'#home';
   try{history.scrollRestoration='manual'}catch(e){}
-  const VST={catalog:[()=>st,()=>render(),['q']],music:[()=>MS,()=>musRender(),['mq']],mtypes:[()=>BT,()=>btRender(),['btq']],channels:[()=>CH,()=>chRender(),['chq']],sound:[()=>SS,()=>sndRender(),['sq']],design:[()=>DS,()=>dzRender(),['dq']],movements:[()=>MVS,()=>mvRender(),['mvq']],dvisual:[()=>VS,()=>visRender(),[]],concepts:[()=>CS,()=>conRender(),['cq']],home:[()=>({}),()=>{},['gq']],machine:[()=>({}),()=>{},['mqin']]};
+  const VST={catalog:[()=>st,()=>render(),['q']],music:[()=>MS,()=>musRender(),['mq']],mtypes:[()=>BT,()=>btRender(),['btq']],channels:[()=>CH,()=>chRender(),['chq']],sound:[()=>SS,()=>sndRender(),['sq']],design:[()=>DS,()=>dzRender(),['dq']],movements:[()=>MVS,()=>mvRender(),['mvq']],dvisual:[()=>VS,()=>visRender(),[]],concepts:[()=>CS,()=>conRender(),['cq']],home:[()=>({}),()=>{},[]],machine:[()=>({}),()=>{},['mqin']]};
   const TLS=['htl','mtl','mvtl'];const viewOf=h=>{const v=String(h||'').replace(/^#/,'').split('/')[0];return VIEWS.includes(v)?v:'home'};
   const cpy=o=>JSON.parse(JSON.stringify(o));
   function snap(h){const v=viewOf(h),el=$('#v-'+v),V=VST[v],dl=$('#dlg'),s={h,t:Date.now(),y:scrollY,st:{}};
@@ -2790,7 +2798,7 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
     if(v==='links'){const [,a]=h.split('/'),p=lpOf(a);if(p!=='home'){const g=/^g-/.test(a)&&MUS.find(g=>g.id===a.slice(2)),t=/^th-/.test(a)&&XTH.find(t=>t[0]===a.slice(3));if(g)return g.he.split('(')[0].trim()+' בהצלבות';if(t)return t[1];return $(`#v-links .lpg[data-lp="${p}"] h2`).textContent.trim()}}
     if(v==='concepts'){const [,a,b]=h.split('/');if(a==='ct-works-other')return 'עבודות בלי מושג';const w=a==='works',c=((w?b:a)||'').replace(/^ct-/,'');const l=c&&/^ct-/.test((w?b:a)||'')?cLab(c):'';return (w?'עבודות שאספת':'מושגים')+(l?', '+l:'')}
     if(VNAME[v])return VNAME[v];const t=document.querySelector('#v-'+v+' h2');return t?t.textContent.trim():''};
-  const toName=s=>{if(s.gs||(viewOf(s.h)==='home'&&s.st.inp[0].trim()))return 'לתוצאות החיפוש';if(s.dlg&&s.dlg.title&&s.dlg.title.split('(')[0].trim()!==vName(location.hash))return 'לכרטיס '+(s.dlg.title.length>34?s.dlg.title.slice(0,32)+'…':s.dlg.title);const n=vName(s.h);if(n===vName(location.hash))return 'למקום הקודם בדף';return 'ל'+(/^[א-ת]/.test(n)?'':'־')+n};
+  const toName=s=>{if(s.gs)return 'לתוצאות החיפוש';if(s.dlg&&s.dlg.title&&s.dlg.title.split('(')[0].trim()!==vName(location.hash))return 'לכרטיס '+(s.dlg.title.length>34?s.dlg.title.slice(0,32)+'…':s.dlg.title);const n=vName(s.h);if(n===vName(location.hash))return 'למקום הקודם בדף';return 'ל'+(/^[א-ת]/.test(n)?'':'־')+n};
   function navUI(){const b=$('#backbar');if(!b)return;const s=CUT||viewOf(location.hash)==='home'?null:NAV[NAV.length-1],g=gOf(location.hash),v=viewOf(location.hash),U=g?['#music','כל הז׳אנרים']:v==='cworks'?['#concepts','כל המושגים']:null,up=U&&!(s&&s.h===U[0]&&!s.dlg&&!s.gs);
     b.innerHTML=(s?`<button type="button" class="backbtn" data-navback="1">→ חזרה ${esc(toName(s))}</button>`:'')+(up?`<a href="${U[0]}">${U[1]}</a>`:'');b.hidden=!b.innerHTML;announceView(viewOf(location.hash),'',true)}
   /* one card opened from inside another: a back button returns to the first */
@@ -2804,7 +2812,7 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
     else if(h&&/^#catalog\/\d+$/.test(location.hash)&&NAV.length&&$('#dlgTitle')){const b=document.createElement('button');b.type='button';b.className='dback';b.dataset.navback='1';b.textContent='→ חזרה '+toName(NAV[NAV.length-1]);h.prepend(b)}
     dlgScr().scrollTop=0}).observe($('#dlgBody'),{childList:true});
   $('#dlg').addEventListener('click',e=>{const b=e.target.closest('.dback');if(!b||b.dataset.navback)return;e.stopPropagation();const p=DST.pop();if(!p)return;DSKIP=true;$('#dlgBody').replaceChildren(...p.n);dlgScr().scrollTop=p.y});
-  /* UX 2026-12-19: one search for the whole system, on the home page. The index is read only: the catalog and the genres come from the data, and every anchored card comes from the pages themselves. */
+  /* UX 2026-12-19: one search for the whole system. Since 2026-12-26 its bar sits beside the main menu on every page. The index is read only: the catalog and the genres come from the data, and every anchored card comes from the pages themselves. */
   const GAREA={catalog:'תה, קטלוג חומרי גלם',process:'תה, עיבוד התה',utensils:'תה, טקסים וכלים',history:'תה, היסטוריה',music:'מוזיקה, ז׳אנרים ותת־תרבויות',mtypes:'מוזיקה, סוגי שייכות',channels:'מוזיקה, ערוצי האזנה',sound:'מוזיקה, מושגי סאונד',design:'עיצוב, יסודות ועקרונות',dvisual:'עיצוב, שפה חזותית לפי ז׳אנר',movements:'עיצוב, היסטוריה ותנועות',concepts:'מושגים',links:'הצלבות ומסקנות',sources:'מקורות ושיטה'};
   const GORDER=Object.keys(GAREA);
   const gnorm=t=>String(t||'').toLowerCase().replace(/[\u0591-\u05C7]/g,'').replace(/[׳'`´״"]/g,'').replace(/[־\-–]/g,' ').replace(/\s+/g,' ').trim();
@@ -2827,25 +2835,25 @@ img[src*="7386c9d45e4cd146"],img[src*="O98699"]{object-position:50% 8%}
     return R.sort((a,b)=>b[0]-a[0]||a[1].t.length-b[1].t.length).map(x=>x[1])}
   const gDist=(a,b,max)=>{if(Math.abs(a.length-b.length)>max)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]};
   function gNear(q){const toks=gnorm(q).split(' ').filter(t=>t.length>=4);if(!toks.length)return[];const R=[];GIDX.forEach(e=>{const ws=(e.nt+' '+(e.v==='catalog'||e.v==='music'?e.nk:'')).split(' ');let s=0;for(const t of toks){const m=t.length>=7?2:1;let d=9;for(const w of ws)if(w.length>=3)d=Math.min(d,gDist(t,w,m));if(d>m)return;s+=d}R.push([s,e])});return R.sort((a,b)=>a[0]-b[0]).slice(0,24).map(x=>x[1])}
-  function gRender(inp,box){inp=inp||document.getElementById('gq');box=box||document.getElementById('gres');if(!inp||!box)return;gReady();const q=inp.value;let R=gSearch(q),near=false;if(R&&!R.length){const N=gNear(q);if(N.length){R=N;near=true}}const st=document.getElementById(inp.id==='gq2'?'gstat2':'gstat');if(st)st.textContent=!R?'':R.length?`${R.length} תוצאות`:'אין תוצאות';
+  function gRender(inp,box){inp=inp||document.getElementById('gq2');box=box||document.getElementById('gres2');if(!inp||!box)return;gReady();const q=inp.value;let R=gSearch(q),near=false;if(R&&!R.length){const N=gNear(q);if(N.length){R=N;near=true}}const st=document.getElementById('gstat2');if(st)st.textContent=!R?'':R.length?`${R.length} תוצאות`:'אין תוצאות';
     if(!R){box.innerHTML='';return}
     if(!R.length){box.innerHTML=`<p class="gempty">לא נמצא פריט עבור "${esc(q)}". אפשר לנסות מילה אחרת, או שם באנגלית או בלטינית.</p>`;return}
     const by={};R.forEach(e=>(by[e.v]=by[e.v]||[]).push(e));const A=[...new Set(R.map(e=>e.v))];
     box.innerHTML=`<p class="gsum">${near?`לא נמצא "${esc(q)}" בכתיב הזה. אלה ההתאמות הקרובות. `:''}<b>${R.length}</b> תוצאות ב־${A.length} ${A.length===1?'אזור':'אזורים'}</p>`+A.map(v=>{const L=by[v],open=GOPEN.has(v),sh=open?L:L.slice(0,6);
       return `<section class="ggrp"><h4>${esc(GAREA[v])}<i>${L.length}</i></h4><ul>${sh.map(e=>`<li><a href="${esc(e.h)}">${e.img?`<img src="${esc(e.img)}" alt="" loading="lazy">`:'<span class="gnoimg" aria-hidden="true"></span>'}<span><b>${esc(e.t)}</b>${e.v==='catalog'&&e.kw?`<small>${esc(e.kw.slice(0,80))}</small>`:''}</span></a></li>`).join('')}</ul>${L.length>6?`<button type="button" class="gmore" data-gv="${v}" data-gbox="${box.id}">${open?'הצגת פחות':'הצגת כל '+L.length}</button>`:''}</section>`}).join('')}
   function gSugg(el){el=el||document.getElementById('gsugg');if(!el)return;gReady();const ok=['יסמין','פאנק','באוהאוס','שייכות','סמובר','קמומיל','טיפוגרפיה'].filter(c=>{const r=gSearch(c);return r&&r.length}).slice(0,5);
-    el.innerHTML=ok.length?'<span>נסי למשל</span>'+ok.map(c=>`<button type="button" data-gq="${esc(c)}" data-gfor="${el.id==='gsugg2'?'gq2':'gq'}">${esc(c)}</button>`).join(''):''}
-  function hHome(){try{gSugg();if(document.getElementById('gq').value)gRender()}catch(e){}}
-  const GPAIR={gq:'gres',gq2:'gres2'};
+    el.innerHTML=ok.length?'<span>נסי למשל</span>'+ok.map(c=>`<button type="button" data-gq="${esc(c)}" >${esc(c)}</button>`).join(''):''}
+  function hHome(){try{gSugg()}catch(e){}}
+  const GPAIR={gq2:'gres2'};
   Object.keys(GPAIR).forEach(id=>{const inp=document.getElementById(id),box=document.getElementById(GPAIR[id]);if(!inp||!box)return;let gt=0;
     inp.addEventListener('input',()=>{clearTimeout(gt);GOPEN.clear();gt=setTimeout(()=>gRender(inp,box),120)});
     inp.addEventListener('keydown',e=>{if(e.key==='Escape'&&inp.value){e.preventDefault();e.stopPropagation();inp.value='';gRender(inp,box)}});
     inp.form.addEventListener('submit',e=>{e.preventDefault();const a=box.querySelector('a');if(a){gClose();location.hash=a.getAttribute('href')}});
     box.addEventListener('click',e=>{const b=e.target.closest('.gmore');if(b){const v=b.dataset.gv;GOPEN.has(v)?GOPEN.delete(v):GOPEN.add(v);gRender(inp,box);return}if(e.target.closest('a'))gClose()})});
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-gq]');if(!b)return;const inp=document.getElementById(b.dataset.gfor||'gq');inp.value=b.dataset.gq;GOPEN.clear();gRender(inp,document.getElementById(GPAIR[inp.id]));inp.focus()});
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-gq]');if(!b)return;const inp=document.getElementById('gq2');if(!gd.open)gOpen();inp.value=b.dataset.gq;GOPEN.clear();gRender(inp,document.getElementById(GPAIR[inp.id]));inp.focus()});
   const gd=document.getElementById('gdlg');
   let gOpener=null;function gClose(){if(gd&&gd.open)gd.close()}
-  function gOpen(){if(curView()==='home'){const q=document.getElementById('gq');if(q){window.scrollTo({top:0});q.focus();return}}if(!gd)return;gOpener=document.activeElement;gReady();gSugg(document.getElementById('gsugg2'));if(!gd.open){gd.showModal?gd.showModal():gd.setAttribute('open','')}const q=document.getElementById('gq2');q.focus();q.select()}
+  function gOpen(){if(!gd)return;gOpener=document.activeElement;gReady();gSugg(document.getElementById('gsugg2'));if(!gd.open){gd.showModal?gd.showModal():gd.setAttribute('open','')}const q=document.getElementById('gq2');q.focus();q.select()}
   document.getElementById('tsearch')?.addEventListener('click',gOpen);
   document.getElementById('gclose')?.addEventListener('click',gClose);
   gd?.addEventListener('click',e=>{if(e.target===gd)gClose()});
