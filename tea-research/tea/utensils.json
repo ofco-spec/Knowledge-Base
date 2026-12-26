@@ -30,7 +30,8 @@
      "artist": "לא ידוע",
      "quote2": "The preference of the wabi tea masters for simple, seemingly rustic objects for use in the tea ceremony led to the production of tea utensils in this style (see raku ware).",
      "src2": "Britannica, \"tea ceremony\"",
-     "url2": "https://www.britannica.com/topic/tea-ceremony"
+     "url2": "https://www.britannica.com/topic/tea-ceremony",
+     "role": "tool"
     },
     {
      "he": "קומקום ואח",
@@ -43,7 +44,8 @@
      "cap": "הקומקום ושאר הכלים בהדפס של קובו שונמן. לא נמצאה תמונה חופשית נפרדת של קומקום",
      "page": "https://www.metmuseum.org/art/collection/search/54559",
      "license": "Public domain (The Met Open Access)",
-     "artist": "Kubo Shunman"
+     "artist": "Kubo Shunman",
+     "role": "tool"
     },
     {
      "he": "כד מים (מיזוסאשי)",
@@ -57,7 +59,8 @@
      "page": "https://www.metmuseum.org/art/collection/search/52514",
      "license": "Public domain (The Met Open Access)",
      "artist": "Ogata Kenzan (מיוחס)",
-     "note": "המקור מונה את כד המים בין כלי הטקס, אבל לא מפרט למה הוא משמש."
+     "note": "המקור מונה את כד המים בין כלי הטקס, אבל לא מפרט למה הוא משמש.",
+     "role": "tool"
     },
     {
      "he": "קופסת תה (צ׳איירה)",
@@ -70,7 +73,8 @@
      "cap": "קופסת תה בשם ״גבוהה״ (סייטקה), נונומורה נינסיי, המחצית השנייה של המאה ה־17",
      "page": "https://www.metmuseum.org/art/collection/search/53832",
      "license": "Public domain (The Met Open Access)",
-     "artist": "Nonomura Ninsei"
+     "artist": "Nonomura Ninsei",
+     "role": "tool"
     },
     {
      "he": "כף תה (צ׳אשאקו)",
@@ -87,7 +91,8 @@
      "quote2": "Sen Rikyū, a 16th-century aesthete, notably codified the ceremony into wabi-cha, which values simplicity and quietude.",
      "src2": "Britannica, \"tea ceremony\"",
      "url2": "https://www.britannica.com/topic/tea-ceremony",
-     "note": "רשומת המוזיאון נותנת שם, יוצר וחומר. את התפקיד של הכף לא מצאתי עדיין במקור כתוב."
+     "note": "רשומת המוזיאון נותנת שם, יוצר וחומר. את התפקיד של הכף לא מצאתי עדיין במקור כתוב.",
+     "role": "tool"
     },
     {
      "he": "קומקום ברזל (קאמה)",
@@ -101,7 +106,8 @@
      "page": "https://clevelandart.org/art/1980.11",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_149865.webp"
+     "img_local": "tea/img/ut/cma_149865.webp",
+     "role": "tool"
     },
     {
      "he": "קנקן למילוי (סויצ׳ו)",
@@ -115,7 +121,8 @@
      "page": "https://clevelandart.org/art/1958.336",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_135330.webp"
+     "img_local": "tea/img/ut/cma_135330.webp",
+     "role": "tool"
     },
     {
      "he": "צנצנת לאחסון תה",
@@ -129,7 +136,8 @@
      "page": "https://clevelandart.org/art/1978.6",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_149406.webp"
+     "img_local": "tea/img/ut/cma_149406.webp",
+     "role": "example"
     },
     {
      "he": "קערת תה מקאראטסו",
@@ -143,7 +151,9 @@
      "page": "https://clevelandart.org/art/1983.158",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_151303.webp"
+     "img_local": "tea/img/ut/cma_151303.webp",
+     "role": "example",
+     "of": "קערת תה (צ׳אוואן)"
     },
     {
      "he": "קערת תה בצורת קבקב (אוריבה)",
@@ -157,7 +167,9 @@
      "page": "https://clevelandart.org/art/2020.214",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_388784.webp"
+     "img_local": "tea/img/ut/cma_388784.webp",
+     "role": "example",
+     "of": "קערת תה (צ׳אוואן)"
     },
     {
      "he": "קערת תה עם נרתיק ברוקד",
@@ -171,12 +183,14 @@
      "page": "https://clevelandart.org/art/2022.184",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_447784.webp"
+     "img_local": "tea/img/ut/cma_447784.webp",
+     "role": "example",
+     "of": "קערת תה (צ׳אוואן)"
     },
     {
      "he": "מטרפת תה (צ׳אסן)",
      "en": "Monk Selling Ceremonial Tea Whisks, c. 1802",
-     "text": "ציור של קצושיקה הוקוסאי, בערך 1802, נזיר שמוכר מטרפות לטקס התה.",
+     "text": "בטקס התה היפני מקציפים אבקת תה ירוק דקה ומים חמים בקערת התה, בעזרת מטרפת במבוק. ציור של קצושיקה הוקוסאי, בערך 1802, נזיר שמוכר מטרפות לטקס התה.",
      "quote": "Monk Selling Ceremonial Tea Whisks",
      "src": "Art Institute of Chicago, Monk Selling Ceremonial Tea Whisks (c. 1802), Katsushika Hokusai, 1965.692",
      "url": "https://www.artic.edu/artworks/23983",
@@ -186,7 +200,11 @@
      "license": "Public domain",
      "artist": "Art Institute of Chicago",
      "note": "הציטוט הוא כותרת היצירה. למוזיאון אין תיאור כתוב שלה.",
-     "img_local": "tea/img/ut/aic_23983.webp"
+     "img_local": "tea/img/ut/aic_23983.webp",
+     "role": "tool",
+     "quote2": "finely powdered green tea and hot water whipped up in a tea bowl with a bamboo whisk",
+     "src2": "V&A, Travelling tea service, Japan, ca. 1800-1880, M.39:1 to 21-1965",
+     "url2": "https://collections.vam.ac.uk/item/O78569/"
     }
    ]
   },
@@ -210,7 +228,8 @@
      "page": "https://clevelandart.org/art/2022.171.1.a",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_519482.webp"
+     "img_local": "tea/img/ut/cma_519482.webp",
+     "role": "tool"
     },
     {
      "he": "כלי לקירור מים (יוזמאשי)",
@@ -224,7 +243,8 @@
      "page": "https://clevelandart.org/art/2022.172",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_447796.webp"
+     "img_local": "tea/img/ut/cma_447796.webp",
+     "role": "tool"
     },
     {
      "he": "קומקום יד (הוהין)",
@@ -238,7 +258,8 @@
      "page": "https://clevelandart.org/art/2022.174.a",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_520181.webp"
+     "img_local": "tea/img/ut/cma_520181.webp",
+     "role": "tool"
     },
     {
      "he": "כירה מחרס (ריורו)",
@@ -252,7 +273,152 @@
      "page": "https://clevelandart.org/art/2022.175",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_447804.webp"
+     "img_local": "tea/img/ut/cma_447804.webp",
+     "role": "tool"
+    },
+    {
+     "he": "ספלי סנצ׳ה",
+     "en": "Teacups with Chinese Landscapes, 1914–46",
+     "text": "ספלים קטנים לסנצ׳ה. על כל ספל מצויר נוף אחר, והסיפור נגלה כשמסובבים את הספל ביד.",
+     "quote": "each of these 11 sencha teacups has a different landscape wrapped around the body",
+     "src": "Cleveland Museum of Art, Teacups with Chinese Landscapes (Japan, Taishō period (1912–26) or Shōwa period (1926–89), 1914–46), 2022.202",
+     "url": "https://clevelandart.org/art/2022.202",
+     "img": "tea/img/ut/cma_2022_202.webp",
+     "img_local": "tea/img/ut/cma_2022_202.webp",
+     "cap": "אחד עשר ספלים עם נופים סיניים, יפן, 1914–1946",
+     "page": "https://clevelandart.org/art/2022.202",
+     "license": "CC0",
+     "artist": "Seifū Yohei IV",
+     "role": "tool"
+    },
+    {
+     "he": "קערת ממתקים",
+     "en": "Sweets Bowl, 1893–1914",
+     "text": "קערה לחלוקת ממתקים. קערות כאלה היו חלק קבוע במפגשי סנצ׳ה.",
+     "quote": "Bowls for distributing sweets, like this one, were also a staple of",
+     "src": "Cleveland Museum of Art, Sweets Bowl (Japan, Meiji period (1868–1912), 1893–1914), 2022.195",
+     "url": "https://clevelandart.org/art/2022.195",
+     "img": "tea/img/ut/cma_2022_195.webp",
+     "img_local": "tea/img/ut/cma_2022_195.webp",
+     "cap": "קערת ממתקים בזיגוג צהוב, יפן, 1893–1914",
+     "page": "https://clevelandart.org/art/2022.195",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "tool"
+    },
+    {
+     "he": "קופסאות לעלי תה",
+     "en": "Pair of Tea Containers with Plum Blossoms, early 1800s",
+     "text": "זוג קופסאות תה תואמות לסנצ׳ה. נרתיקי משי מקשטים אותן וגם מגינים עליהן.",
+     "quote": "created works for steeped tea (sencha) such as these matching tea caddies",
+     "src": "Cleveland Museum of Art, Pair of Tea Containers with Plum Blossoms (Japan, Edo period (1615–1868), early 1800s), 1989.265",
+     "url": "https://clevelandart.org/art/1989.265",
+     "img": "tea/img/ut/cma_1989_265.webp",
+     "img_local": "tea/img/ut/cma_1989_265.webp",
+     "cap": "זוג קופסאות פורצלן עם פריחת שזיף, יפן, תחילת המאה ה־19",
+     "page": "https://clevelandart.org/art/1989.265",
+     "license": "CC0",
+     "artist": "Aoki Mokubei",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום עם עצי אורן",
+     "en": "Teapot with Pines, 1893–1914",
+     "text": "קומקום עם ידית צד וציור אורן בכחול מכל צד. הוא נועד לחליטה ולהגשה.",
+     "quote": "The teapot is, of course, meant for steeping and serving the tea.",
+     "src": "Cleveland Museum of Art, Teapot with Pines (Japan, 1893–1914), 2022.162",
+     "url": "https://www.clevelandart.org/art/2022.162",
+     "img": "tea/img/ut/cma_2022_162.webp",
+     "img_local": "tea/img/ut/cma_2022_162.webp",
+     "cap": "קומקום עם עצי אורן, יפן, 1893–1914",
+     "page": "https://clevelandart.org/art/2022.162",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "example",
+     "of": "קומקום עם ידית בצד (קיוסו)"
+    },
+    {
+     "he": "קומקום עם חרציות",
+     "en": "Teapot with Chrysanthemum Motifs, 1912–14",
+     "text": "קומקום סנצ׳ה עם ידית צד. על הגוף מפוזרות חרציות באדום, ירוק וסגול, עם מרכז מוזהב.",
+     "quote": "This side-handled sencha teapot has the lid flush against the body, forming an oblong orb. It is decorated with a sprinkling of similar chrysanthemum motifs in red, green, and purple overglaze color enamels with centers of pale red dotted with gold.",
+     "src": "Cleveland Museum of Art, Teapot with Chrysanthemum Motifs (1912–14), Seifū Yohei III (Japanese, 1851–1914), 2022.167",
+     "url": "https://clevelandart.org/art/2022.167",
+     "img": "tea/img/gal/cma_447720.webp",
+     "img_local": "tea/img/gal/cma_447720.webp",
+     "cap": "קומקום עם חרציות, Japan, Meiji period (1868–1912), 1912–14",
+     "page": "https://clevelandart.org/art/2022.167",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "example",
+     "gallery": "cma_447720",
+     "of": "קומקום עם ידית בצד (קיוסו)"
+    },
+    {
+     "he": "קומקום, דובדבן בלילה בגיון",
+     "en": "Teapot with Cherry at Night in Gion, 1893–1914",
+     "text": "קומקום סנצ׳ה כמעט עגול עם ידית צד. מצויר עליו עץ דובדבן.",
+     "quote": "This side-handled sencha teapot with the cherry tree has a nearly spherical shape, and its recessed lid has an ovoid knob.",
+     "src": "Cleveland Museum of Art, Teapot with Cherry at Night in Gion (1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.165",
+     "url": "https://clevelandart.org/art/2022.165",
+     "img": "tea/img/gal/cma_447717.webp",
+     "img_local": "tea/img/gal/cma_447717.webp",
+     "cap": "קומקום, דובדבן בלילה בגיון, Japan, Meiji period (1868–1912), 1893–1914",
+     "page": "https://clevelandart.org/art/2022.165",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "example",
+     "gallery": "cma_447717",
+     "of": "קומקום עם ידית בצד (קיוסו)"
+    },
+    {
+     "he": "ספלי מאה החכמים",
+     "en": "Teacups with a Hundred Sages, 1893–1914",
+     "text": "חמישה ספלי סנצ׳ה עם אותו ציור של חכמים. הדמויות צוירו ביד, ולכן כל ספל קצת אחר.",
+     "quote": "Each of these five teacups has a painting of identical design in underglaze blue, but as the tiny figures are drawn entirely by hand, each cup has its own personality. The theme of the sencha cups is an assembly of sages or immortals, literally “a hundred venerable [people]” (hyakurō).",
+     "src": "Cleveland Museum of Art, Teacups with a Hundred Sages (1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.169",
+     "url": "https://clevelandart.org/art/2022.169",
+     "img": "tea/img/gal/cma_447771.webp",
+     "img_local": "tea/img/gal/cma_447771.webp",
+     "cap": "ספלי מאה החכמים, Japan, Meiji period (1868–1912), 1893–1914",
+     "page": "https://clevelandart.org/art/2022.169",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "example",
+     "gallery": "cma_447771",
+     "of": "ספלי סנצ׳ה"
+    },
+    {
+     "he": "מערכת סנצ׳ה עם נופים סיניים",
+     "en": "Tea Set with Chinese Landscapes, 1893–1914",
+     "text": "מערכת עם קומקום, כלי לקירור מים וחמישה ספלים. הציור מראה מלומד שפרש לנוף אידילי.",
+     "quote": "The theme of this sencha tea set is the Chinese scholar-recluse in an idyllic landscape.",
+     "src": "Cleveland Museum of Art, Tea Set with Chinese Landscapes (1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.171",
+     "url": "https://clevelandart.org/art/2022.171",
+     "img": "tea/img/gal/cma_447737.webp",
+     "img_local": "tea/img/gal/cma_447737.webp",
+     "cap": "מערכת סנצ׳ה עם נופים סיניים, Japan, Meiji period (1868–1912), 1893–1914",
+     "page": "https://clevelandart.org/art/2022.171",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "example",
+     "gallery": "cma_447737"
+    },
+    {
+     "he": "מערכת תה עם סחלבים",
+     "en": "Tea Set with Orchids, c. 1893–1914",
+     "text": "קומקום וחמישה ספלים עם סחלבים בכחול. ייתכן שהם היו חלק ממערכת גדולה יותר.",
+     "quote": "Although the teapot here is stored in a separate box from the five cups, these six pieces may once have been part of a tea set that included other tools such as a water cooler. The teacups have orchid flowers on both sides in underglaze blue, as well as a blue band inside the footring.",
+     "src": "Cleveland Museum of Art, Tea Set with Orchids (c. 1893–1914), Seifū Yohei III (Japanese, 1851–1914), 2022.170",
+     "url": "https://clevelandart.org/art/2022.170",
+     "img": "tea/img/gal/cma_447715.webp",
+     "img_local": "tea/img/gal/cma_447715.webp",
+     "cap": "מערכת תה עם סחלבים, Japan, Meiji period (1868–1912), c. 1893–1914",
+     "page": "https://clevelandart.org/art/2022.170",
+     "license": "CC0",
+     "artist": "Seifū Yohei III",
+     "role": "example",
+     "gallery": "cma_447715"
     }
    ]
   },
@@ -276,7 +442,8 @@
      "page": "https://clevelandart.org/art/1918.430",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_98749.webp"
+     "img_local": "tea/img/ut/cma_98749.webp",
+     "role": "example"
     },
     {
      "he": "כוס ומעמד",
@@ -290,7 +457,8 @@
      "page": "https://clevelandart.org/art/1918.433.a",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_98751.webp"
+     "img_local": "tea/img/ut/cma_98751.webp",
+     "role": "example"
     },
     {
      "he": "קערה שהפכה לקערת תה ביפן",
@@ -304,7 +472,8 @@
      "page": "https://clevelandart.org/art/1991.106",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_155748.webp"
+     "img_local": "tea/img/ut/cma_155748.webp",
+     "role": "example"
     },
     {
      "he": "צנצנת לתה אבקה",
@@ -318,7 +487,117 @@
      "page": "https://clevelandart.org/art/1962.498",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_138618.webp"
+     "img_local": "tea/img/ut/cma_138618.webp",
+     "role": "example"
+    },
+    {
+     "he": "קערת תה רחבה",
+     "en": "Bowl with Carved Design, 1000s–1100s",
+     "text": "קערה רחבה שהתאימה לשתיית תה אבקה. את האבקה גירדו מעוגת תה דחוסה, וזה היה סוג התה הנפוץ בתקופת גוריו.",
+     "quote": "A wide bowl like this example was especially suitable for drinking powdered tea shaved from a compressed tea cake",
+     "src": "Cleveland Museum of Art, Bowl with Carved Design (Korea, Goryeo dynasty (918–1392), 1000s–1100s), 1918.428",
+     "url": "https://clevelandart.org/art/1918.428",
+     "img": "tea/img/ut/cma_1918_428.webp",
+     "img_local": "tea/img/ut/cma_1918_428.webp",
+     "cap": "קערה לבנה, קוריאה, המאות ה־11 וה־12",
+     "page": "https://clevelandart.org/art/1918.428",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "ספל תה",
+     "en": "Floral-shaped Cup, 1100s",
+     "text": "ספל בצורת פרח מכלי השתייה של האליטה בתקופת גוריו. הוא הועיד להנאה מהשתייה וגם להראות את הטעם של בעליו. לספל הזה יש מעמד תואם.",
+     "quote": "not only to make their tea-drinking experience more exciting, but also to show their refined taste.",
+     "src": "Cleveland Museum of Art, Floral-shaped Cup (Korea, Goryeo dynasty (918–1392), 1100s), 1921.616",
+     "url": "https://clevelandart.org/art/1921.616",
+     "img": "tea/img/ut/cma_1921_616.webp",
+     "img_local": "tea/img/ut/cma_1921_616.webp",
+     "cap": "ספל סלדון בצורת פרח, קוריאה, המאה ה־12",
+     "page": "https://clevelandart.org/art/1921.616",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "מעמד לספל",
+     "en": "Floral-shaped Cup Stand, 918–1392",
+     "text": "מעמד שהספל יושב עליו. המעמד הזה הוא בן הזוג של ספל בצורת פרח מאותו אוסף.",
+     "quote": "This cup stand is coupled with the cup",
+     "src": "Cleveland Museum of Art, Floral-shaped Cup Stand (Korea, Goryeo dynasty (918–1392), 918–1392), 1921.617",
+     "url": "https://clevelandart.org/art/1921.617",
+     "img": "tea/img/ut/cma_1921_617.webp",
+     "img_local": "tea/img/ut/cma_1921_617.webp",
+     "cap": "מעמד סלדון בצורת פרח, קוריאה, תקופת גוריו",
+     "page": "https://clevelandart.org/art/1921.617",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קנקן",
+     "en": "Melon-shaped Ewer, 1200s",
+     "text": "קנקני הסלדון של גוריו שימשו בהתחלה למשקאות אלכוהוליים. כשתרבות התה התפשטה התחילו להשתמש בהם גם לתה.",
+     "quote": "They were initially used as liquor ewers, but gradually became used as tea ewers",
+     "src": "Ewha Womans University Museum, סיפור על סלדון גוריו, Google Arts & Culture. התמונה, Cleveland Museum of Art, Melon-shaped Ewer with Incised Peony Design (Korea, Goryeo dynasty (918–1392), 1200s), 1921.618",
+     "url": "https://artsandculture.google.com/story/8wUxCW1az3OtJw",
+     "img": "tea/img/ut/cma_1921_618.webp",
+     "img_local": "tea/img/ut/cma_1921_618.webp",
+     "cap": "קנקן בצורת מלון, קוריאה, המאה ה־13. הכיתוב כללי לקנקני גוריו ולא לקנקן הזה",
+     "page": "https://clevelandart.org/art/1921.618",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום עם ידית צד",
+     "en": "Teapot and lid, 1991–92",
+     "text": "קומקום חרס של הקדר יון קוואנג צ׳ו. הקומקום, הספלים והקערה הם קבוצת כלים אחת להכנת תה.",
+     "quote": "The teapot, cups and bowl form a group of vessels used in preparing tea.",
+     "src": "V&A, Teapot and lid, FE.5:1, 2-1993, O22493",
+     "url": "https://collections.vam.ac.uk/item/O22493/",
+     "img": "tea/img/ut/O22493.webp",
+     "img_local": "tea/img/ut/O22493.webp",
+     "cap": "קומקום ומכסה, חרס קשה, 1991–1992",
+     "page": "https://collections.vam.ac.uk/item/O22493/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "Yoon Kwang Cho",
+     "role": "tool"
+    },
+    {
+     "he": "קערה עם תוכים חרוטים",
+     "en": "Bowl with Incised Parrot Design, 1100s–1200s",
+     "text": "קערת סלדון רחבה עם תוכים חרוטים. קערות כאלה התאימו לשתיית תה אבקה.",
+     "quote": "A wide bowl like this example was especially suitable for drinking powdered tea shaved from a compressed tea cake, the most commonly enjoyed type during the Goryeo period.",
+     "src": "Cleveland Museum of Art, Bowl with Incised Parrot Design (1100s–1200s), 1918.482",
+     "url": "https://clevelandart.org/art/1918.482",
+     "img": "tea/img/gal/cma_98806.webp",
+     "img_local": "tea/img/gal/cma_98806.webp",
+     "cap": "קערה עם תוכים חרוטים, Korea, Goryeo dynasty (918–1392), 1100s–1200s",
+     "page": "https://clevelandart.org/art/1918.482",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "gallery": "cma_98806",
+     "of": "קערת תה רחבה"
+    },
+    {
+     "he": "מעמד לספל עם חרציות",
+     "en": "Floral-shaped Cup Stand with Inlaid Chrysanthemum Design, 1100s",
+     "text": "מעמד לספל בצורת פרח, עם חרציות משובצות. בתקופה הזאת שתיית תה ויין הייתה חלק מתרבות האליטה.",
+     "quote": "As early as the 600s, the practice of drinking tea and wine became an important part of elite culture in Korea.",
+     "src": "Cleveland Museum of Art, Floral-shaped Cup Stand with Inlaid Chrysanthemum Design (1100s), 1970.503",
+     "url": "https://clevelandart.org/art/1970.503",
+     "img": "tea/img/gal/cma_145233.webp",
+     "img_local": "tea/img/gal/cma_145233.webp",
+     "cap": "מעמד לספל עם חרציות, Korea, Goryeo dynasty (918–1392), 1100s",
+     "page": "https://clevelandart.org/art/1970.503",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "gallery": "cma_145233",
+     "of": "מעמד לספל"
     }
    ]
   },
@@ -341,7 +620,9 @@
      "cap": "קומקום ייסינג עם ענפי שזיף, 1720–1760",
      "page": "https://collections.vam.ac.uk/item/O77915/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "קומקום מחרס סגול (זישה)"
     },
     {
      "he": "קערת ג׳יאן",
@@ -354,7 +635,8 @@
      "cap": "קערת ג׳יאן, פוג׳יאן, 960–1127",
      "page": "https://collections.vam.ac.uk/item/O133234/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
     },
     {
      "he": "מעמד לקערה",
@@ -367,7 +649,8 @@
      "cap": "מעמד לקערה, לכה על משי, צ׳אנגשה, 1034 או 1094",
      "page": "https://collections.vam.ac.uk/item/O125805/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "tool"
     },
     {
      "he": "קומקום מחרס סגול (זישה)",
@@ -380,7 +663,8 @@
      "cap": "קומקומים מחרס ייסינג, 1625 עד 1655",
      "page": "https://collections.vam.ac.uk/item/O94160/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "tool"
     },
     {
      "he": "קערת תה \"מנחה לקיסר\"",
@@ -394,7 +678,8 @@
      "page": "https://clevelandart.org/art/2020.175",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_83457.webp"
+     "img_local": "tea/img/ut/cma_83457.webp",
+     "role": "example"
     },
     {
      "he": "קערת תה בזיגוג שריון צב",
@@ -408,7 +693,8 @@
      "page": "https://clevelandart.org/art/2020.177",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_83459.webp"
+     "img_local": "tea/img/ut/cma_83459.webp",
+     "role": "example"
     },
     {
      "he": "קומקום ייסינג עם שיר של הקיסר",
@@ -422,7 +708,70 @@
      "page": "https://clevelandart.org/art/1980.27",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_150059.webp"
+     "img_local": "tea/img/ut/cma_150059.webp",
+     "role": "example",
+     "of": "קומקום מחרס סגול (זישה)"
+    },
+    {
+     "he": "קערה עם מכסה (גאיוואן)",
+     "en": "Lidded bowl (gaiwan), 1821–50",
+     "text": "קערה עם מכסה שחוסכת את הקומקום. חולטים את התה בתוך הקערה ושותים ישר ממנה. בבתי תה בסין מילאו אותה שוב ושוב במים רותחים.",
+     "quote": "tea could be brewed in the bowl and then drunk straight from it.",
+     "src": "V&A, Bowl&Cover, 441&A-1872, O116701. השם גאיוואן לפי Lawrence Zhang, Gastronomica 16(1), 2016",
+     "url": "https://collections.vam.ac.uk/item/O116701/",
+     "img": "tea/img/ut/O116701.webp",
+     "img_local": "tea/img/ut/O116701.webp",
+     "cap": "זוג קערות עם מכסה, ג׳ינגדג׳ן, 1821–1850",
+     "page": "https://collections.vam.ac.uk/item/O116701/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "כוס תה קטנה",
+     "en": "Small cup and saucer, 1700–22",
+     "text": "כוסות התה בסין במאה ה־18 היו לרוב קטנות. השותים חלטו בקומקום קטן, סיימו כל כוס בלגימה אחת ומילאו שוב את הקומקום במים חמים.",
+     "quote": "tea-drinkers preferred to brew their tea in small teapots, finish each cup in one sip",
+     "src": "V&A, Cup and saucer, C.34&A-1909, O22911",
+     "url": "https://collections.vam.ac.uk/item/O22911/",
+     "img": "tea/img/ut/O22911.webp",
+     "img_local": "tea/img/ut/O22911.webp",
+     "cap": "כוס ותחתית מפורצלן דק, 1700–1722",
+     "page": "https://collections.vam.ac.uk/item/O22911/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קנקן לתה מוקצף",
+     "en": "Ewer and lid, 1000–1100",
+     "text": "קנקן עם זרבובית ארוכה משושלת סונג. הוא שימש בהכנת תה מוקצף.",
+     "quote": "This ewer with a long spout was used in the preparation of whipped tea in China.",
+     "src": "V&A, Ewer and lid, FE.13-2001, O58772",
+     "url": "https://collections.vam.ac.uk/item/O58772/",
+     "img": "tea/img/ut/O58772.webp",
+     "img_local": "tea/img/ut/O58772.webp",
+     "cap": "קנקן ומכסה בזיגוג צ׳ינגבאי, ג׳ינגדג׳ן, 1000–1100",
+     "page": "https://collections.vam.ac.uk/item/O58772/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "כוס תה עם מכסה ושמונת בני האלמוות",
+     "en": "Covered teacup, porcelain",
+     "text": "כוס תה עם מכסה מפורצלן, מצוירת בצבעי אמייל. הציור מראה את שמונת בני האלמוות הדאואיסטיים.",
+     "quote": "Tekopp med lock av porslin dekorerad med figurscener i emaljfärg.",
+     "src": "Etnografiska museet (Stockholm), דרך Europeana, 1936.20.0245",
+     "url": "https://collections.smvk.se/carlotta-em/web/object/1012135",
+     "img": "tea/img/ut/smvk_1012135.webp",
+     "img_local": "tea/img/ut/smvk_1012135.webp",
+     "cap": "כוס עם מכסה, סין. המכסה מונח הפוך ליד הכוס",
+     "page": "https://collections.smvk.se/carlotta-em/web/object/1012135",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "קערה עם מכסה (גאיוואן)"
     }
    ]
   },
@@ -445,7 +794,8 @@
      "cap": "קופסת תה בציפוי שמחקה לכה, אנגליה, 1780–1800",
      "page": "https://collections.vam.ac.uk/item/O370830/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "tool"
     },
     {
      "he": "כף לקופסת התה",
@@ -458,7 +808,8 @@
      "cap": "כף פרסומת ל־Wilson's Pure Tea, שפילד, 1897",
      "page": "https://collections.vam.ac.uk/item/O295927/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "Wingfield and Rowbotham"
+     "artist": "Wingfield and Rowbotham",
+     "role": "tool"
     },
     {
      "he": "מערכת תה",
@@ -471,7 +822,8 @@
      "cap": "קערה מתוך מערכת תה של 45 חלקים, New Hall, בערך 1825",
      "page": "https://collections.vam.ac.uk/item/O283260/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "New Hall China Works"
+     "artist": "New Hall China Works",
+     "role": "example"
     },
     {
      "he": "הקומקום הבריטי הראשון מכסף",
@@ -484,7 +836,8 @@
      "cap": "קומקום כסף, אולי של טימותי לֵיי, 1670 עד 1671",
      "page": "https://collections.vam.ac.uk/item/O103780/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
     },
     {
      "he": "קומקום בצורת אגס",
@@ -497,7 +850,8 @@
      "cap": "קומקום כסף בצורת אגס, אנגליה, בערך 1685",
      "page": "https://collections.vam.ac.uk/item/O11423/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
     },
     {
      "he": "שולחן תה על שלוש רגליים",
@@ -510,7 +864,8 @@
      "cap": "שולחן תה של פרדריק הינץ, 1737 עד 1738",
      "page": "https://collections.vam.ac.uk/item/O8278/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
     },
     {
      "he": "קופסת תה מכסף של פול דה לאמרי",
@@ -524,7 +879,9 @@
      "page": "https://clevelandart.org/art/1943.179",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_122920.webp"
+     "img_local": "tea/img/ut/cma_122920.webp",
+     "role": "example",
+     "of": "קופסת תה (קאדי)"
     },
     {
      "he": "סל לעוגות",
@@ -538,7 +895,68 @@
      "page": "https://clevelandart.org/art/2016.302",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_291887.webp"
+     "img_local": "tea/img/ut/cma_291887.webp",
+     "role": "example"
+    },
+    {
+     "he": "קערת שיירים",
+     "en": "Slop basin, 1759–69",
+     "text": "קערה על שולחן התה. גברת הבית שפכה לתוכה את השיירים מהספלים לפני שמזגה שוב.",
+     "quote": "as a receptacle for the dregs from cups, when pouring further cups of tea.",
+     "src": "V&A, Slop basin, 520-1902, O77650",
+     "url": "https://collections.vam.ac.uk/item/O77650/",
+     "img": "tea/img/ut/O77650.webp",
+     "img_local": "tea/img/ut/O77650.webp",
+     "cap": "קערת שיירים ממערכת תה וקפה, צ׳לסי, 1759–1769",
+     "page": "https://collections.vam.ac.uk/item/O77650/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "Chelsea Porcelain factory",
+     "role": "tool"
+    },
+    {
+     "he": "כפית מחוררת (mote spoon)",
+     "en": "Mote spoon, about 1774",
+     "text": "הקצה המחודד נועד לשחרר עלים שסתמו את זרבובית הקומקום. על תפקיד הכף המחוררת חוקרים חלוקים, אולי הוציאו איתה עלים מהתה שנמזג.",
+     "quote": "The point on the end of the spoon handle was designed to remove blocked tea leaves from the spout of a teapot.",
+     "src": "V&A, Mote spoon, M.24C-1945, O104795",
+     "url": "https://collections.vam.ac.uk/item/O104795/",
+     "img": "tea/img/ut/O104795.webp",
+     "img_local": "tea/img/ut/O104795.webp",
+     "cap": "כפית מחוררת מכסף, לונדון, בסביבות 1774",
+     "page": "https://collections.vam.ac.uk/item/O104795/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "George Smith III",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום מים על מעמד",
+     "en": "Kettle, stand and lamp, 1730–31",
+     "text": "קומקום שהרתיחו בו מים טריים לתה. הוא נכנס למערכת התה מכסף בסביבות 1710, וגברת הבית הגישה את התה בחדר האורחים.",
+     "quote": "It was used to boil fresh water to make tea",
+     "src": "V&A, Kettle, LOAN:GILBERT.672:1 to 3-2008, O157707",
+     "url": "https://collections.vam.ac.uk/item/O157707/",
+     "img": "tea/img/ut/O157707.webp",
+     "img_local": "tea/img/ut/O157707.webp",
+     "cap": "קומקום, מעמד ומבער מכסף, לונדון, 1730–1731",
+     "page": "https://collections.vam.ac.uk/item/O157707/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "Paul de Lamerie",
+     "role": "tool"
+    },
+    {
+     "he": "מיחם תה (urn)",
+     "en": "Tea urn, late 18th century",
+     "text": "כלי גדול עם ברז ששמר על המים חמים. כך יכלה המארחת למלא שוב את הקומקום ולרענן את העלים.",
+     "quote": "A tea-urn kept the water warm. This allowed the hostess to replenish the teapot and refresh the tea leaves.",
+     "src": "V&A, Tea urn, M.361-1922, O67881",
+     "url": "https://collections.vam.ac.uk/item/O67881/",
+     "img": "tea/img/ut/O67881.webp",
+     "img_local": "tea/img/ut/O67881.webp",
+     "cap": "מיחם תה בציפוי כסף, שפילד, סוף המאה ה־18",
+     "page": "https://collections.vam.ac.uk/item/O67881/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
     }
    ]
   },
@@ -562,7 +980,8 @@
      "page": "https://www.artic.edu/artworks/117267",
      "license": "Public domain",
      "artist": "Art Institute of Chicago",
-     "img_local": "tea/img/ut/aic_117267.webp"
+     "img_local": "tea/img/ut/aic_117267.webp",
+     "role": "example"
     },
     {
      "he": "מערכת תה אישית (דז׳ונה) משנטיי",
@@ -576,7 +995,133 @@
      "page": "https://clevelandart.org/art/1944.228",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_123682.webp"
+     "img_local": "tea/img/ut/cma_123682.webp",
+     "role": "example"
+    },
+    {
+     "he": "מיחם למים חמים",
+     "en": "Urn, Dutch, about 1700",
+     "text": "כלי למים חמים שממנו מילאו שוב קומקומי תה וקפה. הוא מהתקופה שבה שתיית תה נכנסה לאופנה.",
+     "quote": "This hot water urn was used for re-filling tea and coffee pots",
+     "src": "V&A, Urn, 4288&A-1857, O89145",
+     "url": "https://collections.vam.ac.uk/item/O89145/",
+     "img": "tea/img/ut/O89145.webp",
+     "img_local": "tea/img/ut/O89145.webp",
+     "cap": "מיחם ממתכת מוזהבת עם שלושה ברזים, הולנד, בסביבות 1700",
+     "page": "https://collections.vam.ac.uk/item/O89145/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "תיבת תה נעולה",
+     "en": "Tea chest, Spa, 1750–70",
+     "text": "תה היה סחורה יקרה, ולכן שמרו אותו בתיבה עם מנעול. בתיבות כאלה היו לא פעם כמה תאים, לסוגי תה שונים או לסוכר.",
+     "quote": "It was kept securely in elegant boxes with secure locks.",
+     "src": "V&A, Tea chest, W.20&A to G-1914, O85296",
+     "url": "https://collections.vam.ac.uk/item/O85296/",
+     "img": "tea/img/ut/O85296.webp",
+     "img_local": "tea/img/ut/O85296.webp",
+     "cap": "תיבת תה פתוחה עם שלוש קופסאות מתכת, ספא, 1750–1770",
+     "page": "https://collections.vam.ac.uk/item/O85296/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קופסת תה מפורצלן",
+     "en": "Tea canister and cover, about 1760",
+     "text": "קופסה לעלי תה. במחצית הראשונה של המאה ה־18 קופסאות תה היו לא פעם מכסף ונשמרו בנרתיק נעול. הקופסה הזאת מפורצלן, והצורה הלא סימטרית שלה חריגה.",
+     "quote": "as tea was expensive, tea canisters were often made of silver and kept in special cases",
+     "src": "V&A, Tea canister and cover, C.50&A-1956, O334362",
+     "url": "https://collections.vam.ac.uk/item/O334362/",
+     "img": "tea/img/ut/O334362.webp",
+     "img_local": "tea/img/ut/O334362.webp",
+     "cap": "קופסת תה ומכסה מפורצלן, אולי פירסטנברג, בסביבות 1760",
+     "page": "https://collections.vam.ac.uk/item/O334362/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "כד לחלב חם",
+     "en": "Milk jug and cover, about 1775",
+     "text": "כד חלב עם מכסה. במאה ה־18 הגישו לפעמים חלב חם עם תה ועם קפה, ולכן יש מכסה.",
+     "quote": "The milk jug has a cover, as milk was sometimes served hot with both tea and coffee in the 18th century.",
+     "src": "V&A, Milk jug and cover, 278C/1, 2-1876, O99127",
+     "url": "https://collections.vam.ac.uk/item/O99127/",
+     "img": "tea/img/ut/O99127.webp",
+     "img_local": "tea/img/ut/O99127.webp",
+     "cap": "כד חלב ומכסה מפורצלן, טורנה, בסביבות 1775",
+     "page": "https://collections.vam.ac.uk/item/O99127/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "Tournai porcelain factory",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום עם מבער",
+     "en": "Kettle with stand and lamp, Saxony, about 1750",
+     "text": "קומקום על מעמד עם מבער קטן מתחתיו. המבער שמר על חום הנוזל.",
+     "quote": "It has a burner which would have been used to keep liquids warm.",
+     "src": "V&A, Tea and coffee service, M.144-1919, O90287",
+     "url": "https://collections.vam.ac.uk/item/O90287/",
+     "img": "tea/img/ut/O90287.webp",
+     "img_local": "tea/img/ut/O90287.webp",
+     "cap": "קומקום נחושת עם מעמד ומבער, סקסוניה, בסביבות 1750",
+     "page": "https://collections.vam.ac.uk/item/O90287/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קופסת תה מסוור",
+     "en": "Boite a thé, 1775",
+     "text": "קופסת תה מפורצלן על רקע ורוד, עם ציור והזהבה.",
+     "quote": "Porcelain tea canister with rose ground, painted in colours and gilt.",
+     "src": "V&A, Boite a thé (Tea canister, 1775), Bouchet, Jean, C.443&A-1921",
+     "url": "https://collections.vam.ac.uk/item/O71054/",
+     "img": "tea/img/gal/vam_O71054.webp",
+     "img_local": "tea/img/gal/vam_O71054.webp",
+     "cap": "קופסת תה מסוור, Sèvres, 1775",
+     "page": "https://collections.vam.ac.uk/item/O71054/",
+     "license": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
+     "artist": "Jean Bouchet",
+     "role": "example",
+     "gallery": "vam_O71054",
+     "of": "קופסת תה מפורצלן"
+    },
+    {
+     "he": "קופסת תה מוונציה",
+     "en": "Canister, ca. 1720-1727",
+     "text": "קופסת תה מפורצלן עם ציור בהשראה סינית. בצד אחד קוטפים עלי תה, ובצד השני שותים תה.",
+     "quote": "Canister in hard-paste porcelain, of rectangular section with a short cylindrical neck, painted in enamels with Chinoiserie, one side with growing tea bushes, two men in the distance picking the leaves, further leaves drying in the foreground, the other side with a tea-drinking scene, a richly-dressed figure stands smoking a pipe by a tripod tea table, another table with a steaming kettle and an attendant nearby, the rims and narrow sides of the canister with red scroll borders.",
+     "src": "V&A, Canister (Canister, ca. 1720-1727), Vezzi porcelain factory, C.30-1932",
+     "url": "https://collections.vam.ac.uk/item/O209639/",
+     "img": "tea/img/gal/vam_O209639.webp",
+     "img_local": "tea/img/gal/vam_O209639.webp",
+     "cap": "קופסת תה מוונציה, Venice, ca. 1720-1727",
+     "page": "https://collections.vam.ac.uk/item/O209639/",
+     "license": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
+     "artist": "Vezzi porcelain factory",
+     "role": "example",
+     "gallery": "vam_O209639",
+     "of": "קופסת תה מפורצלן"
+    },
+    {
+     "he": "קומקום ממייסן",
+     "en": "Teapot, 1750-1760",
+     "text": "קומקום פורצלן בצורת אגס הפוך, עם מכסה וזרבובית בצורת נחש.",
+     "quote": "Teapot and cover of hard-paste porcelain. Inverted globular pear shape, flat bottom and slightly domed lid with bud knob. Scrolled handle with barbs, gaping serpent spout.",
+     "src": "V&A, Teapot (Teapot, 1750-1760), Meissen porcelain factory, C.241&A-1987",
+     "url": "https://collections.vam.ac.uk/item/O307406/",
+     "img": "tea/img/gal/vam_O307406.webp",
+     "img_local": "tea/img/gal/vam_O307406.webp",
+     "cap": "קומקום ממייסן, Meissen, 1750-1760",
+     "page": "https://collections.vam.ac.uk/item/O307406/",
+     "license": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
+     "artist": "Meissen porcelain factory",
+     "role": "example",
+     "gallery": "vam_O307406"
     }
    ]
   },
@@ -588,18 +1133,17 @@
     {
      "he": "סמובר",
      "en": "Samovar",
-     "text": "כד מתכת עם ברז, לרוב מפליז, להרתחת מים לתה. בסמובר המסורתי עובר במרכז צינור עם פחם בוער, וקומקום התה עומד מעליו. זו המצאה רוסית מאמצע המאה ה־18. הסמובר בתמונה נעשה בקשמיר, ולפי המוזיאון הצורה הגיעה לשם אולי דרך מרכז אסיה הרוסית.",
+     "text": "כד מתכת עם ברז, לרוב מפליז, להרתחת מים לתה. בסמובר המסורתי עובר במרכז צינור עם פחם בוער, וקומקום התה עומד מעליו. זו המצאה רוסית מאמצע המאה ה־18.",
      "quote": "samovar, metal urn, often of brass, with a spigot near its base, widely used in Russia to boil water for tea. ... A filled teapot is set atop the chimney to steep.",
      "src": "Britannica, \"samovar\"",
      "url": "https://www.britannica.com/topic/samovar",
-     "img": "tea/img/u_samovar.webp",
-     "cap": "סמובר מנחושת ופליז, קשמיר, אמצע המאה ה־19",
-     "page": "https://collections.vam.ac.uk/item/O111555/",
-     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע",
-     "quote2": "Originally a Russian invention, the design may have entered Kashmir through Russian central Asia",
-     "src2": "V&A, Tea urn, O111555",
-     "url2": "https://collections.vam.ac.uk/item/O111555/"
+     "img": "tea/img/t_russia_samovar.webp",
+     "cap": "סמובר ממפעל הסמוברים בטולה, 1901",
+     "page": "https://www.muis.ee/museaalView/2343741",
+     "license": "CC BY 4.0",
+     "artist": "Estonian History Museum (Eesti Ajaloomuuseum)",
+     "role": "tool",
+     "img_local": "tea/img/t_russia_samovar.webp"
     },
     {
      "he": "כוס תה עם מחזיק מכסף",
@@ -613,7 +1157,8 @@
      "page": "https://clevelandart.org/art/2021.156",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_93155.webp"
+     "img_local": "tea/img/ut/cma_93155.webp",
+     "role": "tool"
     },
     {
      "he": "מסננת ריבה (ורניה)",
@@ -627,7 +1172,119 @@
      "page": "https://clevelandart.org/art/1966.500.9",
      "license": "CC0",
      "artist": "Cleveland Museum of Art",
-     "img_local": "tea/img/ut/cma_142828.webp"
+     "img_local": "tea/img/ut/cma_142828.webp",
+     "role": "tool"
+    },
+    {
+     "he": "סלסלת ורניה",
+     "en": "Jam (Varenye) Basket, 1887–96",
+     "text": "סלסלה לפירות משומרים במיץ מתוק, שנקראים ורניה. סיננו את הוורניה והגישו אותה על עוגות או ביסקוויטים בשעת התה.",
+     "quote": "meant to hold fruit preserved in a sweet juice, called varenye.",
+     "src": "Cleveland Museum of Art, Jam (Varenye) Basket (Russia, St. Petersburg, 1887–96), 1966.500.5",
+     "url": "https://clevelandart.org/art/1966.500.5",
+     "img": "tea/img/ut/cma_1966_500_5.webp",
+     "img_local": "tea/img/ut/cma_1966_500_5.webp",
+     "cap": "סלסלת ורניה מאמייל, סנקט פטרבורג, 1887–1896",
+     "page": "https://clevelandart.org/art/1966.500.5",
+     "license": "CC0",
+     "artist": "House of Fabergé",
+     "role": "tool"
+    },
+    {
+     "he": "כוס ומחזיק של פברז׳ה",
+     "en": "Tea Cup and Holder, 1908",
+     "text": "כוס זכוכית במחזיק עם דגם מפתח יווני ועלי דקל קטנים.",
+     "quote": "The holder for this tea glass incorporates a range of classicizing ornamental designs",
+     "src": "Cleveland Museum of Art, Tea Cup and Holder (Russian, 1908), 2021.157",
+     "url": "https://clevelandart.org/art/2021.157",
+     "img": "tea/img/ut/cma_2021_157.webp",
+     "img_local": "tea/img/ut/cma_2021_157.webp",
+     "cap": "כוס תה ומחזיק, רוסיה, 1908",
+     "page": "https://clevelandart.org/art/2021.157",
+     "license": "CC0",
+     "artist": "House of Fabergé",
+     "role": "example",
+     "of": "כוס תה עם מחזיק מכסף"
+    },
+    {
+     "he": "סמובר ביתי בצורת גביע",
+     "en": "Samovar, second half of the 19th century",
+     "text": "סמובר ביתי רוסי מפליז. אפשר לראות בו את החלקים, תא לאפר, גוף עם צינור במרכז, שתי ידיות, ברז ותושבת לקומקום.",
+     "quote": "robinet cu cheiță rotativă",
+     "src": "Muzeul Vasile Grigore (בוקרשט), דרך Europeana, Samovar de casă, מספר 469",
+     "url": "https://clasate.cimec.ro/detaliu.asp?k=4ae4acbc53984fec99bfcb19c5bdb8a2",
+     "img": "tea/img/ut/samovar_vg469.webp",
+     "img_local": "tea/img/ut/samovar_vg469.webp",
+     "cap": "סמובר מפליז בצורת גביע, רוסיה, המחצית השנייה של המאה ה־19",
+     "page": "https://clasate.cimec.ro/detaliu.asp?k=4ae4acbc53984fec99bfcb19c5bdb8a2",
+     "license": "CC BY-SA 4.0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "סמובר"
+    },
+    {
+     "he": "סמובר מטולה של משפחת בטאשב",
+     "en": "Samovar, Batashev, Tula, late 19th century",
+     "text": "סמובר ביתי מפליז מהמפעל של משפחת בטאשב בעיר טולה. על המכסה מוטבעים סמל רוסיה הקיסרית ומדליות שהמפעל קיבל.",
+     "quote": "Este realizat în celebra manufactură a familiei Batașeva din Tula",
+     "src": "Muzeul Vasile Grigore (בוקרשט), דרך Europeana, Samovar de casă, מספר 470",
+     "url": "https://clasate.cimec.ro/detaliu.asp?k=a5edf12f6c1b4164b6208ae409ebf3a8",
+     "img": "tea/img/ut/samovar_vg470.webp",
+     "img_local": "tea/img/ut/samovar_vg470.webp",
+     "cap": "סמובר מפליז, טולה, סוף המאה ה־19",
+     "page": "https://clasate.cimec.ro/detaliu.asp?k=a5edf12f6c1b4164b6208ae409ebf3a8",
+     "license": "CC BY-SA 4.0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "סמובר"
+    },
+    {
+     "he": "מסננת תה מזהב",
+     "en": "Gold Tea Strainer, 1825",
+     "text": "מסננת תה מזהב עם ידית מעוטרת.",
+     "quote": "A gold tea strainer, with an ornamented handle leading to a circular incised strainer cup.",
+     "src": "V&A, Gold Tea Strainer (Gold Tea Strainer, 1825), Johann Wilhelm Keibel, LOAN:GILBERT.1-2019",
+     "url": "https://collections.vam.ac.uk/item/O1469650/",
+     "img": "tea/img/gal/vam_O1469650.webp",
+     "img_local": "tea/img/gal/vam_O1469650.webp",
+     "cap": "מסננת תה מזהב, St Petersburg, 1825",
+     "page": "https://collections.vam.ac.uk/item/O1469650/",
+     "license": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
+     "artist": "Johann Wilhelm Keibel",
+     "role": "example",
+     "gallery": "vam_O1469650"
+    },
+    {
+     "he": "מגש ממערכת תה",
+     "en": "Tray, 19th century",
+     "text": "מגש מתכת שהיה חלק ממערכת תה. מצוירים עליו פירות ועלים על רקע כהה.",
+     "quote": "Metal tray, part of a tea-service. Painted with a design of fruits and leaves against a dark background, with decorative gilding around the border.",
+     "src": "V&A, Tray (Tray, 19th century), Gardner Porcelain Factory, 06280II/(IS)",
+     "url": "https://collections.vam.ac.uk/item/O1478643/",
+     "img": "tea/img/gal/vam_O1478643.webp",
+     "img_local": "tea/img/gal/vam_O1478643.webp",
+     "cap": "מגש ממערכת תה, Moscow, 19th century",
+     "page": "https://collections.vam.ac.uk/item/O1478643/",
+     "license": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
+     "artist": "Gardner Porcelain Factory",
+     "role": "example",
+     "gallery": "vam_O1478643"
+    },
+    {
+     "he": "קומקום של פברז׳ה",
+     "en": "Covered Teapot, 1887–96",
+     "text": "קומקום מכסף מוזהב ואמייל, בסגנון שחוזר לדגמים של אמנות עממית רוסית מהמאה ה־17.",
+     "quote": "Fabergé’s craftsmen in Moscow, especially under the watchful eye of workmaster Feodor Rückert, became known for their work in the pan-Slavic or neo-Russian style, hearkening back to 17th-century motifs of Russian folk art.",
+     "src": "Cleveland Museum of Art, Covered Teapot (1887–96), Feodor Ivanovich Rückert (Russian, 1840–1917), House of Fabergé (Russian, 1842–1918), 1966.500.1",
+     "url": "https://clevelandart.org/art/1966.500.1",
+     "img": "tea/img/gal/cma_142810.webp",
+     "img_local": "tea/img/gal/cma_142810.webp",
+     "cap": "קומקום של פברז׳ה, Russia, St. Petersburg, 1887–96",
+     "page": "https://clevelandart.org/art/1966.500.1",
+     "license": "CC0",
+     "artist": "Feodor Rückert, House of Fabergé",
+     "role": "example",
+     "gallery": "cma_142810"
     }
    ],
    "lead_src": "Britannica, \"samovar\"",
@@ -650,7 +1307,8 @@
      "cap": "מחבצת תה מעץ עם חישוקי פליז, לדאק, 1960–1980",
      "page": "https://collections.vam.ac.uk/item/O56609/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "tool"
     },
     {
      "he": "לבנת תה",
@@ -663,7 +1321,8 @@
      "cap": "לבנת תה סינית שנקנתה בלדאק, 1960–1980",
      "page": "https://collections.vam.ac.uk/item/O56618/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
     },
     {
      "he": "קומקום טקסי ממנזר המיס",
@@ -676,7 +1335,132 @@
      "cap": "קומקום עם ידית דרקון, לדאק, המאה ה־19",
      "page": "https://collections.vam.ac.uk/item/O75861/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
+    },
+    {
+     "he": "מצקת תה",
+     "en": "Ladle, Ladakh, mid 19th century",
+     "text": "מצקת שמגישים איתה תה לקבוצה או ממלאים מים בסיר שעל הכיריים. מצקת אחת כזאת היא בערך כוס תה.",
+     "quote": "to serve tea to a group of people or to fill a pan on a stove with water",
+     "src": "V&A, Ladle, 1801-1883, O109671",
+     "url": "https://collections.vam.ac.uk/item/O109671/",
+     "img": "tea/img/ut/O109671.webp",
+     "img_local": "tea/img/ut/O109671.webp",
+     "cap": "מצקת פליז ונחושת, לדאק, אמצע המאה ה־19",
+     "page": "https://collections.vam.ac.uk/item/O109671/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קערת תה מעץ",
+     "en": "Tea bowl, Ladakh, mid 19th century",
+     "text": "קערה מעץ שגדל כגידול בצד הגזע. העץ הזה חזק ולא נסדק כשהקערה מלאה במשקה חם. באותה קערה גם אכלו, וערבבו בה קמח שעורה קלוי עם תה.",
+     "quote": "it was strong and resisted splitting when full of hot liquid",
+     "src": "V&A, Tea bowl, IS.1432-1883, O93949",
+     "url": "https://collections.vam.ac.uk/item/O93949/",
+     "img": "tea/img/ut/O93949.webp",
+     "img_local": "tea/img/ut/O93949.webp",
+     "cap": "קערת תה מעץ בציפוי כסף מבפנים, לדאק, אמצע המאה ה־19",
+     "page": "https://collections.vam.ac.uk/item/O93949/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום הגשה",
+     "en": "Teapot, Tibet, 19th century",
+     "text": "קומקום להגשה ולא להכנה. את התה הרתיחו בסיר, ערבבו עם חמאה ומלח במחבצה מעץ, ורק אז הגישו.",
+     "quote": "Teapots such as this were used in Tibet to serve tea though not to make it.",
+     "src": "V&A, Teapot, 408-1906, O129637",
+     "url": "https://collections.vam.ac.uk/item/O129637/",
+     "img": "tea/img/ut/O129637.webp",
+     "img_local": "tea/img/ut/O129637.webp",
+     "cap": "קומקום נחושת עם עיטורי כסף, טיבט, המאה ה־19",
+     "page": "https://collections.vam.ac.uk/item/O129637/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קנקן תה למנזר",
+     "en": "Tea ewer, Ganden monastery",
+     "text": "קנקן גדול שהגישו ממנו תה לנזירים בהפסקות של טקסים. הוא כבד כשהוא מלא, ושתי הידיות עוזרות למזוג ביציבות.",
+     "quote": "This tea ewer was used to serve monks during intervals in religious ceremonies.",
+     "src": "V&A, Tea ewer, 456-1905, O74292",
+     "url": "https://collections.vam.ac.uk/item/O74292/",
+     "img": "tea/img/ut/O74292.webp",
+     "img_local": "tea/img/ut/O74292.webp",
+     "cap": "קנקן נחושת ופליז ממנזר גנדן, טיבט",
+     "page": "https://collections.vam.ac.uk/item/O74292/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "נרתיק מסע לקערת תה",
+     "en": "Case for a tea bowl, 16th–17th century",
+     "text": "נרתיק ברזל עם ציר ששמר על קערת תה יקרה בזמן נסיעה. עטפו את הקערה בבד או בצמר בתוך הנרתיק.",
+     "quote": "used to protect the highly prized jade or porcelain tea bowls of Tibetan noblemen when travelling",
+     "src": "V&A, Case, IM.160-1927, O24870",
+     "url": "https://collections.vam.ac.uk/item/O24870/",
+     "img": "tea/img/ut/O24870.webp",
+     "img_local": "tea/img/ut/O24870.webp",
+     "cap": "נרתיק ברזל עם עיטור זהב וכסף, כנראה דרגה, מזרח טיבט",
+     "page": "https://collections.vam.ac.uk/item/O24870/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום בצורת כובע נזיר",
+     "en": "Monks cap ewer, early 19th century",
+     "text": "קומקום גדול ששפתו בצורת כובע של נזיר. מגישים ממנו תה לשורות של נזירים בזמן טקסים.",
+     "quote": "used in Tibet today to serve tea to rows of seated monks during religious ceremonies",
+     "src": "V&A, Teapot, IM.8-1915, O120530",
+     "url": "https://collections.vam.ac.uk/item/O120530/",
+     "img": "tea/img/ut/O120530.webp",
+     "img_local": "tea/img/ut/O120530.webp",
+     "cap": "קומקום מפליז ונחושת, טיבט, תחילת המאה ה־19",
+     "page": "https://collections.vam.ac.uk/item/O120530/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "קנקן תה למנזר"
+    },
+    {
+     "he": "קומקום עץ של נוודים",
+     "en": "Wooden teapot, 18th or 19th century",
+     "text": "קומקום מעץ עם רצועות פליז. קומקומים כאלה היו נפוצים יותר אצל נוודים מאשר אצל משפחות חקלאים.",
+     "quote": "used in Tibet more by nomads than by sedentary farming families",
+     "src": "V&A, Teapot, IS.22&A-1965, O93962",
+     "url": "https://collections.vam.ac.uk/item/O93962/",
+     "img": "tea/img/ut/O93962.webp",
+     "img_local": "tea/img/ut/O93962.webp",
+     "cap": "קומקום עץ ופליז, טיבט, המאה ה־18 או ה־19",
+     "page": "https://collections.vam.ac.uk/item/O93962/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "קומקום הגשה"
+    },
+    {
+     "he": "קומקום פליז עם עיטורי כסף",
+     "en": "Teapot, 19th century",
+     "text": "קומקום מפליז מרוקע עם עיטורים מנחושת ומכסף. המכסה מחובר לגוף בשתי שרשראות.",
+     "quote": "Teapot of hammered brass, with applied openwork mounts of repoussé copper and silver parcel-gilt. The vessel has a globular body, with a short cylindrical neck, and dome-shaped cover attached to the body by two chains.",
+     "src": "V&A, Teapot (Teapot, 19th century), IM.154-1921",
+     "url": "https://collections.vam.ac.uk/item/O120700/",
+     "img": "tea/img/gal/vam_O120700.webp",
+     "img_local": "tea/img/gal/vam_O120700.webp",
+     "cap": "קומקום פליז עם עיטורי כסף, Tibet, 19th century",
+     "page": "https://collections.vam.ac.uk/item/O120700/",
+     "license": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
+     "artist": "לא ידוע",
+     "role": "example",
+     "gallery": "vam_O120700",
+     "of": "קומקום הגשה"
     }
    ],
    "lead_src": "V&A, Tea-making churn, O56609",
@@ -703,14 +1487,45 @@
      "page": "https://collections.smvk.se/carlotta-em/web/object/2111658",
      "license": "CC0",
      "artist": "לא ידוע",
-     "img_local": "tea/img/gal/2111658.webp"
+     "img_local": "tea/img/gal/2111658.webp",
+     "role": "example"
+    },
+    {
+     "he": "קומקום כפול",
+     "en": "Double teapot, 2002",
+     "text": "שני קומקומים זה על זה. בעליון תה מרוכז, בתחתון מים חמים שמדללים אותו.",
+     "quote": "The upper pot is used for the tea concentrate. The lower contains hot water for diluting the strong brew.",
+     "src": "Museum Europäischer Kulturen, Staatliche Museen zu Berlin, N (8 E) 109/2002, דרך Google Arts & Culture",
+     "url": "https://artsandculture.google.com/asset/teapot-set-and-tea-glasses-with-saucers-unknown/QAF_vdN_i2rqjQ",
+     "img": "tea/img/ut/mek_99677.webp",
+     "img_local": "tea/img/ut/mek_99677.webp",
+     "cap": "קומקום כפול מנירוסטה, ברלין או טורקיה, 2002",
+     "page": "https://smb.museum-digital.de/object/99677",
+     "license": "CC BY-NC-SA",
+     "artist": "צילום, Ute Franz-Scarciglia",
+     "role": "tool"
+    },
+    {
+     "he": "כוס תה ותחתית",
+     "en": "Tea glasses with saucers, 2002",
+     "text": "כוס זכוכית קטנה עם תחתית. מוזגים מעט תה מרוכז וממלאים במים חמים. לעתים קרובות מוסיפים סוכר.",
+     "quote": "after pouring a small amount of tea concentrate into the glasses they are topped up with hot water. Sugar is frequently added.",
+     "src": "Museum Europäischer Kulturen, Staatliche Museen zu Berlin, N (8 W) 108/2002, דרך Google Arts & Culture",
+     "url": "https://artsandculture.google.com/asset/teapot-set-and-tea-glasses-with-saucers-unknown/QAF_vdN_i2rqjQ",
+     "img": "tea/img/ut/mek_99662.webp",
+     "img_local": "tea/img/ut/mek_99662.webp",
+     "cap": "שתי כוסות תה עם תחתיות פלסטיק, ברלין או טורקיה, 2002",
+     "page": "https://smb.museum-digital.de/object/99662",
+     "license": "CC BY-NC-SA",
+     "artist": "לא ידוע",
+     "role": "tool"
     }
    ]
   },
   {
    "id": "morocco",
    "he": "מרוקו",
-   "lead": "לא נמצא מקור אמין שמתאר את מנהג שתיית התה במרוקו, ולכן אין כאן הסבר על התרבות. מוצגים רק כלים שרשומת המוזיאון שלהם מתארת את הכלי עצמו.",
+   "lead": "תה הוא המשקה של כל שכבות החברה במרוקו.",
    "items": [
     {
      "he": "קומקום מפס",
@@ -724,7 +1539,8 @@
      "page": "https://collections.vam.ac.uk/item/O157360/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
      "artist": "לא ידוע",
-     "note": "מנהג תה הנענע במרוקו עדיין לא נמצא במקור אמין, ולכן לא מתואר כאן."
+     "note": "מנהג תה הנענע במרוקו עדיין לא נמצא במקור אמין, ולכן לא מתואר כאן.",
+     "role": "example"
     },
     {
      "he": "קומקום Bildi של יונס דורה",
@@ -737,7 +1553,8 @@
      "cap": "קומקום Bildi, אב טיפוס מכסף ניקל, 2009",
      "page": "https://collections.vam.ac.uk/item/O1312133/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "Younes Duret"
+     "artist": "Younes Duret",
+     "role": "example"
     },
     {
      "he": "קומקום פליז חרוט",
@@ -751,7 +1568,8 @@
      "page": "https://collections.smvk.se/carlotta-em/web/object/1297826",
      "license": "CC0",
      "artist": "לא ידוע",
-     "img_local": "tea/img/gal/1297826.webp"
+     "img_local": "tea/img/gal/1297826.webp",
+     "role": "example"
     },
     {
      "he": "מגש תה מנחושת, פס",
@@ -765,7 +1583,8 @@
      "page": "https://collections.smvk.se/carlotta-em/web/object/1569868",
      "license": "CC0",
      "artist": "לא ידוע",
-     "img_local": "tea/img/gal/1569868.webp"
+     "img_local": "tea/img/gal/1569868.webp",
+     "role": "example"
     },
     {
      "he": "קומקום קרמיקה",
@@ -780,11 +1599,43 @@
      "license": "CC0",
      "artist": "לא ידוע",
      "note": "ברשומה אין תיאור כתוב, ולכן אין כאן ציטוט. סוג הכלי, החומר והמקור לקוחים משדות הרשומה.",
-     "img_local": "tea/img/gal/1620911.webp"
+     "img_local": "tea/img/gal/1620911.webp",
+     "role": "example"
+    },
+    {
+     "he": "מגש תה (סינייה)",
+     "en": "Tea tray, Tangier, 1906",
+     "text": "על המגש עומדים הכוסות והקומקום. הוא הכלי שנותן לטקס את היציבות שלו, וגם סמל של כוח.",
+     "quote": "Le plateau, sur lequel reposent verres et théière, est l'ustensile qui donne la stabilité au cérémoniel.",
+     "src": "Baptiste Buob, \"Le plateau à thé à l'épreuve du creuset marocain\", Horizons Maghrébins 55, 2006, עמ׳ 103. התמונה, Etnografiska museet (Stockholm), דרך Europeana, 1907.41.0302",
+     "url": "https://www.persee.fr/doc/horma_0984-2616_2006_num_55_1_2381",
+     "img": "tea/img/ut/smvk_1302411.webp",
+     "img_local": "tea/img/ut/smvk_1302411.webp",
+     "cap": "מגש תה מפליז, טנג׳יר, 1906",
+     "page": "https://collections.smvk.se/carlotta-em/web/object/1302411",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "tool"
+    },
+    {
+     "he": "קומקום תה",
+     "en": "Silver-plated teapot, 20th century",
+     "text": "כשמגיעים חברים או קרובים, לרוב אב המשפחה מגיש את התה. רק הוא מוביל את הטקס, או בוחר מי יקבל את הכבוד לאחוז בידית הקומקום.",
+     "quote": "la personne qui aura l'honneur de saisir la poignée de la théière",
+     "src": "Baptiste Buob, \"Le plateau à thé à l'épreuve du creuset marocain\", Horizons Maghrébins 55, 2006, עמ׳ 103. התמונה, Muzeul Național de Istorie a României, דרך Europeana, S.4177",
+     "url": "https://www.persee.fr/doc/horma_0984-2616_2006_num_55_1_2381",
+     "img": "tea/img/ut/mnir_s4177.webp",
+     "img_local": "tea/img/ut/mnir_s4177.webp",
+     "cap": "קומקום מצופה כסף מסדנה מרוקאית, המאה ה־20. מתנה של המלך חסן השני",
+     "page": "https://culturalia.ro/entities/ba848e5e-dc64-4dc0-9bdc-339051a0e593/view",
+     "license": "CC BY-SA 4.0",
+     "artist": "סדנה מרוקאית",
+     "role": "tool"
     }
    ],
-   "lead_src": "",
-   "lead_url": ""
+   "lead_src": "Baptiste Buob, \"Le plateau à thé à l'épreuve du creuset marocain\", Horizons Maghrébins 55, 2006, עמ׳ 103",
+   "lead_url": "https://www.persee.fr/doc/horma_0984-2616_2006_num_55_1_2381",
+   "lead_quote": "Au Maroc, le thé est la boisson de l'ensemble des classes sociales."
   },
   {
    "id": "southamerica",
@@ -805,7 +1656,8 @@
      "cap": "דלעת מאטה עם עיטורי כסף, פרגוואי או ארגנטינה, 1770 עד 1800",
      "page": "https://collections.vam.ac.uk/item/O324084/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "tool"
     },
     {
      "he": "בומבייה",
@@ -818,7 +1670,8 @@
      "cap": "שתי בומבייות מכסף, אולי ארגנטינה או אורוגוואי, המאה ה־19",
      "page": "https://collections.vam.ac.uk/item/O378645/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "tool"
     },
     {
      "he": "כוס מאטה מכסף",
@@ -831,7 +1684,9 @@
      "cap": "כוס מאטה מכסף בצורת דלעת, בואנוס איירס, 1780 עד 1810",
      "page": "https://collections.vam.ac.uk/item/O322505/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "דלעת מאטה"
     },
     {
      "he": "כלי מאטה בצורת יונה",
@@ -844,14 +1699,65 @@
      "cap": "כלי מאטה מכסף בצורת יונה, צ׳ילה או ארגנטינה, 1850 עד 1950",
      "page": "https://collections.vam.ac.uk/item/O322535/",
      "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
-     "artist": "לא ידוע"
+     "artist": "לא ידוע",
+     "role": "example"
+    },
+    {
+     "he": "כלי מאטה ובומבייה מפטגוניה",
+     "en": "Mate pot and bombilla, 1850–1900",
+     "text": "כלי מאטה מכסף על מעמד, עם ידיות בצורת אריות. הוא נשמר יחד עם הבומבייה שלו.",
+     "quote": "Mate pot and bombilla, silver, unmarked, Chile (region of Patagonia), 1850-1900",
+     "src": "V&A, Mate pot, M.2-1942, O324083",
+     "url": "https://collections.vam.ac.uk/item/O324083/",
+     "img": "tea/img/ut/O324083.webp",
+     "img_local": "tea/img/ut/O324083.webp",
+     "cap": "כלי מאטה מכסף, צ׳ילה, אזור פטגוניה, 1850–1900. הבומבייה לא נראית בתמונה",
+     "page": "https://collections.vam.ac.uk/item/O324083/",
+     "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "דלעת מאטה"
+    },
+    {
+     "he": "דלעת מאטה מפרגוואי",
+     "en": "Mate gourd with silver bombilla, Paraguay",
+     "text": "דלעת מאטה חרוטה עם בומבייה מכסף. היא הוצגה בתערוכה האתנוגרפית בשטוקהולם ב־1878 וב־1879.",
+     "quote": "Matékalebass, jämte sugrör \"Bombilla\" av silver.",
+     "src": "Etnografiska museet (Stockholm), דרך Europeana, 1906.21.0031",
+     "url": "https://collections.smvk.se/carlotta-em/web/object/1068209",
+     "img": "tea/img/ut/smvk_1068209.webp",
+     "img_local": "tea/img/ut/smvk_1068209.webp",
+     "cap": "דלעת מאטה ובומבייה, פרגוואי",
+     "page": "https://collections.smvk.se/carlotta-em/web/object/1068209",
+     "license": "CC0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "דלעת מאטה"
+    },
+    {
+     "he": "ערכת מאטה, מתנה של חואן פרון",
+     "en": "Mate set, Argentina, 20th century",
+     "text": "כלי מאטה על שלוש רגליים עם בומבייה. ניקולאה צ׳אושסקו קיבל את הערכה מחואן פרון ב־1973.",
+     "quote": "Face parte dintr-un set pentru preparat și băut yerba mate",
+     "src": "Muzeul Național de Istorie a României, דרך Europeana, S.5216/a",
+     "url": "https://culturalia.ro/entities/af0df54b-36ee-4815-bd60-60c6f8ff334b/view",
+     "img": "tea/img/ut/mnir_s5216.webp",
+     "img_local": "tea/img/ut/mnir_s5216.webp",
+     "cap": "כלי מאטה ובומבייה, ארגנטינה, המאה ה־20",
+     "page": "https://culturalia.ro/entities/af0df54b-36ee-4815-bd60-60c6f8ff334b/view",
+     "license": "CC BY-SA 4.0",
+     "artist": "לא ידוע",
+     "role": "example",
+     "of": "דלעת מאטה"
     }
    ]
   }
  ],
  "not_found": [
-  "כוסות תה בצורת אגס מטורקיה: אונסק״ו מתאר אותן, אבל עדיין לא נמצא פריט כזה באוסף מוזיאון עם תמונה פתוחה.",
-  "תה הנענע במרוקו: לא נמצא עדיין מקור אמין שמתאר את המנהג. פטיש סוכר ממרוקו (metarka) נמצא באוסף בשטוקהולם, אבל הרשומה לא מזכירה תה, ולכן הוא לא נכנס."
+  "טורקיה, עדיין חסרים שני כלים ושלוש דוגמאות. מגש ותחתיות קיימים באוסף Museon בהאג, אבל התמונות שלהם שמורות בזכויות.",
+  "תה הנענע במרוקו: לא נמצא עדיין מקור אמין שמתאר את המנהג. פטיש סוכר ממרוקו (metarka) נמצא באוסף בשטוקהולם, אבל הרשומה לא מזכירה תה, ולכן הוא לא נכנס.",
+  "סין, לא נמצאו עדיין הסבר לקנקן ההגשה (gongdaobei) ותמונה מוזיאלית מתאימה של מגש גונגפו.",
+  "מאטה, עדיין חסרים שני כלים. במוזיאון אמריקה במדריד יש הסבר למגש הגשה ולקומקום, אבל התמונות שלהם שמורות בזכויות."
  ],
  "gallery": [
   {
@@ -3504,7 +4410,7 @@
    "src": "V&A, The Garrick Service (Saucer, 1764), Louis-Jean Thévenet, C.72-2011",
    "url": "https://collections.vam.ac.uk/item/O1240438/",
    "lic": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
-   "img": "tea/img/gal/vam_O1240438.webp",
+   "img": "tea/img/gal/vam_O1240438_box.webp",
    "F": {
     "reg": [
      "france"
@@ -3526,7 +4432,7 @@
      "red"
     ]
    },
-   "img_local": "tea/img/gal/vam_O1240438.webp"
+   "img_local": "tea/img/gal/vam_O1240438_box.webp"
   },
   {
    "id": "vam_O1240436",
@@ -3768,42 +4674,6 @@
     ]
    },
    "img_local": "tea/img/gal/vam_O120700.webp"
-  },
-  {
-   "id": "vam_O129644",
-   "he": "קומקום, כסף",
-   "title": "Teapot",
-   "place": "Ladakh",
-   "date": "19th century",
-   "material": "repousse copper and silver",
-   "quote": "A copper and silver teapot of round form with a handle in the shape of a dragon. The circular foot is decorated with openwork bands of lotus scrolls within which are lozenge shaped cartouches containing kinnaras, dragons, peacocks and deer.",
-   "src": "V&A, Teapot (Teapot, 19th century), 567-1905",
-   "url": "https://collections.vam.ac.uk/item/O129644/",
-   "lic": "© Victoria and Albert Museum, London, לשימוש לא מסחרי עם קרדיט",
-   "img": "tea/img/gal/vam_O129644.webp",
-   "F": {
-    "reg": [
-     "tibet"
-    ],
-    "type": [
-     "teapot"
-    ],
-    "mat": [
-     "silver",
-     "copper"
-    ],
-    "tech": [
-     "chased"
-    ],
-    "motif": [
-     "lotus",
-     "dragon",
-     "scroll",
-     "animal"
-    ],
-    "col": []
-   },
-   "img_local": "tea/img/gal/vam_O129644.webp"
   },
   {
    "id": "vam_O120697",

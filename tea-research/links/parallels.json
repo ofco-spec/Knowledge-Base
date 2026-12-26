@@ -620,8 +620,9 @@
      "quotes": [],
      "imgs": [
       {
-       "img": "design/img/e_line.webp",
-       "cap": "קו, מיסודות העיצוב באתר"
+       "img": "design/img/e_line_castle.webp",
+       "cap": "קו, מיסודות העיצוב באתר",
+       "img_local": "design/img/e_line_castle.webp"
       },
       {
        "img": "design/img/pr_repetition.webp",
@@ -714,8 +715,9 @@
        "cap": "צורה ונפח, מיסודות העיצוב באתר"
       },
       {
-       "img": "design/img/e_texture.webp",
-       "cap": "מרקם, מיסודות העיצוב באתר"
+       "img": "design/img/e_texture_basket.webp",
+       "cap": "מרקם, מיסודות העיצוב באתר",
+       "img_local": "design/img/e_texture_basket.webp"
       }
      ]
     },

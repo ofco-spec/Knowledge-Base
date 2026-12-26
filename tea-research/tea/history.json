@@ -203,11 +203,12 @@
    "s": "https://www.britannica.com/topic/tea-beverage",
    "go": "#history/rituals",
    "im": {
-    "img": "design/img/vis/O214147.webp",
-    "cap": "\"מאיפה מגיע התה שלנו\", כרזת מפה של מקדונלד גיל, 1937, V&A",
-    "url": "https://collections.vam.ac.uk/item/O214147/",
-    "lic": "Macdonald Gill · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
-    "b": "related"
+    "img": "tea/img/h_assam1850.webp",
+    "cap": "תשע סצנות של גידול ועיבוד תה באסאם, תחריט, בערך 1850, Wellcome Collection",
+    "url": "https://wellcomecollection.org/works/mv3s3bt6",
+    "lic": "Joseph Lionel Williams; Brown, Thomas (Engraver) · Public Domain Mark",
+    "b": "related",
+    "img_local": "tea/img/h_assam1850.webp"
    }
   },
   {
@@ -268,11 +269,12 @@
    "q": "Experiments with tea as a plantation crop in the 1880s were immediately successful, and tea spread along the upper and lower slopes of the hill country.",
    "s": "https://www.britannica.com/place/Sri-Lanka/British-Ceylon-1796-1900",
    "im": {
-    "img": "design/img/vis/O214147.webp",
-    "cap": "\"מאיפה מגיע התה שלנו\", כרזת מפה של מקדונלד גיל, 1937, V&A",
-    "url": "https://collections.vam.ac.uk/item/O214147/",
-    "lic": "Macdonald Gill · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
-    "b": "related"
+    "img": "tea/img/h_ceylon1891.webp",
+    "cap": "מטע תה בציילון, צילום מאלבום מ־1891, V&A",
+    "url": "https://collections.vam.ac.uk/item/O1050385/",
+    "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related",
+    "img_local": "tea/img/h_ceylon1891.webp"
    }
   },
   {
@@ -284,11 +286,12 @@
    "q": "From Europe, the crop spread to Africa at the end of the Nineteenth century, though certain anonymous records indicate an earlier date of introduction.",
    "s": "https://doi.org/10.3389/fnut.2021.706770",
    "im": {
-    "img": "design/img/vis/O15612.webp",
-    "cap": "השקיית שיחי תה, ציור סיני, בערך 1795, V&A",
-    "url": "https://collections.vam.ac.uk/item/O15612/",
-    "lic": "לא ידוע · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
-    "b": "general"
+    "img": "tea/img/h_malawi2005.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] מטע תה במלאווי, 2005",
+    "url": "https://commons.wikimedia.org/wiki/File:Malawi_Tea_Estate.jpg",
+    "lic": "Steve Evans from Bangalore, India · CC BY 2.0",
+    "b": "general",
+    "img_local": "tea/img/h_malawi2005.webp"
    }
   },
   {

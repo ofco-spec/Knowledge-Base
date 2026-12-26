@@ -552,11 +552,12 @@
       "src": "Britannica Editors, \"reggae\", Encyclopaedia Britannica, עודכן 27.11.2026",
       "url": "https://www.britannica.com/art/reggae",
       "ev": {
-       "img": "music/img/ev_reg_tosh.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] פיטר טוש, 1978",
-       "page": "https://commons.wikimedia.org/wiki/File:PeterToshWithRobbieShakespeare1978.jpg",
-       "license": "CC BY 3.0",
-       "artist": "TimDuncan"
+       "img": "music/img/ev_reg_spear2023.webp",
+       "cap": "[לא אומת, מ־Wikimedia Commons] Burning Spear בהופעה ב־Reggae Geel, 2023",
+       "page": "https://commons.wikimedia.org/wiki/File:Burning_Spear_live_op_Reggae_Geel_in_2023.jpg",
+       "license": "CC0",
+       "artist": "Peter Verwimp",
+       "img_local": "music/img/ev_reg_spear2023.webp"
       }
      }
     ]
@@ -1148,11 +1149,12 @@
       "src": "Britannica, \"the Beatles\", Encyclopaedia Britannica, עודכן 27.11.2026",
       "url": "https://www.britannica.com/topic/the-Beatles",
       "ev": {
-       "img": "music/img/ev_a_maharishi.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] בקתות המדיטציה באשרם של מהרישי מהש יוגי ברישיקש, הודו (צילום עכשווי)",
-       "page": "https://commons.wikimedia.org/wiki/File:Meditation_chambers_at_the_old_Maharishi_Mahesh_Yogi_Ashram,_now_in_ruins,_Muni_Ki_Reti_DSCN9891.jpg",
-       "license": "CC BY-SA 4.0",
-       "artist": "Sumita Roy Dutta"
+       "img": "music/img/ev_beatles_maharishi1967.webp",
+       "cap": "[לא אומת, מ־Wikimedia Commons] מהרישי מהש יוגי במסיבת עיתונאים בסכיפהול, 1 בספטמבר 1967, Anefo",
+       "page": "https://commons.wikimedia.org/wiki/File:Aankomst_Maharish_Makesh_Yogi_op_Schiphol._M._M._Yogi_vergezeld_van_Dramayari_Do,_Bestanddeelnr_920-6591_(cropped2).jpg",
+       "license": "CC0",
+       "artist": "Ben Merk / Anefo",
+       "img_local": "music/img/ev_beatles_maharishi1967.webp"
       }
      }
     ]
@@ -1452,11 +1454,12 @@
       "url": "https://www.metmuseum.org/art/collection/search/159557",
       "type": "museum",
       "ev": {
-       "img": "music/img/ev_disco_sequin.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] שמלת נצנצים מאמצע שנות ה־70",
-       "page": "https://commons.wikimedia.org/wiki/File:First_Lady_Betty_Ford%27s_chiffon_gown_with_silver_sequins.jpg",
-       "license": "Public domain",
-       "artist": "Luis Estévez"
+       "img": "music/img/ev_disco_muir1979.webp",
+       "cap": "תלבושת ערב בסגנון דיסקו של ז׳אן מיור, טוניקה וטייץ נצנצים, 1979, V&A",
+       "page": "https://collections.vam.ac.uk/item/O84191/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "Jean Muir",
+       "img_local": "music/img/ev_disco_muir1979.webp"
       }
      }
     ]
@@ -1518,11 +1521,13 @@
    }
   },
   "raw": "רקע היסטורי\nצמח במועדוני ניו יורק בתחילת שנות ה־ (70 בעיקר קהילות שחורות, לטיניות\nולהט״ביות). הגיע לשיא באמצע – סוף שנות ה־ Saturday Night Fever,(70\n(.Studio 54\nמה הוביל לצמיחה:\nמשבר כלכלי בשנות ה־ (.70 נפט, אינפלציה) אנשים חיפשו בריחה ושמחה\nקהילות שחורות, לטיניות ולהט״ביות בניו יורק יצרו מרחבים משלהן אחרי שנים של\nהדרה.\nטכנולוגיה: סינתיסייזרים, מכונות תופים, מערכות סאונד חזקות במועדונים..Studio 54 ומועדונים דומים הפכו את הדיסקו לתופעה חברתית גלויה\nאידיאולוגיה\nשחרור, הנאה, ריקוד כמרחב חופשי\nקהילה ושייכות (במיוחד למי שהיה בשוליים)\nאסקפיזם חיובי מול המציאות הכלכלית והפוליטית של שנות ה־ 70\nסמלים\nכדור דיסקו)disco ball(רחבת ריקודים מוארת\nפלטות זהב, כסף, נצנצים\nפוזות ריקוד ספציפיות\nצבעים ושפה חזותית\nזהב, כסף, שחור, נצנצים, אורות צבעוניים. טיפוגרפיה מודרנית\nונועזת. עטיפות אלבומים מבריקות.\nאופנה\nחליפות לבנות, חולצות פתוחות, נעלי פלטפורמה, בגדי נצנצים,\nשיער מעוצב. מראה ” מלוטש “ וזוהר, מכנסי פדלפון.\nאמנים מייצגים\nDonna Summer, Bee Gees, Chic, Gloria Gaynor, Giorgio.Moroder\nגבולות\nמי שנכנס למועדון, רקד והזדהה עם האסתטיקה – היה חלק.\nהסצנה הייתה פתוחה יחסית מבחינה חברתית.",
-  "img": "music/img/m_disco.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Mirrored_Disco_Ball_with_Light_and_Motor.jpg",
-  "img_license": "CC0",
-  "img_artist": "Catboy69",
-  "img_alt": "Mirrored Disco Ball with Light and Motor"
+  "img": "design/img/vis/O165079.webp",
+  "img_page": "https://collections.vam.ac.uk/item/O165079/",
+  "img_license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+  "img_artist": "Chris Steele-Perkins",
+  "img_alt": "ילדים רוקדים בדיסקו צפוף",
+  "img_local": "design/img/vis/O165079.webp",
+  "img_cap": "דיסקו קהילתי במערב בלפסט, 1978, V&A"
  },
  {
   "id": "jazz",
@@ -1558,11 +1563,11 @@
       "src": "Spence S.A. (1998). Thelonious Monk: His Life and Music. BMJ 317:1162. ביקורת ספר, לא מחקר על ג׳אז",
       "url": "https://doi.org/10.1136/bmj.317.7166.1162a",
       "ev": {
-       "img": "music/img/ev_jazz_mintons.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] Minton's Playhouse בהארלם, בצילום עכשווי",
-       "page": "https://commons.wikimedia.org/wiki/File:Minton%27s_Playhouse.jpg",
-       "license": "CC BY-SA 2.0",
-       "artist": "MR.119th. STREET from HARLEM, NEW YORK, UNITED STATES"
+       "img": "music/img/ev_jazz_monk.webp",
+       "cap": "[לא אומת, מ־Wikimedia Commons] תלוניוס מונק ב־Minton's Playhouse, 1947",
+       "page": "https://commons.wikimedia.org/wiki/File:Thelonious_Monk,_Minton%27s_Playhouse,_New_York,_N.Y.,_ca._Sept._1947_(William_P._Gottlieb_06191).jpg",
+       "license": "Public domain",
+       "artist": "William P. Gottlieb / Adam Cuerden"
       }
      }
     ],
@@ -2179,11 +2184,11 @@
       "src": "ter Bogt T. & Hale W.W. et al. Goth Music and Depressive Symptoms among Adolescents: A Longitudinal Study. Journal of Youth and Adolescence. גישה פתוחה (PMC)",
       "url": "https://doi.org/10.1007/s10964-020-01294-y",
       "ev": {
-       "img": "music/img/ev_goth_look.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
-       "page": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-       "license": "CC BY-SA 2.0",
-       "artist": "Alan Johnson from UK"
+       "img": "design/img/vis/O153358.webp",
+       "cap": "כרזת הופעה של Siouxsie and the Banshees, 1981, V&A",
+       "page": "https://collections.vam.ac.uk/item/O153358/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין"
       }
      }
     ]
@@ -2203,11 +2208,12 @@
       "url": "https://www.museumofyouthculture.com/goth/",
       "type": "museum",
       "ev": {
-       "img": "music/img/ev_goth_look.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
-       "page": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-       "license": "CC BY-SA 2.0",
-       "artist": "Alan Johnson from UK"
+       "img": "design/img/vis/O301440.webp",
+       "cap": "חולצה עם פיטר מרפי מלהקת Bauhaus, תחילת שנות ה־80, V&A",
+       "page": "https://collections.vam.ac.uk/item/O301440/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין",
+       "img_local": "design/img/vis/O301440.webp"
       }
      }
     ]
@@ -2226,11 +2232,11 @@
       "src": "ter Bogt T. & Hale W.W. et al. Goth Music and Depressive Symptoms among Adolescents: A Longitudinal Study. Journal of Youth and Adolescence. גישה פתוחה (PMC)",
       "url": "https://doi.org/10.1007/s10964-020-01294-y",
       "ev": {
-       "img": "music/img/ev_goth_look.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
-       "page": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-       "license": "CC BY-SA 2.0",
-       "artist": "Alan Johnson from UK"
+       "img": "design/img/vis/O301486.webp",
+       "cap": "חולצה של להקת Bauhaus, תחילת שנות ה־80, V&A",
+       "page": "https://collections.vam.ac.uk/item/O301486/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין"
       }
      }
     ]
@@ -2265,11 +2271,12 @@
       "url": "https://www.museumofyouthculture.com/goth/",
       "type": "museum",
       "ev": {
-       "img": "music/img/ev_goth_look.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
-       "page": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-       "license": "CC BY-SA 2.0",
-       "artist": "Alan Johnson from UK"
+       "img": "design/img/vis/O301440.webp",
+       "cap": "חולצה עם פיטר מרפי מלהקת Bauhaus, תחילת שנות ה־80, V&A",
+       "page": "https://collections.vam.ac.uk/item/O301440/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין",
+       "img_local": "design/img/vis/O301440.webp"
       }
      }
     ]
@@ -2328,11 +2335,11 @@
       "src": "Pereira Soares M. (2025). Revisiting the subcultural/post-subcultural debate: Assessing the relevance of Hodkinson's subcultural substance in contemporary Goth culture. Journal of Youth Studies / SAGE. גישה פתוחה, CC BY 4.0",
       "url": "https://doi.org/10.1177/13678779251330915",
       "ev": {
-       "img": "music/img/ev_goth_look.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
-       "page": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-       "license": "CC BY-SA 2.0",
-       "artist": "Alan Johnson from UK"
+       "img": "design/img/vis/O153358.webp",
+       "cap": "כרזת הופעה של Siouxsie and the Banshees, 1981, V&A",
+       "page": "https://collections.vam.ac.uk/item/O153358/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין"
       }
      },
      {
@@ -2704,11 +2711,12 @@
    }
   },
   "raw": "רקע היסטורי\nאמצע שנות ה־., 70 ברונקס, ניו יורק DJ Kool Herc, Afrika\nBambaataa ו־.Grandmaster Flash היו החלוצים\nמה הוביל לצמיחה\nהזנחה עירונית קיצונית בברונקס בשנות ה־ (70 בניינים נטושים, עוני,\nאלימות).\nקהילות אפרו־אמריקאיות ולטיניות שחיפשו דרך ביטוי זולה ונגישה.\nמסיבות רחוב עם -DJ ים שהאריכו קטעי תופים).breaks(תרבות הגרפיטי כסימון טריטוריה וזהות.\nאידיאולוגיה\nביטוי עצמי, גאווה קהילתית, תחרות, עדות על חיי הרחוב.\nסמלים ואיקונוגרפיה\nגרפיטי, boombox, שרשראות זהב, נעלי,.Adidas כובעים\nצבעים\nצבעוני (אדום, כחול, צהוב) לצד שחור־לבן.\nאופנה\nטרנינגים, כובעים, נעלי ספורט), Adidas(שרשראות זהב, בגדים\nרחבים.\nאמנים מייצגים\nGrandmaster Flash, Afrika Bambaataa, Run-DMC, Public.Enemy\nגבולות השתייכות\nמי שמשתתף בארבעת האלמנטים, DJ, MC(ברייקדאנס, גרפיטי) או\nמזדהה עם התרבות – שייך.",
-  "img": "music/img/m_hiphop.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_(cropped).jpg",
-  "img_license": "CC BY 2.0",
-  "img_artist": "Victor Frankowski / Southbank Centre",
-  "img_alt": "Grandmaster Flash - James Lavelle's Meltdown Festival 2014 (cropped)"
+  "img": "design/img/vis/O1726505.webp",
+  "img_page": "https://collections.vam.ac.uk/item/O1726505/",
+  "img_license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+  "img_artist": "Roosevelt Dmite Simmons",
+  "img_alt": "פלאש ליד פטיפונים",
+  "img_cap": "גרנדמאסטר פלאש בעמדת הדי־ג׳יי במועדון Disco Fever בניו יורק, 1980 עד 1982, V&A"
  },
  {
   "id": "pop",
@@ -2729,11 +2737,12 @@
       "src": "Krumhansl C.L. & Zupnick J.A. et al. (2017). Listening Niches across a Century of Popular Music. Frontiers in Psychology. גישה פתוחה",
       "url": "https://doi.org/10.3389/fpsyg.2017.00431",
       "ev": {
-       "img": "music/img/ev_pop_tv.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
-       "page": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-       "license": "Public domain",
-       "artist": "Viacom International Inc."
+       "img": "music/img/ev_pop_mtv_award1984.webp",
+       "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
+       "page": "https://collections.vam.ac.uk/item/O1781492/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין",
+       "img_local": "music/img/ev_pop_mtv_award1984.webp"
       }
      }
     ],
@@ -2753,11 +2762,12 @@
       "src": "Kızıltan Y. et al. (2026). Gendered affective representations in AI-assisted music videos: a qualitative multimethod study. Frontiers in Psychology. גישה פתוחה",
       "url": "https://doi.org/10.3389/fpsyg.2026.1979653",
       "ev": {
-       "img": "music/img/ev_pop_tv.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
-       "page": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-       "license": "Public domain",
-       "artist": "Viacom International Inc."
+       "img": "music/img/ev_pop_mtv_award1984.webp",
+       "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
+       "page": "https://collections.vam.ac.uk/item/O1781492/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין",
+       "img_local": "music/img/ev_pop_mtv_award1984.webp"
       }
      },
      {
@@ -2799,11 +2809,12 @@
       "src": "Kızıltan Y. et al. (2026). Gendered affective representations in AI-assisted music videos: a qualitative multimethod study. Frontiers in Psychology. גישה פתוחה",
       "url": "https://doi.org/10.3389/fpsyg.2026.1979653",
       "ev": {
-       "img": "music/img/ev_pop_tv.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
-       "page": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-       "license": "Public domain",
-       "artist": "Viacom International Inc."
+       "img": "music/img/ev_pop_mtv_award1984.webp",
+       "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
+       "page": "https://collections.vam.ac.uk/item/O1781492/",
+       "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+       "artist": "היוצר לא צוין",
+       "img_local": "music/img/ev_pop_mtv_award1984.webp"
       }
      }
     ]
@@ -2856,11 +2867,12 @@
    }
   },
   "raw": "רקע היסטורי\nהמונח ” פופ “ התגבש בשנות ה־ 60–50 כניגוד לרוק ה ” רציני “ יותר.\nהפך לדומיננטי עם הביטלס, ואחר כך עם MTV וכוכבי שנות\nה־.90–80\nמה הוביל לצמיחה\nהתפתחות הרדיו והתקליט בשנות ה־.50\nטלוויזיה (במיוחד American Bandstand ואחר כך MTV ב־).1981\nתעשיית מוזיקה מסחרית שחיפשה שירים קליטים להמונים.\nנוער עם כוח קנייה אחרי מלחמת העולם השנייה.\nאידיאולוגיה\nאין אידיאולוגיה אחידה. הדגש הוא על נגישות, שמחה, רומנטיקה\nוקליטות. לעיתים מלווה במסרים חברתיים קלים.\nסמלים ואיקונוגרפיה\nכוכבים, לבבות, צבעים בהירים, וידאו קליפים מלוטשים, לוגו של\nכוכבים.\nצבעים\nבהירים, נוצצים, ורוד, תכלת, זהב – משתנה לפי תקופה.\nאופנה\nטרנדית ומסחרית. משתנה מהר (מ־ Mod בשנות ה־ 60 ועד סטיילים\nשל כוכבי פופ עכשוויים).\nאמנים מייצגים\n(The Beatles תקופה מוקדמת Madonna, Michael Jackson,,).Britney Spears, Taylor Swift\nגבולות השתייכות\nרחבים מאוד. כמעט כל אחד יכול לאהוב פופ. אין קוד חזותי או\nאידיאולוגי מחייב.",
-  "img": "music/img/m_pop.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_and_Nancy_Reagan_with_Michael_Jackson_(cropped)_(2).jpg",
-  "img_license": "Public domain",
-  "img_artist": "Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989 Collecti",
-  "img_alt": "President Ronald Reagan and Nancy Reagan with Michael Jackson (cropped) (2)"
+  "img": "design/img/vis/O76159.webp",
+  "img_page": "https://collections.vam.ac.uk/item/O76159/",
+  "img_license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+  "img_artist": "Herb Ritts",
+  "img_alt": "פרופיל של מדונה על רקע כחול",
+  "img_cap": "כרזה לאלבום True Blue של מדונה, 1986, V&A"
  },
  {
   "id": "rock",
@@ -3295,11 +3307,12 @@
       "src": "Pruitt C. (2019). “Boys ‘Round Here”: Masculine Life-Course Narratives in Contemporary Country Music. Social Sciences 8(6):176. גישה פתוחה",
       "url": "https://doi.org/10.3390/socsci8060176",
       "ev": {
-       "img": "music/img/ev_country_truck.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] טנדר בדרך כפרית",
-       "page": "https://commons.wikimedia.org/wiki/File:Two_women_in_the_back_of_a_pickup_truck_on_a_rural_road.jpg",
-       "license": "CC BY 4.0",
-       "artist": "Mattsjc"
+       "img": "music/img/ev_country_opry1947.webp",
+       "cap": "[לא אומת, מ־Wikimedia Commons] אמני Grand Ole Opry באולם קרנגי, ספטמבר 1947",
+       "page": "https://commons.wikimedia.org/wiki/File:Grand_Ole_Opry_performers_at_Carnegie_Hall.jpg",
+       "license": "Public domain",
+       "artist": "William P. Gottlieb",
+       "img_local": "music/img/ev_country_opry1947.webp"
       }
      },
      {
@@ -3411,11 +3424,12 @@
       "url": "https://countrymusichalloffame.org/exhibit/suiting-the-sound/nudie-cohn-the-original-rhinestone-cowboy/",
       "type": "museum",
       "ev": {
-       "img": "music/img/ev_country_nudie.webp",
-       "cap": "[לא אומת, מ־Wikimedia Commons] חליפת ריינסטון בגראנד אול אופרי",
-       "page": "https://commons.wikimedia.org/wiki/File:Little_Jimmy_Dickens_in_a_Rhinestone_Outfit.jpg",
-       "license": "CC BY 2.0",
-       "artist": "Cliff from Arlington, Virginia, USA"
+       "img": "music/img/ev_country_hank1948.webp",
+       "cap": "[לא אומת, מ־Wikimedia Commons] האנק ויליאמס, תמונת יחסי ציבור של תחנת WSM, 1948",
+       "page": "https://commons.wikimedia.org/wiki/File:Hank_Williams_Promotional_Photo.jpg",
+       "license": "Public domain",
+       "artist": "WSM radio",
+       "img_local": "music/img/ev_country_hank1948.webp"
       }
      },
      {
@@ -3570,12 +3584,14 @@
   },
   "raw": "",
   "added": "מקור חיצוני",
-  "img": "music/img/n_mods.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Bristol_Mod_Scooter_Club_1.jpg",
-  "img_license": "CC BY-SA 2.0",
-  "img_artist": "Tony Harrison",
-  "img_alt": "Bristol Mod Scooter Club 1",
-  "img_cap": "מועדון קטנועי מודס בבריסטול, 2008 (תחייה מאוחרת)"
+  "img": "design/img/vis/O98699.webp",
+  "img_page": "https://collections.vam.ac.uk/item/O98699/",
+  "img_license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+  "img_artist": "Leisurlux",
+  "img_alt": "חולצה סרוגה בצבע קרם עם פסים דקים כהים וצווארון, על בובת תצוגה",
+  "img_cap": "חולצה סרוגה מתלבושת של מוד, בערך 1965, V&A",
+  "img_local": "design/img/vis/O98699.webp",
+  "img_src": "V&A"
  },
  {
   "id": "northern_soul",
@@ -3737,12 +3753,14 @@
   },
   "raw": "",
   "added": "מקור חיצוני",
-  "img": "music/img/n_newrom.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Spandau_Ballet_first_performed_here_5_December_1979_at_the_Blitz_Club.jpg",
-  "img_license": "CC BY-SA 4.0",
-  "img_artist": "Spudgun67",
-  "img_alt": "Spandau Ballet first performed here 5 December 1979 at the Blitz Club",
-  "img_cap": "שלט במקום מועדון הבליץ: Spandau Ballet הופיעו כאן לראשונה ב־1979"
+  "img": "design/img/vis/eu/myc_nr_bastille_bristol.webp",
+  "img_page": "https://www.museumofyouthculture.com/new-romantics/",
+  "img_license": "כל הזכויות שמורות, אין רישיון פתוח בדף",
+  "img_artist": "היוצר לא צוין",
+  "img_alt": "שלושה צעירים, איפור כבד",
+  "img_cap": "ניו רומנטי בשם ג׳ורג׳ עם שתי נשים, מועדון Bastille, בריסטול, 1985. מוזיאון תרבות הנוער",
+  "img_local": "design/img/vis/eu/myc_nr_bastille_bristol.webp",
+  "img_src": "Museum of Youth Culture"
  },
  {
   "id": "rave",
@@ -3809,12 +3827,14 @@
   },
   "raw": "",
   "added": "מקור חיצוני",
-  "img": "music/img/n_rave.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Smiley00.jpg",
-  "img_license": "CC BY-SA 3.0",
-  "img_artist": "Nebelnoise",
-  "img_alt": "Smiley00",
-  "img_cap": "הסמיילי, סמל שמזוהה עם אסיד האוס"
+  "img": "design/img/vis/eu/myc_house_hacienda_floor.webp",
+  "img_page": "https://www.museumofyouthculture.com/acid-house/",
+  "img_license": "כל הזכויות שמורות, אין רישיון פתוח בדף",
+  "img_artist": "Peter Walsh",
+  "img_alt": "קהל רוקד באור ורוד",
+  "img_cap": "רחבת הריקודים של ההסיינדה, מנצ׳סטר, שנות ה־80. מוזיאון תרבות הנוער",
+  "img_local": "design/img/vis/eu/myc_house_hacienda_floor.webp",
+  "img_src": "Museum of Youth Culture"
  },
  {
   "id": "kpop",
@@ -4279,12 +4299,12 @@
     "from": "מקור חיצוני (לא מהמחקר שלך)"
    }
   },
-  "img": "music/img/n_ambient.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Brian_Eno_Profile_Long_Now_Foundation_2006.jpg",
-  "img_license": "CC BY-SA 3.0",
-  "img_artist": "aomarks",
-  "img_alt": "בריאן אינו, 2006",
-  "img_cap": "בריאן אינו בדיון של Long Now Foundation, 2006"
+  "img": "design/img/vis/O1168991.webp",
+  "img_page": "https://collections.vam.ac.uk/item/O1168991/",
+  "img_license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+  "img_artist": "היוצר לא צוין",
+  "img_alt": "כרזה סגולה Fripp & Eno",
+  "img_cap": "כרזת הופעה של פריפ ואינו בלונדון פלדיום, 1975, V&A"
  },
  {
   "id": "house",
@@ -4625,12 +4645,13 @@
     "from": "מקור חיצוני (לא מהמחקר שלך)"
    }
   },
-  "img": "music/img/n_techno.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Derrick_May_of_Transmat_Records_Detroit_Techno_Pioneer.jpg",
-  "img_license": "CC BY-SA 4.0",
-  "img_artist": "ThatChickOverThere",
-  "img_alt": "דריק מיי",
-  "img_cap": "דריק מיי מ־Transmat Records, מחלוצי הטכנו של דטרויט, 2015"
+  "img": "music/img/n_techno_mills.webp",
+  "img_page": "https://commons.wikimedia.org/wiki/File:Jeff_Mills_Detroit_2007.jpg",
+  "img_license": "CC BY 2.0",
+  "img_artist": "pinkpucca",
+  "img_alt": "ג׳ף מילס ליד עמדת הנגינה, תאורה כחולה",
+  "img_cap": "[לא אומת, מ־Wikimedia Commons] ג׳ף מילס מנגן בדטרויט, מאי 2007",
+  "img_local": "music/img/n_techno_mills.webp"
  },
  {
   "id": "trance",
@@ -4722,12 +4743,13 @@
     "from": "מקור חיצוני (לא מהמחקר שלך)"
    }
   },
-  "img": "music/img/n_trance.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Robert_Miles_by_Salim_Lamrani_-_headshot.jpg",
-  "img_license": "CC BY-SA 4.0",
-  "img_artist": "Salim Lamrani",
-  "img_alt": "רוברט מיילס",
-  "img_cap": "רוברט מיילס, 2014"
+  "img": "design/img/vis/cm/cm_trance_goa_vagator.webp",
+  "img_page": "https://commons.wikimedia.org/wiki/File:Vagator,_Goa,_India,_Goa_trance_party.jpg",
+  "img_license": "CC BY 4.0",
+  "img_artist": "Vyacheslav Argenberg",
+  "img_alt": "עמדת די־ג׳יי צבועה בצבעים זוהרים",
+  "img_cap": "[לא אומת, מ־Wikimedia Commons] מסיבת טראנס בוואגטור, גואה",
+  "img_local": "design/img/vis/cm/cm_trance_goa_vagator.webp"
  },
  {
   "id": "drum_and_bass",
@@ -4844,11 +4866,11 @@
     "from": "מקור חיצוני (לא מהמחקר שלך)"
    }
   },
-  "img": "music/img/n_dnb.webp",
-  "img_page": "https://commons.wikimedia.org/wiki/File:Roni_Size_09.jpg",
-  "img_license": "CC BY 2.0",
-  "img_artist": "neomusicstore",
-  "img_alt": "רוני סייז",
-  "img_cap": "רוני סייז באסטרופוליס, ברסט, 2009"
+  "img": "design/img/vis/O1783705.webp",
+  "img_page": "https://collections.vam.ac.uk/item/O1783705/",
+  "img_license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+  "img_artist": "Eddie Otchere",
+  "img_alt": "שתי נשים על רקע אדום במועדון",
+  "img_cap": "הצמד Kemistry ו־Storm, 1995, V&A"
  }
 ]

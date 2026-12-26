@@ -161,10 +161,82 @@
     "cap": "כלי מאטה מדלעת עם עיטורי כסף, כנראה פרגוואי או ארגנטינה, 1770 עד 1800",
     "img_local": "design/img/vis/O324084.webp"
    }
+  },
+  {
+   "id": "sencha",
+   "he": "מפגש סנצ׳ה",
+   "place": "יפן",
+   "text": "שתייה של תה עלים חלוט יחד עם חברים. המפגש פחות רשמי מטקס התה היפני, אבל גם בו מציגים חפצים יקרים ללב. קערת ממתקים היא חלק קבוע ממנו.",
+   "quote": "the drinking of steeped-leaf tea with companions. ... While sencha was by design less formal than the Japanese tea ceremony, it still featured the display of treasured objects.",
+   "src": "Cleveland Museum of Art, Sweets Bowl, 2022.195",
+   "url": "https://clevelandart.org/art/2022.195",
+   "links": [],
+   "ev": {
+    "img": "tea/img/ut/cma_2022_202.webp",
+    "img_local": "tea/img/ut/cma_2022_202.webp",
+    "page": "https://clevelandart.org/art/2022.202",
+    "license": "CC0",
+    "artist": "Seifū Yohei IV",
+    "cap": "אחד עשר ספלים עם נופים סיניים, יפן, 1914–1946"
+   }
+  },
+  {
+   "id": "korea",
+   "he": "תה בחצר ובמנזר בתקופת גוריו",
+   "place": "קוריאה",
+   "text": "בחצר המלך פעלה לשכה מיוחדת להגשת תה, לטקסים וליומיום. נזירים בודהיסטים שתו תה בזמן מדיטציה, והגישו כוס תה לאלוהויות כחלק מהטקס היומי.",
+   "quote": "The royal court established a special bureau for serving tea for both ceremonies and daily practice. ... Buddhist monks drank tea during their meditation practice and also offered a cup of tea to Buddhist deities as part of their daily rituals.",
+   "src": "Cleveland Museum of Art, In-Hee Song, \"Celadon Wares and Tea Culture\", 2017",
+   "url": "https://www.clevelandart.org/articles/celadon-wares-and-tea-culture",
+   "links": [],
+   "ev": {
+    "img": "tea/img/ut/cma_1921_616.webp",
+    "img_local": "tea/img/ut/cma_1921_616.webp",
+    "page": "https://clevelandart.org/art/1921.616",
+    "license": "CC0",
+    "artist": "לא ידוע",
+    "cap": "ספל סלדון בצורת פרח, קוריאה, המאה ה־12"
+   }
+  },
+  {
+   "id": "europe",
+   "he": "תה אישי בחדרים הפרטיים",
+   "place": "אירופה, המאה ה־18",
+   "text": "הגשת תה, קפה ושוקולד הייתה לא פעם מרכז של טקסים חברתיים בבית. מערכות פורצלן עם מגש, שנקראו דז׳ונה, נעשו לקבוצות קטנות, לזוגות או לאדם אחד, כדי שיגישו לעצמם.",
+   "quote": "often the focal point of domestic social rituals in the eighteenth-century. ... made for small groups, couples or individuals to serve themselves in private apartments.",
+   "src": "V&A, Milk jug and cover, 278C/1, 2-1876, O99127",
+   "url": "https://collections.vam.ac.uk/item/O99127/",
+   "links": [],
+   "ev": {
+    "img": "tea/img/ut/O99127_set.webp",
+    "img_local": "tea/img/ut/O99127_set.webp",
+    "page": "https://collections.vam.ac.uk/item/O99127/",
+    "license": "© Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "artist": "Tournai porcelain factory",
+    "cap": "מערכת תה וקפה אישית על מגש, טורנה, בסביבות 1775"
+   }
+  },
+  {
+   "id": "morocco",
+   "he": "הגשת תה לאורחים",
+   "place": "מרוקו",
+   "text": "תה הוא המשקה של כל שכבות החברה במרוקו. כשמגיעים חברים או קרובים, לרוב אב המשפחה מגיש אותו. רק הוא מוביל את הטקס, או בוחר מי יאחז בקומקום.",
+   "quote": "Au Maroc, le thé est la boisson de l'ensemble des classes sociales. ... le service du thé est encore souvent effectué par le chef de famille",
+   "src": "Baptiste Buob, \"Le plateau à thé à l'épreuve du creuset marocain\", Horizons Maghrébins 55, 2006, עמ׳ 103",
+   "url": "https://www.persee.fr/doc/horma_0984-2616_2006_num_55_1_2381",
+   "links": [],
+   "ev": {
+    "img": "tea/img/ut/smvk_1302411.webp",
+    "img_local": "tea/img/ut/smvk_1302411.webp",
+    "page": "https://collections.smvk.se/carlotta-em/web/object/1302411",
+    "license": "CC0",
+    "artist": "לא ידוע",
+    "cap": "מגש תה מפליז, טנג׳יר, 1906"
+   }
   }
  ],
  "not_found": [
   "תה נענע במרוקו: לא נמצא מקור אמין שתיאר את המנהג (נבדקו Britannica, הערך על מרוקו, וגם הקטלוג של V&A, שבו יש קומקום מפאס מ־1870 בלי תיאור של המנהג)",
-  "טקס התה הקוריאני, הצ׳אי בהודו והגונגפו בטייוואן: לא נמצא עדיין מקור אמין שמתאר את המנהג עצמו (נבדקו Britannica, ערכי \"חיי יומיום\" של המדינות, והקטלוג של V&A)"
+  "הצ׳אי בהודו והגונגפו בטייוואן: לא נמצא עדיין מקור אמין שמתאר את המנהג עצמו (נבדקו Britannica, ערכי \"חיי יומיום\" של המדינות, והקטלוג של V&A)"
  ]
 }

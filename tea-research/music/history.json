@@ -100,10 +100,10 @@
    "go": "#music/jazz",
    "v": "supported",
    "im": {
-    "img": "music/img/ev_jazz_mintons.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] Minton's Playhouse בהארלם, בצילום עכשווי",
-    "url": "https://commons.wikimedia.org/wiki/File:Minton%27s_Playhouse.jpg",
-    "lic": "MR.119th. STREET from HARLEM, NEW YORK, UNITED STATES · CC BY-SA 2.0",
+    "img": "music/img/ev_jazz_monk.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] תלוניוס מונק ב־Minton's Playhouse, 1947",
+    "url": "https://commons.wikimedia.org/wiki/File:Thelonious_Monk,_Minton%27s_Playhouse,_New_York,_N.Y.,_ca._Sept._1947_(William_P._Gottlieb_06191).jpg",
+    "lic": "William P. Gottlieb / Adam Cuerden · Public domain",
     "b": "check"
    }
   },
@@ -121,11 +121,12 @@
    "v": "partial",
    "flag": "המקור תומך בחלק",
    "im": {
-    "img": "music/img/m_country.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"JohnnyCash1969\"",
-    "url": "https://commons.wikimedia.org/wiki/File:JohnnyCash1969.jpg",
-    "lic": "Joel Baldwin · Public domain",
-    "b": "genre"
+    "img": "music/img/h_country_hank1948.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] האנק ויליאמס, תמונת יחסי ציבור של MGM Records, 1948",
+    "url": "https://commons.wikimedia.org/wiki/File:Hank_Williams_MGM_Records_1948.jpg",
+    "lic": "MGM Records · Public domain",
+    "b": "genre",
+    "img_local": "music/img/h_country_hank1948.webp"
    }
   },
   {
@@ -182,11 +183,12 @@
    "go": "#music/mods",
    "v": "supported",
    "im": {
-    "img": "music/img/n_mods.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Bristol Mod Scooter Club 1\"",
-    "url": "https://commons.wikimedia.org/wiki/File:Bristol_Mod_Scooter_Club_1.jpg",
-    "lic": "Tony Harrison · CC BY-SA 2.0",
-    "b": "genre"
+    "img": "design/img/vis/O98699.webp",
+    "cap": "חולצה סרוגה מתלבושת של מוד, בערך 1965, V&A",
+    "url": "https://collections.vam.ac.uk/item/O98699/",
+    "lic": "Leisurlux · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "genre",
+    "img_local": "design/img/vis/O98699.webp"
    }
   },
   {
@@ -283,11 +285,12 @@
    "go": "#music/disco",
    "v": "supported",
    "im": {
-    "img": "music/img/m_disco.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Mirrored Disco Ball with Light and Motor\"",
-    "url": "https://commons.wikimedia.org/wiki/File:Mirrored_Disco_Ball_with_Light_and_Motor.jpg",
-    "lic": "Catboy69 · CC0",
-    "b": "genre"
+    "img": "design/img/vis/O165079.webp",
+    "cap": "דיסקו קהילתי במערב בלפסט, 1978, V&A",
+    "url": "https://collections.vam.ac.uk/item/O165079/",
+    "lic": "Chris Steele-Perkins · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "genre",
+    "img_local": "design/img/vis/O165079.webp"
    }
   },
   {
@@ -343,10 +346,10 @@
    "go": "#music/hiphop",
    "v": "supported",
    "im": {
-    "img": "music/img/m_hiphop.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Grandmaster Flash - James Lavelle's Meltdown Festival 2014 (cropped)\"",
-    "url": "https://commons.wikimedia.org/wiki/File:Grandmaster_Flash_-_James_Lavelle%27s_Meltdown_Festival_2014_(cropped).jpg",
-    "lic": "Victor Frankowski / Southbank Centre · CC BY 2.0",
+    "img": "design/img/vis/O1726505.webp",
+    "cap": "גרנדמאסטר פלאש בעמדת הדי־ג׳יי במועדון Disco Fever בניו יורק, 1980 עד 1982, V&A",
+    "url": "https://collections.vam.ac.uk/item/O1726505/",
+    "lic": "Roosevelt Dmite Simmons · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
     "b": "genre"
    }
   },
@@ -445,11 +448,12 @@
    "v": "partial",
    "flag": "המקור תומך בחלק",
    "im": {
-    "img": "music/img/ev_pop_tv.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
-    "url": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-    "lic": "Viacom International Inc. · Public domain",
-    "b": "check"
+    "img": "music/img/ev_pop_mtv_award1984.webp",
+    "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
+    "url": "https://collections.vam.ac.uk/item/O1781492/",
+    "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related",
+    "img_local": "music/img/ev_pop_mtv_award1984.webp"
    }
   },
   {
@@ -465,11 +469,12 @@
    "go": "#music/rave",
    "v": "supported",
    "im": {
-    "img": "music/img/n_rave.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] שם הקובץ \"Smiley00\"",
-    "url": "https://commons.wikimedia.org/wiki/File:Smiley00.jpg",
-    "lic": "Nebelnoise · CC BY-SA 3.0",
-    "b": "genre"
+    "img": "design/img/vis/eu/myc_house_trip_astoria.webp",
+    "cap": "רוקדים מחוץ למועדון The Trip באסטוריה, לונדון, 1988. מוזיאון תרבות הנוער",
+    "url": "https://www.museumofyouthculture.com/acid-house/",
+    "lic": "Marcus Graham · כל הזכויות שמורות, אין רישיון פתוח בדף",
+    "b": "related",
+    "img_local": "design/img/vis/eu/myc_house_trip_astoria.webp"
    }
   },
   {
@@ -526,11 +531,11 @@
    "go": "#music/ambient",
    "v": "supported",
    "im": {
-    "img": "music/img/n_ambient.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] בריאן אינו בדיון של Long Now Foundation, 2006",
-    "url": "https://commons.wikimedia.org/wiki/File:Brian_Eno_Profile_Long_Now_Foundation_2006.jpg",
-    "lic": "aomarks · CC BY-SA 3.0",
-    "b": "genre"
+    "img": "design/img/vis/O1168991.webp",
+    "cap": "כרזת הופעה של פריפ ואינו בלונדון פלדיום, 1975, V&A",
+    "url": "https://collections.vam.ac.uk/item/O1168991/",
+    "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
    }
   },
   {
@@ -566,11 +571,12 @@
    "go": "#music/techno",
    "v": "supported",
    "im": {
-    "img": "music/img/n_techno.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] דריק מיי, 2015",
-    "url": "https://commons.wikimedia.org/wiki/File:Derrick_May_of_Transmat_Records_Detroit_Techno_Pioneer.jpg",
-    "lic": "ThatChickOverThere · CC BY-SA 4.0",
-    "b": "genre"
+    "img": "music/img/n_techno_mills.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] ג׳ף מילס מנגן בדטרויט, מאי 2007",
+    "url": "https://commons.wikimedia.org/wiki/File:Jeff_Mills_Detroit_2007.jpg",
+    "lic": "pinkpucca · CC BY 2.0",
+    "b": "genre",
+    "img_local": "music/img/n_techno_mills.webp"
    }
   },
   {
@@ -586,11 +592,12 @@
    "go": "#music/trance",
    "v": "supported",
    "im": {
-    "img": "music/img/n_trance.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] רוברט מיילס, 2014",
-    "url": "https://commons.wikimedia.org/wiki/File:Robert_Miles_by_Salim_Lamrani_-_headshot.jpg",
-    "lic": "Salim Lamrani · CC BY-SA 4.0",
-    "b": "genre"
+    "img": "design/img/vis/cm/cm_trance_goa_vagator.webp",
+    "cap": "[לא אומת, מ־Wikimedia Commons] מסיבת טראנס בוואגטור, גואה",
+    "url": "https://commons.wikimedia.org/wiki/File:Vagator,_Goa,_India,_Goa_trance_party.jpg",
+    "lic": "Vyacheslav Argenberg · CC BY 4.0",
+    "b": "genre",
+    "img_local": "design/img/vis/cm/cm_trance_goa_vagator.webp"
    }
   },
   {
@@ -606,11 +613,11 @@
    "go": "#music/drum_and_bass",
    "v": "supported",
    "im": {
-    "img": "music/img/n_dnb.webp",
-    "cap": "[לא אומת, מ־Wikimedia Commons] רוני סייז באסטרופוליס, ברסט, 2009",
-    "url": "https://commons.wikimedia.org/wiki/File:Roni_Size_09.jpg",
-    "lic": "neomusicstore · CC BY 2.0",
-    "b": "genre"
+    "img": "design/img/vis/O1783705.webp",
+    "cap": "הצמד Kemistry ו־Storm, 1995, V&A",
+    "url": "https://collections.vam.ac.uk/item/O1783705/",
+    "lic": "Eddie Otchere · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+    "b": "related"
    }
   }
  ],

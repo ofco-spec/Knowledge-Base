@@ -2596,9 +2596,9 @@
    "url": "https://collections.vam.ac.uk/item/O222660/",
    "ev": "est",
    "o": "ext",
-   "img": "design/img/vis/O222660.webp",
+   "img": "design/img/vis/O222660_front.webp",
    "set": "machine-2026-12-10",
-   "img_local": "design/img/vis/O222660.webp"
+   "img_local": "design/img/vis/O222660_front.webp"
   },
   {
    "g": "jazz",
@@ -2609,9 +2609,9 @@
    "url": "https://collections.vam.ac.uk/item/O189762/",
    "ev": "est",
    "o": "ext",
-   "img": "design/img/vis/O189762.webp",
+   "img": "design/img/vis/O189762_drawing.webp",
    "set": "machine-2026-12-10",
-   "img_local": "design/img/vis/O189762.webp"
+   "img_local": "design/img/vis/O189762_drawing.webp"
   },
   {
    "g": "jazz",
@@ -3103,9 +3103,10 @@
    "url": "https://collections.vam.ac.uk/item/O1728331/",
    "ev": "est",
    "o": "ext",
-   "img": "design/img/vis/O1728331.webp",
+   "img": "design/img/vis/O1728331_shoes.webp",
    "set": "machine-2026-12-10",
-   "img_local": "design/img/vis/O1728331.webp"
+   "img_local": "design/img/vis/O1728331_shoes.webp",
+   "note": "התמונה היא חיתוך שלי מתוך צילום של המוזיאון, שמראה את התלבושת כולה."
   },
   {
    "g": "tango",
@@ -3522,17 +3523,17 @@
   {
    "g": "bomba_reggaeton",
    "dim": "trend",
-   "text": "דאדי יאנקי בסיבוב ההופעות Con Calma, 2019. לפי בריטניקה, ב־2004 הוא הוציא את Gasolina, שהפך ללהיט עולמי, וב־2017 את Despacito עם לואיס פונסי.",
+   "text": "דאדי יאנקי. לפי בריטניקה, ב־2004 הוא הוציא את Gasolina, שהפך ללהיט עולמי, וב־2017 את Despacito עם לואיס פונסי.",
    "quote": "In 2004 he released “Gasolina,” which became a global hit.",
    "src": "Encyclopaedia Britannica, \"reggaeton\"",
    "url": "https://www.britannica.com/art/reggaeton",
    "ev": "est",
    "o": "ext",
-   "img": "design/img/vis/cm/cm_reggaeton_daddyyankee.webp",
-   "cap": "[לא אומת, מ־Wikimedia Commons] התמונה: \"Daddy Yankee, Con Calma Tour 2019\" מ־Wikimedia Commons, צילום Apoxyomenus, רישיון CC BY-SA 4.0. להמחשה בלבד.",
-   "note": "הצילום מ־2019, לא מתקופת Gasolina.",
+   "img": "design/img/vis/cm/cm_reggaeton_daddyyankee2026.webp",
+   "cap": "[לא אומת, מ־Wikimedia Commons] דאדי יאנקי בטקס הגראמי הלטיני, 2026, צילום Jorge Jaramillo, רישיון CC BY-SA 4.0. להמחשה בלבד.",
+   "note": "הצילום מ־2026, לא מתקופת Gasolina.",
    "set": "thinnest-2026-12-11",
-   "img_local": "design/img/vis/cm/cm_reggaeton_daddyyankee.webp"
+   "img_local": "design/img/vis/cm/cm_reggaeton_daddyyankee2026.webp"
   },
   {
    "g": "bomba_reggaeton",
@@ -4659,14 +4660,14 @@
   {
    "g": "mizrahi",
    "dim": "people",
-   "text": "זוהר ארגוב, זמר ישראלי ממוצא תימני, 1955 עד 1987. לפי Posen Library הוא נודע בכינוי \"המלך\" של המוזיקה המזרחית.",
+   "text": "זוהר ארגוב, זמר ישראלי ממוצא תימני, 1955 עד 1987. לפי Posen Library הוא נודע בכינוי \"המלך\" של המוזיקה המזרחית. לפי דף היוצר באותו אתר, הוא ישב בכלא כמה פעמים, בין השאר על אונס, ומת ב־1987 בכלא, כשחיכה למשפט על אישום שני באונס.",
    "quote": "Zohar Argov, a Yemenite Israeli singer, became known as “The King of Mizrahi Music.”",
-   "src": "The Posen Library of Jewish Culture and Civilization, The King of Mizrahi Music in 1970s Israel, Zohar Argov, 1982. שנות החיים מתוך דף היוצר באותו אתר. לא מצוין רישיון לתמונה",
+   "src": "The Posen Library of Jewish Culture and Civilization, The King of Mizrahi Music in 1970s Israel, Zohar Argov, 1982. שנות החיים והמאסרים מתוך דף היוצר באותו אתר, posenlibrary.com/author/zohar-argov. לא מצוין רישיון לתמונה",
    "url": "https://www.posenlibrary.com/entry/Zohar-Argov-king-mizrahi-music-1970s-israel",
    "ev": "est",
    "o": "ext",
    "img": "design/img/vis/eu/posen_zohar_argov.webp",
-   "note": "התמונה היא פריים מהסרטון שמופיע בעמוד של Posen Library. התיאור שלי. צווארון לבן פתוח, ז׳קט אפור ומיקרופון, על רקע ורוד.",
+   "note": "התמונה היא פריים מהסרטון שמופיע בעמוד של Posen Library. התיאור שלי. צווארון לבן פתוח, ז׳קט אפור ומיקרופון, על רקע ורוד. הציטוט מדף היוצר על המאסרים, \"repeated imprisonment, including for rape. In 1987, in prison awaiting trial on a second rape charge, he died by apparent suicide.\"",
    "cap": "זוהר ארגוב, פריים מסרטון. Posen Library.",
    "set": "auto-2026-12-22",
    "img_local": "design/img/vis/eu/posen_zohar_argov.webp"
@@ -5089,11 +5090,12 @@
    "lic": "Catboy69 · CC0"
   },
   "disco|fashion|חליפות לבנות, חולצות פתוחות, נעלי פלטפורמה, בגדי נצנצים, שיער מעוצב. מראה ”מלוטש“ וזוהר, מכנסי פדלפון.": {
-   "img": "music/img/ev_disco_sequin.webp",
-   "url": "https://commons.wikimedia.org/wiki/File:First_Lady_Betty_Ford%27s_chiffon_gown_with_silver_sequins.jpg",
-   "cap": "[לא אומת, מ־Wikimedia Commons] שמלת נצנצים מאמצע שנות ה־70",
+   "img": "music/img/ev_disco_muir1979.webp",
+   "url": "https://collections.vam.ac.uk/item/O84191/",
+   "cap": "תלבושת ערב בסגנון דיסקו של ז׳אן מיור, טוניקה וטייץ נצנצים, 1979, V&A",
    "b": "check",
-   "lic": "Luis Estévez · Public domain"
+   "lic": "Jean Muir · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+   "img_local": "music/img/ev_disco_muir1979.webp"
   },
   "disco|move|שחרור, הנאה, ריקוד כמרחב חופשי.": {
    "img": "design/img/vis/O72706.webp",
@@ -5160,18 +5162,19 @@
    "lic": "IlPasseggero · CC BY-SA 3.0"
   },
   "goth|colour|שחור כמעט מוחלט, עם נגיעות אדום או סגול כהה.": {
-   "img": "music/img/ev_goth_look.webp",
-   "url": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-   "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
+   "img": "design/img/vis/O301486.webp",
+   "url": "https://collections.vam.ac.uk/item/O301486/",
+   "cap": "חולצה של להקת Bauhaus, תחילת שנות ה־80, V&A",
    "b": "check",
-   "lic": "Alan Johnson from UK · CC BY-SA 2.0"
+   "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)"
   },
   "goth|symbols|צלבים, עטלפים, איפור כבד, שיער שחור נפוח, ורדים שחורים.": {
-   "img": "music/img/ev_goth_look.webp",
-   "url": "https://commons.wikimedia.org/wiki/File:Whitby_goth_couple.jpg",
-   "cap": "[לא אומת, מ־Wikimedia Commons] זוג גותים בפסטיבל ויטבי",
+   "img": "design/img/vis/O301440.webp",
+   "url": "https://collections.vam.ac.uk/item/O301440/",
+   "cap": "חולצה עם פיטר מרפי מלהקת Bauhaus, תחילת שנות ה־80, V&A",
    "b": "check",
-   "lic": "Alan Johnson from UK · CC BY-SA 2.0"
+   "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+   "img_local": "design/img/vis/O301440.webp"
   },
   "goth|fashion|בגדים שחורים, תחרה, עור, רשתות, מגפיים גבוהים, איפור דרמטי.": {
    "img": "music/img/ev_goth_look.webp",
@@ -5209,11 +5212,12 @@
    "lic": "Jose Fernando tenorio rivero · CC BY-SA 4.0"
   },
   "pop|symbols|כוכבים, לבבות, צבעים בהירים, וידאו קליפים מלוטשים, לוגו של כוכבים.": {
-   "img": "music/img/ev_pop_tv.webp",
-   "url": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-   "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
+   "img": "music/img/ev_pop_mtv_award1984.webp",
+   "url": "https://collections.vam.ac.uk/item/O1781492/",
+   "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
    "b": "check",
-   "lic": "Viacom International Inc. · Public domain"
+   "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+   "img_local": "music/img/ev_pop_mtv_award1984.webp"
   },
   "pop|trend|טרנדית ומסחרית.": {
    "img": "design/img/vis/O171888.webp",
@@ -5228,18 +5232,20 @@
    "b": "ext"
   },
   "pop|tech|הפך לדומיננטי עם הביטלס, ואחר כך עם MTV וכוכבי שנות ה־80–90.": {
-   "img": "music/img/ev_pop_tv.webp",
-   "url": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-   "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
+   "img": "music/img/ev_pop_mtv_award1984.webp",
+   "url": "https://collections.vam.ac.uk/item/O1781492/",
+   "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
    "b": "check",
-   "lic": "Viacom International Inc. · Public domain"
+   "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+   "img_local": "music/img/ev_pop_mtv_award1984.webp"
   },
   "pop|tech|טלוויזיה (במיוחד American Bandstand, ואחר כך MTV ב־1981).": {
-   "img": "music/img/ev_pop_tv.webp",
-   "url": "https://commons.wikimedia.org/wiki/File:MTV-2021.svg",
-   "cap": "[לא אומת, מ־Wikimedia Commons] הלוגו של MTV",
+   "img": "music/img/ev_pop_mtv_award1984.webp",
+   "url": "https://collections.vam.ac.uk/item/O1781492/",
+   "cap": "פרס MTV Video Music Award, 1984, הוענק לדייוויד בואי על China Girl, V&A",
    "b": "check",
-   "lic": "Viacom International Inc. · Public domain"
+   "lic": "היוצר לא צוין · © Victoria and Albert Museum, London (שימוש לא מסחרי)",
+   "img_local": "music/img/ev_pop_mtv_award1984.webp"
   },
   "rock|symbols|גיטרה חשמלית, שיער ארוך (בתקופות מסוימות), סמל השלום,)60(בשנות ה־.band t-shirts": {
    "img": "music/img/ev_r_strat.webp",
