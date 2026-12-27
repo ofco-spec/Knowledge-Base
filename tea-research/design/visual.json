@@ -1008,7 +1008,8 @@
    "url": "https://collections.vam.ac.uk/item/O117565/",
    "ev": "est",
    "o": "ext",
-   "img": "design/img/vis/O117565.webp"
+   "img": "design/img/vis/O117565.webp",
+   "note": "ברשומה של V&A יש שני תאריכים, 1967 בשדה התאריך ו־1966 בתיאור הקצר."
   },
   {
    "g": "goth",
@@ -1469,7 +1470,8 @@
    "url": "https://collections.vam.ac.uk/item/O117565/",
    "ev": "est",
    "o": "ext",
-   "img": "design/img/vis/O117565.webp"
+   "img": "design/img/vis/O117565.webp",
+   "note": "ברשומה של V&A יש שני תאריכים, 1967 בשדה התאריך ו־1966 בתיאור הקצר."
   },
   {
    "g": "mods",
@@ -2043,7 +2045,7 @@
    "ev": "est",
    "o": "ext",
    "img": "design/img/vis/O189755.webp",
-   "note": "Culture Club מופיעה ברשימת האמנים של הניו רומנטיקס בדף הז׳אנר שלך. הרשומה עצמה לא משתמשת במונח ניו רומנטיקס."
+   "note": "בריטניקה, בערך new wave, מונה את Culture Club עם הניו רומנטיקס (הציטוט המלא בפריט הטיפוגרפיה של הז׳אנר). הרשומה עצמה לא משתמשת במונח."
   },
   {
    "g": "northern_soul",
@@ -3334,7 +3336,8 @@
    "o": "ext",
    "img": "design/img/vis/O1168932.webp",
    "set": "machine-2026-12-10",
-   "img_local": "design/img/vis/O1168932.webp"
+   "img_local": "design/img/vis/O1168932.webp",
+   "note": "בריטניקה, בערך new wave, מונה את Duran Duran עם הניו רומנטיקס (הציטוט המלא בפריט הטיפוגרפיה של הז׳אנר). הרשומה עצמה לא משתמשת במונח."
   },
   {
    "g": "new_romantics",
@@ -3748,13 +3751,13 @@
   {
    "g": "drum_and_bass",
    "dim": "move",
-   "text": "כרזה ל־Jungle Party במועדון Paradiso באמסטרדם, 3 בפברואר, עם DJ Jungle J ו־MC Marxman, ותחת הכותרת \"Roots, Culture, Sound System\", רגאיי ודאנגל.",
+   "text": "כרזה ל־Jungle Party במועדון Paradiso באמסטרדם, 3 בפברואר, עם DJ Jungle J ו־MC Marxman, ועם רגאיי, ראגה וג׳אנגל של Roots + Culture Sound System.",
    "quote": "Programma: 3 februari Dj Jungle J, Mc Marxman.",
    "src": "כרזה מאוסף International Institute of Social History (IISH), \"Jungle party\", הדפס משי 60 על 42 ס״מ, https://hdl.handle.net/10622/52C251DE-C019-44AC-87BE-4B3AFB7E4B9E, זכויות יוצרים לא ידועות לפי IISH (InC)",
    "url": "https://hdl.handle.net/10622/52C251DE-C019-44AC-87BE-4B3AFB7E4B9E",
    "ev": "pre",
    "o": "ext",
-   "note": "הקטלוג לא נותן שנה. \"Roots, Culture, Sound System\" קראתי מהכרזה. תיאור העיצוב שלי, לפי התמונה. התמונה לא מוצגת כאן בגלל זכויות יוצרים.",
+   "note": "הקטלוג לא נותן שנה. את השורה \"Reggae, Ragga + Jungle from Roots + Culture Sound System\" קראתי מהכרזה. תיאור העיצוב שלי, לפי התמונה. התמונה לא מוצגת כאן בגלל זכויות יוצרים.",
    "set": "next-thin-2026-12-12"
   },
   {
@@ -4550,6 +4553,7 @@
    "ev": "est",
    "o": "ext",
    "note": "הציטוט הוא התיאור של המוזיאון לתמונה. ההגדרה של פראו היא מחוברת הלימוד של המוזיאון (\"Perreo is a Reggaetón dance style\"). התיאור שלי. אותיות גדולות בלי סריפים, בקו ניאון אחיד, על רקע כהה. התמונה לא מוצגת כאן בגלל זכויות יוצרים.",
+   "cap": "Más Perreo, בובי קרוז, 2015. MCA Chicago.",
    "set": "auto-2026-12-22"
   },
   {
@@ -4562,6 +4566,7 @@
    "ev": "est",
    "o": "ext",
    "note": "רשומת ויטני נותנת את פרטי הכרזה ולא מזכירה רגאטון. החיבור בין פראו לרגאטון כתוב בחוברת של MCA Chicago, ומשם הציטוט. התיאור שלי. צללית בהירה של אדם בחליפה עם כוכב, על רקע כהה, ומתחתיה הטקסט \"El perreo intenso acaba de comenzar\" באותיות גדולות וצפופות. התמונה לא מוצגת כאן בגלל זכויות יוצרים.",
+   "cap": "Perreo Intenso, גרווין סיירה וגה, 2019. Whitney Museum, 2024.15.3.",
    "set": "auto-2026-12-22"
   },
   {
@@ -4574,6 +4579,7 @@
    "ev": "est",
    "o": "ext",
    "note": "התמונה היא חיתוך שלי מתוך צילום רחב של חלל התערוכה. המוזיאון מתאר בו שני כיסאות עם תמונות של Bad Bunny, ולא מציין אם אחד מהם הוא BB Chair 1. התמונה לא מוצגת כאן בגלל זכויות יוצרים.",
+   "cap": "כיסאות Bad Bunny של אדרה סוטו בתערוכה Dancing the Revolution, 2026. צילום Michael Tropea, © MCA Chicago.",
    "set": "auto-2026-12-22"
   },
   {
@@ -4586,6 +4592,7 @@
    "ev": "est",
    "o": "ext",
    "note": "זה חלל תצוגה שעוסק ברגאטון ובדאנסהול יחד, לא מועדון. התיאור שלי. שטיח אדום, קירות ורודים, ביתן מקורות עץ וכדור דיסקו. התמונה לא מוצגת כאן בגלל זכויות יוצרים.",
+   "cap": "Dancing the Revolution, מבט על התערוכה, 2026. צילום Michael Tropea, © MCA Chicago.",
    "set": "auto-2026-12-22"
   },
   {
@@ -4651,7 +4658,7 @@
   {
    "g": "nueva_cancion",
    "dim": "tech",
-   "text": "הסטודיו של האחים אנטוניו וויסנטה לאריאה עיצב את עטיפות התקליטים של DICAP. לפי הספרייה הלאומית של צ׳ילה, הם העבירו צורות מהתחריט ומציור הקיר, כמו ניגודיות גבוהה וצבע שטוח, לדפוס משי ולדפוס אופסט. בתמונה, עטיפת \"Canciones funcionales\" של אנחל פארה, 1968.",
+   "text": "הסטודיו של האחים אנטוניו וויסנטה לאריאה עיצב עטיפות תקליטים של DICAP. לפי הספרייה הלאומית של צ׳ילה, הם העבירו צורות מהתחריט ומציור הקיר, כמו ניגודיות גבוהה וצבע שטוח, לדפוס משי ולדפוס אופסט. בתמונה, עטיפת \"Canciones funcionales\" של אנחל פארה, 1968.",
    "quote": "fueron trasladados a otros sistemas de producción como la serigrafía y la impresión offset, procedimiento que marcó su sello plástico",
    "src": "Memoria Chilena, Biblioteca Nacional de Chile, Taller de los hermanos Larrea. התמונה מתוך DICAP: 23 álbumes de la Nueva Canción Chilena, Canciones funcionales, 1968, CD0002950, https://www.memoriachilena.gob.cl/602/w3-article-687594.html. התמונה מוגנת בזכויות יוצרים",
    "url": "https://www.memoriachilena.gob.cl/602/w3-article-93233.html",
@@ -4692,6 +4699,51 @@
    "cap": "כפפות, ג׳יין קאהן, 1993 לפי עיצוב מ־1980 עד 1981. V&A, T.634-1993.",
    "set": "auto-2026-12-22",
    "img_local": "design/img/vis/O164885.webp"
+  },
+  {
+   "g": "trance",
+   "dim": "tech",
+   "text": "הסינתסייזר Roland JP-8000 היה, לפי Roland, הסינתסייזר הראשון שלה עם גל הצליל Supersaw, שנעשה פופולרי מאוד במוזיקת טראנס בהמשך שנות ה־90. לפי Roland, פרי קורסטן (Ferry Corsten) ההולנדי היה מהמפיקים הראשונים שהשתמשו בו. בתמונה, קורסטן מתקלט, 2003.",
+   "quote": "It was also the first Roland synth to feature the Supersaw waveform which would become hugely popular in trance music as the decade progressed. … Dutch artist Ferry Corsten was one of the first producers to utilize the supersaw.",
+   "src": "Roland, Roland 50th Anniversary, 1990s, האתר הרשמי של היצרנית. המשפט על קורסטן, Roland Articles, Listening Guide: Essential Early Trance, https://articles.roland.com/listening-guide-essential-early-trance/. התמונה, MinceyFresh, Ferry Corsten @ 1015 Folsom, 17.2.2003, CC BY-SA 2.0, דרך Wikimedia Commons",
+   "url": "https://www.roland.com/uk/roland-50th-anniversary/1990s/",
+   "ev": "pre",
+   "o": "ext",
+   "img": "design/img/vis/eu/cm_corsten_2003.webp",
+   "note": "המקור הוא היצרנית, שכותבת על מוצר שלה, ולכן הפריט מסומן כממצא ראשוני. בתמונה קורסטן מתקלט עם תקליטים, והסינתסייזר לא נראה בה. התמונה להמחשה, וזיהוי האדם והתאריך הם לפי הצלם.",
+   "cap": "פרי קורסטן מתקלט, 2003. צילום MinceyFresh.",
+   "set": "tech-images-2026-12-27",
+   "img_local": "design/img/vis/eu/cm_corsten_2003.webp"
+  },
+  {
+   "g": "drum_and_bass",
+   "dim": "tech",
+   "text": "לפי כריס כריסטודולו, הדראם אנד בייס המוקדם נשען כמעט רק על טכנולוגיות הפקה דיגיטליות, ובמיוחד על הסמפלר. ברייקביטים נדגמו מתקליטי סול ופאנק של שנות ה־70, שבהם מתופפים מנגנים בהופעה חיה. בתמונה, המפיק Paradox בפסטיבל Sun and Bass, סרדיניה, 2014. לפי המאמר, הוא מפעיל רצפים של ברייקביטים דגומים בעזרת מקלדות ותוכנת מחשב.",
+   "quote": "The early development of drum ‘n’ bass was almost exclusively dependent on the use of digital music production technologies, especially the sampler. … uses keyboards and computer software to trigger often complex sequences of sampled break-beats",
+   "src": "Chris Christodoulou, Bring the Break-Beat Back! Authenticity and the Politics of Rhythm in Drum ‘n’ Bass, Dancecult 12(1), 2020, עמ׳ 3 עד 21, doi 10.12801/1947-5403.2020.12.01.08. התמונה, איור 3 באותו מאמר, עמ׳ 14, צילום James Burns. כתב העת ברישיון CC BY-NC-SA",
+   "url": "https://dj.dancecult.net/index.php/dancecult/article/view/1153",
+   "ev": "est",
+   "o": "ext",
+   "img": "design/img/vis/eu/dancecult_paradox_2014.webp",
+   "note": "התמונה מ־2014, ולא מהתקופה המוקדמת שהמשפט הראשון מתאר. הרישיון הוא של כתב העת, ולצילום עצמו לא מצאתי רישיון נפרד.",
+   "cap": "Paradox בהופעה חיה, Sun and Bass, סרדיניה, 2014. צילום James Burns.",
+   "set": "tech-images-2026-12-27",
+   "img_local": "design/img/vis/eu/dancecult_paradox_2014.webp"
+  },
+  {
+   "g": "jazz",
+   "dim": "tech",
+   "text": "הקלטת ג׳אז סביב מיקרופון אחד, ניו יורק, ינואר 1947 בערך. זמרים מקליטים עם תזמורת סטן קנטון, בסשן ההקלטה הראשון שלה באולפנים החדשים של Capitol בחוף המזרחי. בין הזמרים, דייב למברט ומרגרט דייל. צילם ויליאם גוטליב.",
+   "quote": "recording session of the Stan Kenton band in the new eastern studios",
+   "src": "Library of Congress, William P. Gottlieb Collection, LC-GLB23-0553, הכיתוב מהמגזין Down Beat, 29.1.1947, דרך החשבון הרשמי של הספרייה ב־Flickr. נחלת הכלל לפי הספרייה",
+   "url": "https://www.flickr.com/photos/library_of_congress/4843751402/",
+   "ev": "est",
+   "o": "ext",
+   "img": "design/img/vis/eu/loc_kenton_session_1947.webp",
+   "note": "הספרייה מסווגת את התמונה תחת נגני ג׳אז וזמרי ג׳אז. שם חברת התקליטים, Capitol, מודפס בכיתוב המקורי בשגיאת כתיב. את המיקרופון זיהיתי מהתמונה. שולי הנגטיב נחתכו.",
+   "cap": "הקלטה של תזמורת סטן קנטון, ניו יורק, 1947 בערך. צילום William P. Gottlieb, Library of Congress.",
+   "set": "tech-images-2026-12-27",
+   "img_local": "design/img/vis/eu/loc_kenton_session_1947.webp"
   }
  ],
  "sleeves": [
