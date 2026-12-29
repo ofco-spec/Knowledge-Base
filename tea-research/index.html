@@ -744,6 +744,16 @@ body.hcompact .tsearch{padding-block:5px}
 .gp-pn-end{margin:var(--s6) 0 var(--s4);padding-top:var(--s4);border-top:1px solid var(--line)}
 .gp-sec{margin:var(--s6) 0 0}
 .gp-fields>h3,.gp-sec>h3{margin-bottom:var(--s2)}
+.wcards.n6{grid-template-columns:repeat(3,1fr)}@media (max-width:700px){.wcards.n6{grid-template-columns:repeat(2,1fr)}}
+.idclaims{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--s4)}.idclaims>li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);padding:var(--s4);display:flex;flex-direction:column;gap:8px}.idclaims p{margin:0}
+.idq summary{cursor:pointer;font-size:var(--t-s);color:var(--accent);font-weight:600}.idq q{display:block;margin:8px 0 6px;font-size:var(--t-s);color:var(--muted)}
+#idtabs{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:var(--s3) 0 var(--s4)}#idtabs button{display:flex;flex-direction:column;text-align:start;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:var(--r-m);overflow:hidden;padding:0;cursor:pointer;font:inherit}#idtabs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sunk)}#idtabs span{padding:10px 12px 12px;display:grid;gap:3px}#idtabs i{font-style:normal;font-size:.75rem;opacity:.7}#idtabs b{font-size:.92rem;line-height:1.3}#idtabs small{font-size:.76rem;line-height:1.4;opacity:.8}#idtabs button[aria-selected=true]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}#idtabs button:hover{border-color:var(--ink)}
+.idpanel[hidden]{display:none}.idpanel h3{margin:0 0 6px}.idpanel h4{margin:var(--s4) 0 10px}.idscope{margin:0}
+.idgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:var(--s4)}.idex{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;display:flex;flex-direction:column}.idex>img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--sunk);display:block}.idex figcaption{padding:var(--s3) var(--s4) var(--s4);display:flex;flex-direction:column;gap:8px}.idex p{margin:0}
+.idnext{display:flex;justify-content:space-between;gap:10px;margin-top:var(--s4)}
+#idpick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 var(--s4)}#idpick .chip[aria-pressed=true]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}#idpick .chip:disabled{opacity:.45;cursor:not-allowed}
+.idrow{margin:0 0 var(--s4)}.idrow h4{margin:0 0 8px}.idcols{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--s3)}.idcell{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);padding:var(--s4)}.idcell h5{margin:0 0 8px;font-size:.86rem;color:var(--muted)}.idcell ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}.idcell p{margin:2px 0 4px;font-size:.92rem}.idmini{display:grid;grid-template-columns:72px 1fr;gap:10px}.idmini img{width:72px;height:72px;object-fit:cover;border-radius:8px;background:var(--sunk)}
+@media (max-width:960px){#idtabs{grid-template-columns:repeat(3,1fr)}}@media (max-width:600px){#idtabs{grid-template-columns:repeat(2,1fr)}.idcols{grid-template-columns:1fr}.idgrid{grid-template-columns:1fr}}
 .ggrid.gp-clip>*:nth-child(n+9){display:none}
 .gp-moreline{text-align:center;margin:var(--s3) 0 0}
 /* 2026-12-22: tea history vs music history */
@@ -1140,7 +1150,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   <h3 class="vh">שלושת העולמות</h3>
   <ul class="hworlds">
     <li class="hworld"><a class="hwt" href="#w-tea"><img src="tea/img/t_china.webp" alt="שולחן גונגפו צ׳ה"><b>תה</b></a><p class="hwc"><span id="hs-tea">חומרי גלם, עיבוד, טקסים והיסטוריה</span></p><nav class="hsubs" aria-label="דפים בתה"><a href="#catalog">קטלוג חומרי גלם</a><a href="#process">עיבוד התה</a><a href="#utensils">טקסים וכלים</a><a href="#history">היסטוריה</a></nav></li>
-    <li class="hworld"><a class="hwt" href="#w-music"><img src="music/img/ev_beat_cavern.webp" alt="מועדון הקאברן בליברפול"><b>מוזיקה וסאונד</b></a><p class="hwc"><span id="hs-music">ז׳אנרים ותת־תרבויות</span></p><nav class="hsubs" aria-label="דפים במוזיקה וסאונד"><a href="#music">ז׳אנרים ותת־תרבויות</a><a href="#mtypes">סוגי שייכות</a><a href="#channels">ערוצי האזנה</a><a href="#sound">מושגי סאונד</a><a href="#mhistory">היסטוריה</a></nav></li>
+    <li class="hworld"><a class="hwt" href="#w-music"><img src="music/img/ev_beat_cavern.webp" alt="מועדון הקאברן בליברפול"><b>מוזיקה וסאונד</b></a><p class="hwc"><span id="hs-music">ז׳אנרים ותת־תרבויות</span></p><nav class="hsubs" aria-label="דפים במוזיקה וסאונד"><a href="#music">ז׳אנרים ותת־תרבויות</a><a href="#mtypes">סוגי שייכות</a><a href="#identity">זהות מוזיקלית</a><a href="#channels">ערוצי האזנה</a><a href="#sound">מושגי סאונד</a><a href="#mhistory">היסטוריה</a></nav></li>
     <li class="hworld"><a class="hwt" href="#w-design"><img src="design/img/mv_bauhaus.webp" alt="בניין הבאוהאוס בדסאו"><b>עיצוב</b></a><p class="hwc"><span id="hs-design">יסודות, עקרונות ותנועות</span></p><nav class="hsubs" aria-label="דפים בעיצוב"><a href="#design">יסודות ועקרונות</a><a href="#dvisual">שפה חזותית לפי ז׳אנר</a><a href="#movements">היסטוריה ותנועות</a></nav></li>
   </ul>
   <h3 class="hh">מה שמחבר ביניהם</h3>
@@ -1191,9 +1201,10 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   </ul>
   <p class="hcred">תמונות, מימין לשמאל, <a href="https://commons.wikimedia.org/wiki/File:Tropaeolum.JPG" target="_blank" rel="noopener">כובע הנזיר, Elucidate, CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Tieguanyin.jpg" target="_blank" rel="noopener">תה אולונג, חליטה, Laubrau, CC BY-SA 3.0</a> · <a href="https://www.metmuseum.org/art/collection/search/54559" target="_blank" rel="noopener">״מערך כלים לטקס התה״, הדפס עץ (סורימונו) של קובו שונמן, שנות ה־1810, The Met Open Access, נחלת הכלל</a> · <a href="https://collections.vam.ac.uk/item/O56618/" target="_blank" rel="noopener">לבנת תה סינית שנקנתה בלדאק, 1960–1980, © Victoria and Albert Museum, London</a></p></div></section>
 <section class="view" id="v-w-music" hidden><div class="wrap"><h2 class="pgh">מוזיקה וסאונד</h2><p class="lead" id="wl-music">29 ז׳אנרים ותת־תרבויות, 18 מהמחקר שלך ו־11 שנוספו ממקורות חיצוניים</p>
-  <ul class="hworlds wcards n5">
+  <ul class="hworlds wcards n6">
     <li class="hworld"><a class="hwt" href="#music"><img src="music/img/m_jazz.webp" alt="" style="object-position:50% 32%"><b>ז׳אנרים ותת־תרבויות</b></a><p class="hwc" id="wc-music">29 ז׳אנרים</p></li>
     <li class="hworld"><a class="hwt" href="#mtypes"><img src="music/img/ex2_t4_0.webp" alt="" style="object-position:50% 40%"><b>סוגי שייכות</b></a><p class="hwc" id="wc-mtypes">12 סוגים</p></li>
+    <li class="hworld"><a class="hwt" href="#identity"><img src="design/img/vis/O1260718.webp" onerror="this.onerror=null;this.src='design/img/vis/O1260718.webp'" alt="" style="object-position:50% 45%"><b>זהות מוזיקלית</b></a><p class="hwc" id="wc-identity">6 סוגי סימנים</p></li>
     <li class="hworld"><a class="hwt" href="#channels"><img src="music/img/ex2_c3_0.webp" alt="" style="object-position:50% 50%"><b>ערוצי האזנה</b></a><p class="hwc" id="wc-channels">9 ערוצים</p></li>
     <li class="hworld"><a class="hwt" href="#sound"><img src="design/img/s_silence.webp" alt="" style="object-position:50% 50%"><b>מושגי סאונד</b></a><p class="hwc" id="wc-sound">15 מושגים</p></li>
     <li class="hworld"><a class="hwt" href="#mhistory"><img src="music/img/ev_jazz_mintons.webp" alt="" style="object-position:50% 45%"><b>היסטוריה</b></a><p class="hwc" id="wc-mhistory">29 אירועים</p></li>
@@ -1277,6 +1288,11 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   <section class="dsec" id="mh-timeline"><h3>ציר הזמן</h3><div id="mtl"><div class="empty">טוען…</div></div></section>
   <section class="dsec" id="mh-notes"><h3>רקע שאין לו תאריך</h3><p class="small" id="mtlu"></p></section>
 </div></section>
+<section class="view" id="v-identity" hidden><div class="wrap">
+  <h2 class="pgh">זהות מוזיקלית</h2>
+  <div id="idres"><div class="empty">טוען…</div></div>
+</div></section>
+
 <section class="view" id="v-mtypes" hidden><div class="wrap">
   <h2 class="pgh">סוגי שייכות במוזיקה</h2>
   <p class="lead">12 סוגי מוזיקה ואיזו שייכות כל אחד יוצר, מהטבלה שלך ב"מחקר ד׳ תרגיל 2" (עמוד 3). הטקסט שלך כפי שהוא. הקישורים לדוגמאות נבדקו מול יוטיוב.</p>
@@ -2191,6 +2207,39 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   $('#btq').addEventListener('input',e=>{BT.q=e.target.value;btRender()});$('#btcol').addEventListener('change',e=>{BT.col=e.target.value;btRender()});
   fetch('music/belonging.json',{cache:'no-cache'}).then(r=>r.json()).then(btRender).catch(()=>{$('#btres').innerHTML='<div class="empty">לא הצלחתי לטעון את הטבלה.</div>'});
 
+  /* 2026-12-29: musical identity. Her six kinds of signs, sourced claims and examples, and a side by side view of genres. Data: music/belonging.json, key identity */
+  let IDD=null,IDC='cultural',IDSONG=null;const IDG=new Set(['reggae','punk']);
+  const idQ=c=>`<details class="idq"><summary>מה המקור אומר</summary><q dir="ltr" lang="en">${esc(c.quote)}</q><a class="small" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.src)}</a></details>`;
+  const idClaim=c=>`<li><p>${esc(c.text)}</p><span class="fsum">${tg(c.ev,c.o)}</span>${idQ(c)}</li>`;
+  const idEx=x=>{const g=MUS.find(m=>m.id===x.g);return `<figure class="idex"><img src="${esc(x.img)}"${x.img_local?` onerror="this.onerror=null;this.src='${esc(x.img_local)}'"`:''} alt="${esc(x.text)}" loading="lazy"><figcaption><p>${esc(x.text)}</p><span class="fsum">${tg(x.ev,x.o)}</span>${idQ(x)}${g?`<a class="small" href="#music/${g.id}" data-go="1">לדף הז׳אנר ${esc(g.he)} ←</a>`:''}</figcaption></figure>`};
+  /* which existing fields and items of a genre are shown under each kind of sign. This grouping is a suggestion and is tagged so on the page */
+  const IDMAP={cultural:{f:['symbols','language'],d:['symbols']},sonic:{f:[],d:['tech'],s:1},aesthetic:{f:['colours','fashion'],d:['colour','typo','graph']},material:{f:[],d:['prod']},ritual:{f:['spaces'],d:['move']},values:{f:['ideology','boundaries'],d:[]}};
+  function idCell(g,t){const m=IDMAP[t.id],F=m.f.filter(k=>g.fields[k]&&g.fields[k].text).map(k=>`<li><b class="small">${esc((MF.find(x=>x[0]===k)||[,k])[1])}</b><p>${esc(g.fields[k].text)}</p><span class="fsum">${tg(fieldEv(g.fields[k]),g.added?'ext':'int')}</span></li>`);
+    const S=m.s&&IDSONG?IDSONG.filter(x=>x.g===g.id).slice(0,2).map(x=>`<li><b class="small">להאזנה</b><p>${x.yt?`<a href="https://www.youtube.com/watch?v=${esc(x.yt)}" target="_blank" rel="noopener">${esc(x.artist)}, ${esc(x.song)}</a>`:`${esc(x.artist)}, ${esc(x.song)}`}</p></li>`):[];
+    const E=[];m.d.forEach(d=>{const x=((VSD||{}).ext||[]).find(o=>o.g===g.id&&o.dim===d);if(x&&E.length<2)E.push(`<li class="idmini">${x.img?`<img src="${esc(x.img)}"${x.img_local?` onerror="this.onerror=null;this.src='${esc(x.img_local)}'"`:''} alt="" loading="lazy">`:''}<div><p>${esc(x.text)}</p><span class="fsum">${tg(x.ev||'est','ext')}</span> <a class="small" href="${esc(x.url)}" target="_blank" rel="noopener">למקור</a></div></li>`)});
+    const L=[...F,...S,...E];return L.length?`<ul>${L.join('')}</ul>`:'<p class="small gap">אין עדיין מידע באתר</p>'}
+  function idCmp(){const el=$('#idcmp');if(!el||!IDD)return;const G=[...IDG].map(i=>MUS.find(g=>g.id===i)).filter(Boolean);
+    $('#idpick').innerHTML=MUS.map(g=>`<button type="button" class="chip" data-idg="${g.id}" aria-pressed="${IDG.has(g.id)}"${!IDG.has(g.id)&&IDG.size>=3?' disabled':''}>${esc(g.he)}</button>`).join('');
+    $('#idcnt').textContent=G.length?`נבחרו ${G.length} מתוך 3`:'לא נבחר ז׳אנר';
+    el.innerHTML=G.length?IDD.types.map(t=>`<section class="idrow"><h4>${esc(t.name)}</h4><div class="idcols" style="--n:${G.length}">${G.map(g=>`<div class="idcell"><h5>${esc(g.he)}</h5>${idCell(g,t)}</div>`).join('')}</div></section>`).join(''):'<div class="empty">בחרי ז׳אנר אחד עד שלושה.</div>'}
+  function idSel(id){if(id&&IDD&&IDD.types.some(t=>t.id===id))IDC=id;document.querySelectorAll('#idtabs [role=tab]').forEach(b=>{const on=b.dataset.idt===IDC;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});document.querySelectorAll('.idpanel').forEach(p=>p.hidden=p.id!=='id-'+IDC)}
+  function idRender(){if(!IDD)return;const T=IDD.types,def=((CON||[]).find(c=>c.id==='musical_identity')||{});
+    $('#idres').innerHTML=`<p class="lead">${def.def_?`${esc(def.def_)} <a href="#concepts/c-musical_identity" data-go="1">למושג המלא ←</a>`:''}</p>${def.def_?`<p class="small">${tg('pre','int')} ההגדרה מתוך המחקר שלך, תרגיל 3</p>`:''}
+    <section class="dsec" id="id-how"><h3>איך מוזיקה הופכת לסימן של זהות</h3><ul class="idclaims">${IDD.intro.map(idClaim).join('')}</ul></section>
+    <section class="dsec" id="id-types"><h3>שישה סוגי סימנים</h3><p class="small">${tg('pre','int')} הרשימה היא שלך. בחירה בסוג מציגה מה המחקר אומר עליו ודוגמאות עם מקור.</p>
+      <div id="idtabs" role="tablist" aria-label="סוגי סימנים">${T.map((t,i)=>`<button type="button" role="tab" id="idt-${t.id}" data-idt="${t.id}" aria-controls="id-${t.id}">${(x=>`<img src="${esc(x.img)}"${x.img_local?` onerror="this.onerror=null;this.src='${esc(x.img_local)}'"`:''} alt="">`)(t.id==='material'?t.ex[1]:t.ex[0])}<span><i>${i+1}</i><b>${esc(t.name)}</b><small>${esc(t.short)}</small></span></button>`).join('')}</div>
+      ${T.map((t,i)=>`<article class="idpanel" id="id-${t.id}" role="tabpanel" aria-labelledby="idt-${t.id}" tabindex="0" hidden><h3>${esc(t.name)}</h3><p class="idscope">${esc(t.scope)} <span class="small">${tg('hyp','')} הניסוח שלי, אושר על ידך</span></p>
+        <h4>מה המחקר אומר</h4><ul class="idclaims">${t.claims.map(idClaim).join('')}</ul>
+        <h4>דוגמאות <span class="small">${t.ex.length}</span></h4><div class="idgrid">${t.ex.map(idEx).join('')}</div>
+        <div class="idnext">${i?`<button type="button" class="chip" data-idt="${T[i-1].id}">→ ${esc(T[i-1].name)}</button>`:'<span></span>'}${i<T.length-1?`<button type="button" class="chip" data-idt="${T[i+1].id}">${esc(T[i+1].name)} ←</button>`:''}</div></article>`).join('')}</section>
+    <section class="dsec" id="id-multi"><h3>${esc(IDD.multi.title)}</h3><p class="small">${esc(IDD.multi.intro)}</p><div class="idgrid">${IDD.multi.ex.map(idEx).join('')}</div></section>
+    <section class="dsec" id="id-compare"><h3>השוואה בין ז׳אנרים לפי סימנים</h3><p class="small">בחרי עד שלושה ז׳אנרים כדי לראות את הסימנים שלהם זה לצד זה. המידע כבר נמצא באתר. ${tg('hyp','')} החלוקה שלו לששת הסוגים היא הצעה שלי, ולא מופיעה במקורות.</p><p class="small" id="idcnt" aria-live="polite"></p><div id="idpick" role="group" aria-label="בחירת ז׳אנרים"></div><div id="idcmp"></div></section>`;
+    idSel();idCmp()}
+  document.addEventListener('click',e=>{const t=e.target.closest('[data-idt]');if(t){idSel(t.dataset.idt);history.replaceState(history.state,'','#identity/id-'+IDC);if(t.closest('.idnext')){const h=$('#idt-'+IDC);h.focus({preventScroll:true});$('#id-types').scrollIntoView({block:'start'})}return}
+    const g=e.target.closest('[data-idg]');if(g){const k=g.dataset.idg;IDG.has(k)?IDG.delete(k):IDG.size<3&&IDG.add(k);idCmp();const b=document.querySelector(`[data-idg="${k}"]`);if(b)b.focus({preventScroll:true})}});
+  document.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.closest('#idtabs [role=tab]');if(!t||!IDD)return;const L=IDD.types.map(x=>x.id),i=L.indexOf(IDC);let n=e.key==='ArrowLeft'?i+1:e.key==='ArrowRight'?i-1:e.key==='Home'?0:e.key==='End'?L.length-1:null;if(n===null)return;e.preventDefault();idSel(L[(n+L.length)%L.length]);$('#idt-'+IDC).focus()});
+  Promise.all([fetch('music/belonging.json',{cache:'no-cache'}).then(r=>r.json()),fetch('music/songs.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({songs:[]}))]).then(([b,so])=>{IDD=b.identity;IDSONG=so.songs;const go=()=>{idRender();const h=location.hash.split('/');if(h[0]==='#identity'&&h[1])idSel(h[1].replace(/^id-/,''))};const ready=()=>MUS.length&&CON&&CON.length&&VSD;let k=0,shown=false;const t=setInterval(()=>{k++;if(ready()){clearInterval(t);go()}else if(k>=15&&!shown){shown=true;go()}else if(k>150)clearInterval(t)},200)}).catch(()=>{$('#idres').innerHTML='<div class="empty">לא הצלחתי לטעון את הדף.</div>'});
+
   /* her table, "מחקר ד׳ תרגיל 2" p.7: listening channels */
   const CH={mode:'cards',q:''};let CHD=null;
   function chRender(D){if(D){CHD=D;hs('wc-channels',`${D.channels.length} ערוצים`)}if(!CHD)return;const C=CHD.cols,F=['led','need','miss','now','bel'];
@@ -2306,7 +2355,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
     if(XEXT){XEXT.th.events.forEach(e=>add('tea','היסטוריה של התה',e.when+' · '+e.t,e.t+' '+e.x,'#history'));XEXT.rit.rituals.forEach(r=>add('tea','טקסים',r.he,r.he+' '+r.text+' טקס','#utensils/rit-'+r.id));
       XEXT.ut.cultures.forEach(c=>{add('tea','טקסים וכלים',c.he,c.he+' '+(c.lead||''),'#utensils/u-'+c.id);c.items.forEach((i,n)=>add('tea','כלי תה',i.he,i.he+' '+i.text+' כלי','#utensils/u-'+c.id+'-'+n))});
       XEXT.mh.events.forEach(e=>add('music','היסטוריה',e.when+' · '+e.t,e.t+' '+e.x,'#mhistory'));
-      (XEXT.bt.types||[]).forEach(t=>add('music','סוגי שייכות',t.name,btTxt(t),'#mtypes/bt-'+t.id));(XEXT.ch.channels||[]).forEach(c=>add('music','ערוצי האזנה',c.type,[c.type,c.ex,c.led,c.need,c.miss,c.now,c.bel].join(' '),'#channels/ch-'+c.id))}
+      (XEXT.bt.types||[]).forEach(t=>add('music','סוגי שייכות',t.name,btTxt(t),'#mtypes/bt-'+t.id));((XEXT.bt.identity||{}).types||[]).forEach(t=>add('music','זהות מוזיקלית',t.name,[t.name,t.short,t.scope,...t.claims.map(c=>c.text),...t.ex.map(c=>c.text)].join(' '),'#identity/id-'+t.id));(XEXT.ch.channels||[]).forEach(c=>add('music','ערוצי האזנה',c.type,[c.type,c.ex,c.led,c.need,c.miss,c.now,c.bel].join(' '),'#channels/ch-'+c.id))}
     (MUS||[]).forEach(g=>add('music','ז׳אנרים',g.he,[g.he,...MF.map(([k])=>(g.fields[k]||{}).text||'')].join(' '),'#music/'+g.id));
     if(DES){(DES.sound.rows||[]).forEach(r=>add('sound','מושגי סאונד',r.he,[r.he,r.en,r.def_,r.own,'צליל'].join(' '),'#sound'));
       ['elements','principles','colour_theory','gestalt'].forEach(k=>(DES[k].rows||[]).forEach(r=>add('design','יסודות ועקרונות',r.he,[r.he,r.en,r.def_,r.own].join(' '),'#design')));
@@ -2714,7 +2763,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   function hs(id,t){const e=document.getElementById(id);if(e)e.textContent=t}
   /* routing */
   let RTK=0;
-  const VIEWS=['home','w-tea','w-music','w-design','catalog','music','mhistory','mtypes','channels','sound','design','dvisual','movements','cworks','concepts','links','machine','process','history','utensils','sources'];
+  const VIEWS=['home','w-tea','w-music','w-design','catalog','music','mhistory','mtypes','identity','channels','sound','design','dvisual','movements','cworks','concepts','links','machine','process','history','utensils','sources'];
   /* old addresses that moved: the rituals now live with the utensils */
   function moved(){if(/^#history\/rituals$/.test(location.hash)){try{history.replaceState(null,'','#utensils/rit-japan')}catch(e){location.replace('#utensils/rit-japan')}}
     if(/^#cworks\/?$/.test(location.hash)){try{history.replaceState(null,'','#concepts/ct-works-other')}catch(e){}}}
@@ -2731,7 +2780,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
     const back=snapTo&&snapTo.st;const tk=++RTK;
     const full=(location.hash||'#home').slice(1);const [v,tgt,sub]=full.split('/');const cur=VIEWS.includes(v)?v:'home',from=PCUR;PCUR=cur;
     let same=false,main=false;if(cur==='links'){const p=lpOf(tgt);same=from==='links'&&LP===p;main=!tgt||tgt===LPM[p];lpShow(p)}
-    const TAB={'w-tea':'tea','w-music':'music','w-design':'design',catalog:'tea',process:'tea',history:'tea',utensils:'tea',mhistory:'music',mtypes:'music',channels:'music',sound:'music',movements:'design',dvisual:'design',cworks:'concepts',machine:'links'};VIEWS.forEach(x=>{$('#v-'+x).hidden=x!==cur});document.querySelectorAll('.tabs a').forEach(t=>{if(t.id==='t-'+(TAB[cur]||cur))t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+    const TAB={'w-tea':'tea','w-music':'music','w-design':'design',catalog:'tea',process:'tea',history:'tea',utensils:'tea',mhistory:'music',mtypes:'music',identity:'music',channels:'music',sound:'music',movements:'design',dvisual:'design',cworks:'concepts',machine:'links'};VIEWS.forEach(x=>{$('#v-'+x).hidden=x!==cur});document.querySelectorAll('.tabs a').forEach(t=>{if(t.id==='t-'+(TAB[cur]||cur))t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
     const g=cur==='music'&&tgt&&MUS.find(x=>x.id===tgt);
     let cel=tgt;if(back){restore(snapTo)}
     else if(cur==='links')lpState(tgt,sub)
@@ -2739,6 +2788,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
     else if(g){mcur=tgt;MS.mode='full';musRender()}
     else if(cur==='music'&&MS.mode==='full'){MS.mode=MS.last||'cards';if(MUS.length)musRender()}
     areaNav(cur);cwRender();announceView(cur,main?'':tgt,back);setTimeout(outline,400);setTimeout(outline,1500);if(cur==='home'){setTimeout(hHome,800);setTimeout(hHome,3500)}
+    if(cur==='identity')idSel((tgt||'').replace(/^id-/,''));
     if(back)return;
     if(!((same&&!main)||(from===cur&&(cur==='machine'||(cur==='concepts'&&!cel)))))window.scrollTo(0,0);
     if(cur==='machine'||(cur==='concepts'&&!cel)||main)return;
@@ -2813,7 +2863,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
     dlgScr().scrollTop=0}).observe($('#dlgBody'),{childList:true});
   $('#dlg').addEventListener('click',e=>{const b=e.target.closest('.dback');if(!b||b.dataset.navback)return;e.stopPropagation();const p=DST.pop();if(!p)return;DSKIP=true;$('#dlgBody').replaceChildren(...p.n);dlgScr().scrollTop=p.y});
   /* UX 2026-12-19: one search for the whole system. Since 2026-12-26 its bar sits beside the main menu on every page. The index is read only: the catalog and the genres come from the data, and every anchored card comes from the pages themselves. */
-  const GAREA={catalog:'תה, קטלוג חומרי גלם',process:'תה, עיבוד התה',utensils:'תה, טקסים וכלים',history:'תה, היסטוריה',music:'מוזיקה, ז׳אנרים ותת־תרבויות',mtypes:'מוזיקה, סוגי שייכות',channels:'מוזיקה, ערוצי האזנה',sound:'מוזיקה, מושגי סאונד',design:'עיצוב, יסודות ועקרונות',dvisual:'עיצוב, שפה חזותית לפי ז׳אנר',movements:'עיצוב, היסטוריה ותנועות',concepts:'מושגים',links:'הצלבות ומסקנות',sources:'מקורות ושיטה'};
+  const GAREA={catalog:'תה, קטלוג חומרי גלם',process:'תה, עיבוד התה',utensils:'תה, טקסים וכלים',history:'תה, היסטוריה',music:'מוזיקה, ז׳אנרים ותת־תרבויות',mtypes:'מוזיקה, סוגי שייכות',identity:'מוזיקה, זהות מוזיקלית',channels:'מוזיקה, ערוצי האזנה',sound:'מוזיקה, מושגי סאונד',design:'עיצוב, יסודות ועקרונות',dvisual:'עיצוב, שפה חזותית לפי ז׳אנר',movements:'עיצוב, היסטוריה ותנועות',concepts:'מושגים',links:'הצלבות ומסקנות',sources:'מקורות ושיטה'};
   const GORDER=Object.keys(GAREA);
   const gnorm=t=>String(t||'').toLowerCase().replace(/[\u0591-\u05C7]/g,'').replace(/[׳'`´״"]/g,'').replace(/[־\-–]/g,' ').replace(/\s+/g,' ').trim();
   let GIDX=[];const GOPEN=new Set();
@@ -2824,7 +2874,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
     CON.forEach(c=>push('concepts',c.he,[c.en,c.def_,c.thinker].filter(Boolean).join(' '),'#concepts/c-'+c.id,(c.ev||cwork(c.id)[0]||{}).img));
     if(CON.length){CTH.forEach(t=>push('concepts',t[1],'','#concepts/ct-'+t[0]));push('concepts','עבודות שאספת','','#concepts/works');push('concepts','עבודות מהמחקר שלך בלי מושג','','#concepts/ct-works-other')}
     document.querySelectorAll('#v-links .lpg').forEach(p=>{if(LPM[p.dataset.lp])push('links',p.querySelector('h2').textContent,[...p.querySelectorAll('h3')].filter(h=>!h.closest('#x-gprof,#x-sel')).map(h=>h.textContent).join(' ').slice(0,400),'#links/'+LPM[p.dataset.lp])});XTH.forEach(t=>push('links',t[1],'','#links/th-'+t[0]));
-    ['mtypes','channels','design','dvisual','movements','concepts','history','utensils','links','sources','sound','process'].forEach(v=>{const V=document.getElementById('v-'+v);if(!V)return;
+    ['mtypes','identity','channels','design','dvisual','movements','concepts','history','utensils','links','sources','sound','process'].forEach(v=>{const V=document.getElementById('v-'+v);if(!V)return;
       V.querySelectorAll('[id]').forEach(el=>{if(el.closest('.pgnav,dialog,nav,form,#x-gprof,#x-sel')||(v==='concepts'&&/^(c|ct|w)-/.test(el.id)))return;const hd=el.querySelector('h3,h4,h5');if(!hd||hd.closest('[id]')!==el)return;
         let t=hd.textContent.replace(/\s+/g,' ').trim().replace(/(פתיחה|סגירה)$/,'').trim().replace(/^\d{2}(?=\D)/,'');const t2=/[־\-']\d+$/.test(t)?t:t.replace(/\s*\(?\d+\)?$/,'').trim();if(t2.length>1)t=t2;
         const im=[...el.querySelectorAll('img')].find(x=>x.closest('[id]')===el);push(v,t,(el.textContent||'').replace(/\s+/g,' ').slice(0,300),'#'+v+'/'+el.id,im&&im.getAttribute('src'))})});
@@ -2874,7 +2924,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   /* UX 2026-12-19: wayfinding. One list of areas and their pages drives the menu under the main menu; long pages get a sticky "on this page" bar with counts and scroll-spy. */
   const AREAS=[
     {id:'tea',pages:[['catalog','קטלוג חומרי גלם'],['process','עיבוד התה'],['utensils','טקסים וכלים'],['history','היסטוריה']]},
-    {id:'music',pages:[['music','ז׳אנרים ותת־תרבויות'],['mtypes','סוגי שייכות'],['channels','ערוצי האזנה'],['sound','מושגי סאונד'],['mhistory','היסטוריה']]},
+    {id:'music',pages:[['music','ז׳אנרים ותת־תרבויות'],['mtypes','סוגי שייכות'],['identity','זהות מוזיקלית'],['channels','ערוצי האזנה'],['sound','מושגי סאונד'],['mhistory','היסטוריה']]},
     {id:'design',pages:[['design','יסודות ועקרונות'],['dvisual','שפה חזותית לפי ז׳אנר'],['movements','היסטוריה ותנועות']]},
     {id:'links',pages:[['links/x-research','ממצאים מחקריים'],['links/x-interp','פרשנות והשערות'],['links/x-shared','נתונים משותפים'],['links/x-trans','סאונד ועיצוב'],['links/x-genre','לפי ז׳אנר'],['links/x-hist','היסטוריה'],['machine','מכונת התה']]}];
   const setHdr=()=>{const t=document.querySelector('.top');if(t){const st=getComputedStyle(t).position;document.documentElement.style.setProperty('--hdrh',(st==='sticky'||st==='fixed'?t.offsetHeight:0)+'px')}};
@@ -2885,7 +2935,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
   document.addEventListener('scroll',e=>{if(e.target!==document&&e.target.matches&&e.target.matches(FADE))fadeX()},{capture:true,passive:true});addEventListener('resize',()=>fadeX());
   function areaNav(cur){const nav=document.getElementById('areanav');if(!nav)return;if(cur==='links')cur='links/'+(LPM[LP]||'');const a=AREAS.find(x=>x.pages.some(p=>p[0]===cur));
     if(!a){nav.hidden=true;nav.innerHTML=''}else{nav.hidden=false;nav.innerHTML=a.pages.map(([v,l])=>`<a href="#${v}"${v===cur?' aria-current="page"':''}>${l}</a>`).join('');toView(nav,nav.querySelector('[aria-current]'))}toView(document.querySelector('.tabs'),document.querySelector('.tabs [aria-current]'));setHdr();fadeX()}
-  const OUT={music:'#mgenre .gp-sec',mtypes:'article.btc',channels:'article.btc',dvisual:'article.btc',movements:'section.dsec',links:'.lpg:not([hidden]) section.lsec',process:'h3.pgh,h3.h3',history:'section.dsec',sources:'section.dsec'};
+  const OUT={music:'#mgenre .gp-sec',mtypes:'article.btc',identity:'section.dsec',channels:'article.btc',dvisual:'article.btc',movements:'section.dsec',links:'.lpg:not([hidden]) section.lsec',process:'h3.pgh,h3.h3',history:'section.dsec',sources:'section.dsec'};
   let outSig='';
   const curView=()=>((location.hash||'#home').slice(1).split('/')[0])||'home';
   document.querySelector('.skiplink')?.addEventListener('click',e=>{e.preventDefault();const v=document.querySelector('section.view:not([hidden])');const t=(v&&[...v.querySelectorAll('h2')].find(h=>h.offsetParent))||document.getElementById('main-content');if(t&&!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus();t.scrollIntoView({block:'start'})});
@@ -3292,7 +3342,7 @@ body.hcompact .navrow .tsearch{min-height:36px;padding-block:4px}
     else if(u==='music/history.json')each(j.events,e=>setGo(e,/^#/.test(e.go||'')?e.go:'#mhistory'));
     else if(u==='music/songs.json')each(j.songs,x=>setGo(x,'#music/'+x.g));
     else if(u==='music/periods.json')Object.entries(j).forEach(([g,a])=>each(a,x=>setGo(x,'#music/'+g)));
-    else if(u==='music/belonging.json')each(j.types,t=>setGo(t,'#mtypes/bt-'+t.id));
+    else if(u==='music/belonging.json'){each(j.types,t=>setGo(t,'#mtypes/bt-'+t.id));const d=j.identity||{};setGo(d,'#identity');each(d.types,t=>setGo(t,'#identity/id-'+t.id));if(d.multi)setGo(d.multi,'#identity/id-multi')}
     else if(u==='music/channels.json')each(j.channels,t=>setGo(t,'#channels/ch-'+t.id));
     else if(u==='design/design.json')Object.entries(j).forEach(([k,o])=>{if(k==='movements')each(o.rows,r=>setGo(r,r.id?'#movements/'+r.id:'#movements'));else if(DGO[k])setGo(o,DGO[k])});
     else if(u==='concepts/concepts.json')each(j,c=>setGo(c,'#concepts/c-'+c.id));

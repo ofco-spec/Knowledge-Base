@@ -710,5 +710,535 @@
     }
    ]
   }
- ]
+ ],
+ "identity": {
+  "title": "זהות מוזיקלית",
+  "list_from": "רשימת ששת הסוגים היא שלך, 29 בדצמבר 2026",
+  "intro": [
+   {
+    "text": "אנשים זרים מספרים זה לזה איזו מוזיקה הם אוהבים כדי לסמן מי הם ומה חשוב להם.",
+    "quote": "For instance, strangers exchange music preferences to signal their identities, values, and preferences.",
+    "src": "Appearance Reveals Music Preferences, Personality and Social Psychology Bulletin, גישה פתוחה, CC BY 4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606002/",
+    "ev": "est",
+    "o": "ext"
+   },
+   {
+    "text": "מוזיקה פועלת לעיתים קרובות כמו תג זהות, ונבנות סביבה קבוצות של טעם משותף.",
+    "quote": "often acting as \"badges of identity\" and seeds for \"taste cultures,\" or social groups defined by shared preferences across multiple domains",
+    "src": "Appearance Reveals Music Preferences, Personality and Social Psychology Bulletin, גישה פתוחה, CC BY 4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606002/",
+    "ev": "est",
+    "o": "ext"
+   },
+   {
+    "text": "סימן פועל כשחלק מייצג את השלם. שיר, ז׳אנר או סגנון של מקום או קבוצה יכולים להצביע על אותו מקום או על אותה קבוצה.",
+    "quote": "a song, genre, or style that is part of the practices of a particular region or social group can index that region or group.",
+    "src": "Thomas Turino, Peircean Phenomenology and Musical Experience, Karpa 5, California State University, Los Angeles",
+    "url": "https://www.calstatela.edu/sites/default/files/turino.pdf",
+    "ev": "pre",
+    "o": "ext"
+   }
+  ],
+  "types": [
+   {
+    "id": "cultural",
+    "name": "סימנים תרבותיים",
+    "short": "שורשים, מורשת, שפה וסמלים של קבוצה",
+    "scope": "מה שמחבר את המוזיקה למקום, למוצא, לדת או להיסטוריה של קבוצה.",
+    "claims": [
+     {
+      "text": "מוזיקה מחזקת תנועות חברתיות. המילים והסגנון משקפים חוויות של קבוצות, לעיתים קרובות מודרות, ועוזרים להן לבטא זהות.",
+      "quote": "Songs' lyrical themes and stylistic patterns have reflected the experiences of (often marginalized) social groups throughout history, thereby helping people to develop, express, and reinforce their social identity",
+      "src": "Appearance Reveals Music Preferences, Personality and Social Psychology Bulletin, גישה פתוחה, CC BY 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606002/",
+      "ev": "est",
+      "o": "ext"
+     }
+    ],
+    "ex": [
+     {
+      "g": "reggae",
+      "text": "כובע בצבעי הרסטפרי, אדום, צהוב וירוק. לפי בריטניקה, הרגאיי והרסטפרי קשורים בנושאים של שוויון זכויות וצדק.",
+      "quote": "Both originating in Jamaica, reggae and the Rastafarian movement are connected through shared themes of equal rights, justice, and the mystical consciousness of kumina, an earlier Jamaican religious tradition that ritualized communication with ancestors.",
+      "src": "תמונה מ־V&A, כובע, לא ידוע, 1994, B.430-1994 (\"Rastafarian peaked cap of eight-gored construction, made of black wool\"), © Victoria and Albert Museum, London, https://collections.vam.ac.uk/item/O38415/. טקסט מ־Encyclopaedia Britannica, \"reggae\"",
+      "url": "https://www.britannica.com/art/reggae",
+      "ev": "pre",
+      "o": "ext",
+      "img": "design/img/vis/O38415.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O38415.webp"
+     },
+     {
+      "g": "reggae",
+      "text": "מערכת הסאונד Count Shelly במועדון Four Aces בלונדון, 1974. מהגרים מהאיים הקריביים הביאו את רעיון הסאונד סיסטם מג׳מייקה ללונדון בשנות ה־60.",
+      "quote": "British Caribbean migrants brought the sound system concept to London in the 1960s",
+      "src": "V&A, 4 Aces Club, Count Shelly Sound System, Hackney (Photograph, 1974), E.1490-2010, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1178681/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1178681.webp",
+      "cap": ""
+     },
+     {
+      "g": "hiphop",
+      "text": "בי־בויז בבריקסטון, 1987. לפי ה־V&A, הסגנון נתפס לעיתים קרובות כביטוי מודרני של תודעה שחורה, וזה נראה בחולצה עם דמותו של מלקולם אקס.",
+      "quote": "It was often seen as a modern expression of black consciousness, which can be appreciated in the T-shirt featuring the African American activist Malcolm X worn by one of the Islam B-Boys.",
+      "src": "V&A, Islam B-Boys - Brixton (Photograph, 1987), E.111-2012, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1243177/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1243177.webp",
+      "cap": ""
+     },
+     {
+      "g": "kpop",
+      "text": "שמלה בסגנון פאנק שמכוסה בקטעים מההמנון הקוריאני בכתב יד, של המעצבת באלקו, 2022.",
+      "quote": "These garments reflect her wish for the K-pop industry to burst free from its restrictive idol system to go global in a punk, anarchic style.",
+      "src": "V&A, K-POP!! K-PUNK!! (Dress, 2022), FE.407-2022",
+      "url": "https://collections.vam.ac.uk/item/O1728330/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1728330.webp",
+      "cap": ""
+     }
+    ]
+   },
+   {
+    "id": "sonic",
+    "name": "סימנים צליליים",
+    "short": "מקצב, גוון, קול וכלי נגינה",
+    "scope": "מה ששומעים, ושאפשר לזהות לפיו ז׳אנר, מקום או קבוצה עוד לפני שרואים משהו.",
+    "claims": [
+     {
+      "text": "קטע של רבע שנייה מספיק כדי להבחין בז׳אנר, בסגנון וברגש, גם בלי לזהות את השיר.",
+      "quote": "musical information concerning genre, style, perceived emotional content, and decade of release, after hearing segments as short as 250 to 300 ms, even if they cannot correctly identify it.",
+      "src": "Did you hear the vocalist? Differences in processing between short segments of familiar and unfamiliar music (2018), University of Texas at Dallas",
+      "url": "https://labs.utdallas.edu/mpac/files/2021/03/did-you-hear-the-vocalist-2018.pdf",
+      "ev": "est",
+      "o": "ext"
+     },
+     {
+      "text": "זהירות. מאזינים מייחסים לגוון של קול גזע ומוצא, והספר מראה שזו הנחה של המאזין ולא תכונה של הקול.",
+      "quote": "build on work from music theory, the scientific and material aspects of timbre, and voice studies in order to debunk myths about race as an essential category.",
+      "src": "Nina Sun Eidsheim, The Race of Sound, Duke University Press, גישה פתוחה, CC BY-NC-ND 3.0 US",
+      "url": "https://library.oapen.org/handle/20.500.12657/22281",
+      "ev": "pre",
+      "o": "ext"
+     }
+    ],
+    "ex": [
+     {
+      "g": "reggae",
+      "text": "ג׳ה שאקה, מפעיל סאונד סיסטם, צפון לונדון, שנות ה־90. הוא השתמש בקווי בס ובהגברה כדי שהקהל ממש ירגיש את המוזיקה.",
+      "quote": "utilising bass lines and amplification technology to manipulate recorded melodies so that revellers could literally feel the music.",
+      "src": "V&A, Jah Shaka Sound System (Photograph, 1990s), S.26-2025",
+      "url": "https://collections.vam.ac.uk/item/O1783722/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1783722.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O1783722.webp"
+     },
+     {
+      "g": "house",
+      "text": "הסינתסייזר Roland TB-303. הסצנה קיבלה את השם \"אסיד האוס\" על שם הצליל המבעבע שלו.",
+      "quote": "The scene was dubbed “acid house,” after the seething, burbling “acid” sound produced by the 303 bass synthesizer and prominently featured on Chicago house records.",
+      "src": "Encyclopaedia Britannica, \"electronic dance music\"",
+      "url": "https://www.britannica.com/art/electronic-dance-music",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/cm/cm_house_tb303.webp",
+      "cap": "[לא אומת, מ־Wikimedia Commons] התמונה: \"Roland TB-303 Panel\" מ־Wikimedia Commons, צילום Steve Sims, רישיון CC0. להמחשה בלבד.",
+      "img_local": "design/img/vis/cm/cm_house_tb303.webp"
+     },
+     {
+      "g": "drum_and_bass",
+      "text": "Paradox בהופעה, 2014. הדראם אנד בייס המוקדם נבנה בעיקר על סמפלר, עם מקצבים שנדגמו מתקליטי סול ופאנק.",
+      "quote": "The early development of drum ‘n’ bass was almost exclusively dependent on the use of digital music production technologies, especially the sampler. … uses keyboards and computer software to trigger often complex sequences of sampled break-beats",
+      "src": "Chris Christodoulou, Bring the Break-Beat Back! Authenticity and the Politics of Rhythm in Drum ‘n’ Bass, Dancecult 12(1), 2020, עמ׳ 3 עד 21, doi 10.12801/1947-5403.2020.12.01.08. התמונה, איור 3 באותו מאמר, עמ׳ 14, צילום James Burns. כתב העת ברישיון CC BY-NC-SA",
+      "url": "https://dj.dancecult.net/index.php/dancecult/article/view/1153",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/eu/dancecult_paradox_2014.webp",
+      "cap": "Paradox בהופעה חיה, Sun and Bass, סרדיניה, 2014. צילום James Burns.",
+      "img_local": "design/img/vis/eu/dancecult_paradox_2014.webp"
+     },
+     {
+      "g": "bomba_reggaeton",
+      "text": "בבומבה יש שישה־עשר מקצבים, והם קובעים את קצב השירה והריקוד.",
+      "quote": "As a result, bomba now has sixteen different rhythms. The rhythms mark the pace of the singing and dance.",
+      "src": "\"Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms\", Smithsonian Folkways Recordings (Soundscapes)",
+      "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/cm/cm_bomba_caborojo.webp",
+      "cap": "[לא אומת, מ־Wikimedia Commons] התמונה: \"Puerto Rican Bomba (Refuge Week Activity 2012)\", U.S. Fish and Wildlife Service Southeast Region, מחשבון ה־Flickr של השירות דרך Wikimedia Commons, נחלת הכלל. מתופפים על תופי חבית ורקדנית בחצאית רחבה, Cabo Rojo National Wildlife Refuge, פוארטו ריקו, 2012.",
+      "img_local": "design/img/vis/cm/cm_bomba_caborojo.webp"
+     }
+    ]
+   },
+   {
+    "id": "aesthetic",
+    "name": "סימנים אסתטיים",
+    "short": "צבע, גרפיקה, לבוש ומראה",
+    "scope": "איך זה נראה. מראה, צבעים, אותיות ודימויים שמזוהים עם סצנה.",
+    "claims": [
+     {
+      "text": "אנשים הצליחו לזהות העדפות מוזיקליות של אחרים מתוך צילום של המראה שלהם, גם כשלוגו של להקה טושטש.",
+      "quote": "After results showed that people could detect music preferences from standardized and spontaneous … we digitally blurred any explicit music preference cues in clothing (e.g., a band logo)",
+      "src": "Appearance Reveals Music Preferences, Personality and Social Psychology Bulletin, גישה פתוחה, CC BY 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606002/",
+      "ev": "pre",
+      "o": "ext"
+     },
+     {
+      "text": "בני נוער וצעירים משתמשים בלבוש ובהתנהגות כדי להעביר העדפה תת־תרבותית ולהבדיל את עצמם מאחרים.",
+      "quote": "people (especially adolescents and young adults) use clothing and behaviors to transmit subcultural preferences to differentiate themselves from others",
+      "src": "Appearance Reveals Music Preferences, Personality and Social Psychology Bulletin, גישה פתוחה, CC BY 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606002/",
+      "ev": "est",
+      "o": "ext"
+     }
+    ],
+    "ex": [
+     {
+      "g": "punk",
+      "text": "סוודר מוהר פרום של ויויאן ווסטווד ומלקולם מקלארן. לפי ה־V&A, בגד כזה קבע את אופנת הסוודרים הקרועים של הפאנק.",
+      "quote": "1976 was the heyday of the punk movement and this type of garment set the punk fashion for torn and unravelling sweaters.",
+      "src": "V&A, Jumper (Jumper, 1977-1980), T.180-1995",
+      "url": "https://collections.vam.ac.uk/item/O164868/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O164868.webp",
+      "cap": ""
+     },
+     {
+      "g": "punk",
+      "text": "חולצה של הסקס פיסטולס בעיצוב ג׳יימי ריד, בערך 1978. אותיות גזורות בסגנון מכתב כופר, שהפכו לדימוי שמגדיר את תקופת הפאנק.",
+      "quote": "the 'ransom note'-style designs which had now become part of the defining imagery of the Sex Pistols and the Punk era",
+      "src": "V&A, Anarchy in the UK (T-shirt, ca. 1978), S.793-1990, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O166086/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O166086.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O166086.webp"
+     },
+     {
+      "g": "mods",
+      "text": "חולצה סרוגה מתלבושת של מוד, בערך 1965. המודס העדיפו חליפות איטלקיות חדות ומראה נקי.",
+      "quote": "Mods favoured sharply-cut Italian suits and a streamlined, pared-down appearance",
+      "src": "V&A, Jumper (Jumper, ca. 1965), T.260-1993",
+      "url": "https://collections.vam.ac.uk/item/O98699/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O98699.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O98699.webp"
+     },
+     {
+      "g": "new_romantics",
+      "text": "הגהה של עטיפה של Culture Club, 1983. אדום, זהב וירוק על סמלים של מגדר, כהד לצבעי הרסטפרי בשיר.",
+      "quote": "The sleeve proof carries the colours red gold and green on the female, male and asexual symbols in a response to echo the rasterfarian colours featured in the song Karma Chameleon.",
+      "src": "V&A, Colour By Numbers (Record Sleeve, 1983), E.1323-1990, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O189755/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O189755.webp",
+      "cap": ""
+     }
+    ]
+   },
+   {
+    "id": "material",
+    "name": "סימנים חומריים",
+    "short": "מרצ׳נדייז, תקליטים, סיכות וחפצים",
+    "scope": "חפצים שקונים, לובשים, אוספים או מכינים, ושמחזיקים את הקשר למוזיקה גם כשהיא לא מתנגנת.",
+    "claims": [
+     {
+      "text": "תקליטים, כרטיסים וחולצות של סיבובי הופעות הופכים לאתרים של זיכרון, וקשה להפריד בין המשמעות של השיר למשמעות של החפץ.",
+      "quote": "Musical artefacts such as records (and broader categories of music-related ephemera such as ticket stubs and tour t-shirts) become sites of mnemonic resonance",
+      "src": "Taylor, \"Well-worn Grooves\": Music, Materiality, and Biographical Memory, גרסת המחבר, Birmingham City University",
+      "url": "https://www.open-access.bcu.ac.uk/9712/1/Taylor%20-%20Well%20worn%20grooves%20-%20accepted%20draft.pdf",
+      "ev": "est",
+      "o": "ext"
+     },
+     {
+      "text": "חפצים אישיים, גם פשוטים, משתתפים באופן שבו אנחנו בונים ומבינים את הזהות שלנו לאורך זמן.",
+      "quote": "the personal possessions that we surround ourselves with can play a key role in how we construct and understand identities of the self, its continuity, and its development through time.",
+      "src": "Taylor, \"Well-worn Grooves\": Music, Materiality, and Biographical Memory, גרסת המחבר, Birmingham City University",
+      "url": "https://www.open-access.bcu.ac.uk/9712/1/Taylor%20-%20Well%20worn%20grooves%20-%20accepted%20draft.pdf",
+      "ev": "est",
+      "o": "ext"
+     }
+    ],
+    "ex": [
+     {
+      "g": "",
+      "text": "חולצת סיבוב הופעות של The Jam, 1978. חולצת להקה מפרסמת הופעה שהלובש היה בה, ויכולה גם להראות נאמנות לתת־תרבות.",
+      "quote": "concert and band t-shirts can also show the wearer's allegiance to specific musical subcultures or youth movements.",
+      "src": "V&A, The Jam UK Tour T-shirt (T-shirt, late 1970s), S.612-1985, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1177256/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1177256.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O1177256.webp"
+     },
+     {
+      "g": "",
+      "text": "חולצה של King Kurt, 1985, מאוסף של אדם אחד שלבש ואסף חולצות. לפי ה־V&A, הבחירה בחולצה היא אישית, והיא פועלת כמו שלט חוצות לביש.",
+      "quote": "The choice of T-shirts is often deeply personal and subject to the wearer's individual taste, acting as a wearable billboard for their beliefs, tastes and other opinions.",
+      "src": "V&A, T-shirt (T-shirt, 1985), T.577-1997, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O301476/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O301476.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O301476.webp"
+     },
+     {
+      "g": "punk",
+      "text": "סיכה מתקופת הפאנק. בשנים 1976 עד 1984 היה חשוב לענוד על הדש נאמנות פוליטית או מוזיקלית.",
+      "quote": "During the punk and post-punk period of 1976 to 1984, it was fundamental to wear your allegiances, political or musical, on your lapel in the form of the button badge.",
+      "src": "V&A, Jamie Reid archive (Badge, Late 1970s), S.923-1990, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1152747/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1152747.webp",
+      "cap": ""
+     },
+     {
+      "g": "",
+      "text": "אבזם חגורה עם תצלום של דייוויד בואי, 1977, שעוצב כמרצ׳נדייז למעריצים.",
+      "quote": "Fan merchandise can advertise a concert the wearer has been to or show the wearer's allegiance to a specific musical subculture or youth movement.",
+      "src": "V&A, Belt buckle (Belt buckle, 1977), S.995-2010, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1172160/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1172160.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O1172160.webp"
+     },
+     {
+      "g": "northern_soul",
+      "text": "קופסת תקליטים שמעריץ קישט ביד בטיפקס, עם הלוגואים של חברות התקליטים של הנורת׳רן סול.",
+      "quote": "This record box carries the Tipp-Ex marks of a dedicated fan. It also carries the logos of popular Northern Soul record labels.",
+      "src": "V&A, Record box (Record box, 1975), T.30,:1-1995",
+      "url": "https://collections.vam.ac.uk/item/O101959/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O101959.webp",
+      "cap": ""
+     },
+     {
+      "g": "kpop",
+      "text": "באנר בעבודת יד של מעריצת קיי־פופ, 2019. כאן המעריצה יוצרת את החפץ בעצמה.",
+      "quote": "Handmade K-pop fan banner",
+      "src": "V&A, Banner  (Banner, 2019), FE.338-2022, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1728313/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1728313.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O1728313.webp"
+     }
+    ]
+   },
+   {
+    "id": "ritual",
+    "name": "סימנים התנהגותיים וטקסיים",
+    "short": "ריקוד, מחוות, הופעות ומנהגים",
+    "scope": "מה שעושים יחד, ולומדים לעשות כדי להיות חלק.",
+    "claims": [
+     {
+      "text": "תנועה משותפת לקצב מטשטשת את הגבול בין העצמי לאחר, וזה אחד ההסברים לכך שמוזיקה מחברת אנשים.",
+      "quote": "self-other merging as a consequence of inter-personal synchrony, and the release of endorphins during exertive rhythmic activities including musical interaction.",
+      "src": "Tarr, Launay ו־Dunbar (2014), Music and social bonding: \"self-other\" merging and neurohormonal mechanisms, Frontiers in Psychology, CC BY",
+      "url": "https://doi.org/10.3389/fpsyg.2014.01096",
+      "ev": "est",
+      "o": "ext"
+     },
+     {
+      "text": "השתתפות בטקסים משותפים מחזקת את הקשר של היחיד לקבוצה.",
+      "quote": "Participation in collective rituals promotes social cohesion and thereby strengthens individuals' attachments to each other and the group",
+      "src": "Verbal Synchrony and Action Dynamics in Large Groups, Frontiers in Psychology, CC BY",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5183612/",
+      "ev": "est",
+      "o": "ext"
+     },
+     {
+      "text": "בהופעה חיה שנמדדה בחיישני תנועה, מעריצים זזו מהר יותר ובתיאום חזק יותר לקצב ממאזינים ניטרליים.",
+      "quote": "Self-reported fans moved faster and exhibited greater levels of rhythmic entrainment than neutral-listeners.",
+      "src": "How Live Music Moves Us: Head Movement Differences in Audiences to Live Versus Recorded Music, Frontiers in Psychology, CC BY 4.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6336707/",
+      "ev": "pre",
+      "o": "ext"
+     }
+    ],
+    "ex": [
+     {
+      "g": "hiphop",
+      "text": "עמידת הבי־בוי, נשענים לאחור עם ידיים שלובות. Run DMC פרסמו אותה.",
+      "quote": "The B-Boy stance of leaning back with arms tightly folded was made famous by Run DMC.",
+      "src": "V&A, Islam B-Boys - Brixton (Photograph, 1987, 2011), E.111-2012",
+      "url": "https://collections.vam.ac.uk/item/O1243177/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1243177.webp",
+      "cap": ""
+     },
+     {
+      "g": "northern_soul",
+      "text": "מכנסיים שנתפרו לערבי נורת׳רן סול. הבגד שונה כדי לאפשר את הריקוד האנרגטי.",
+      "quote": "The outfits were modified to accommodate the energetic, sometimes frantic dancing which accompanied the music.",
+      "src": "V&A, Trousers (Trousers, 1975), T.940-1994, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1177055/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1177055.webp",
+      "cap": ""
+     },
+     {
+      "g": "reggae",
+      "text": "קדם־מגבר של סאונד סיסטם. בסאונד קלאש, מערכות יריבות מתחרות על הקהל בתקליטים הפופולריים והנדירים ביותר.",
+      "quote": "Rival sound systems would participate in ‘sound clashes’, where they competed to win the favour of the crowd by playing the most popular and most rare ska, rocksteady and reggae records.",
+      "src": "V&A, Pre-amplifier for a sound system (Pre-amplifier, 2024), S.527-2025",
+      "url": "https://collections.vam.ac.uk/item/O1802224/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1802224.webp",
+      "cap": ""
+     },
+     {
+      "g": "jazz",
+      "text": "הרקדנים Brothers in Jazz במועדון The Wag, 1989. בימי שני הגיעו לשם חובבי ג׳אז ורקדנים מכל הארץ.",
+      "quote": "Monday attracted jazz fans and dancers from across the country, as demonstrated by this image.",
+      "src": "V&A, Brothers in Jazz: Irven and Wayne, Monday night at the Wag (Photograph, 1989), S.1-2025",
+      "url": "https://collections.vam.ac.uk/item/O1783688/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1783688.webp",
+      "cap": "Brothers in Jazz במועדון The Wag, לונדון 1989. צילום Adam Friedman, V&A.",
+      "img_local": "design/img/vis/O1783688.webp"
+     },
+     {
+      "g": "beatles",
+      "text": "קהל נלהב בהופעה של הביטלס, שטוקהולם, 1963.",
+      "quote": "Entusiastisk publik på The Beatles konsert i Kungliga Tennishallen, Stockholm.",
+      "src": "Nordiska museet, שטוקהולם, צילום Sallstedts Bildbyrå, NMA.0041233, 26.10.1963, CC BY-NC-ND 4.0, דרך Europeana (/91625/nomu_photo_NMA0041233)",
+      "url": "https://digitaltmuseum.se/021017761241",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/eu/nordiska_beatles_audience_1963.webp",
+      "cap": "קהל בהופעה של הביטלס, שטוקהולם, 1963. Nordiska museet.",
+      "img_local": "design/img/vis/eu/nordiska_beatles_audience_1963.webp"
+     }
+    ]
+   },
+   {
+    "id": "values",
+    "name": "סימנים רגשיים וערכיים",
+    "short": "רגש, אמונות, מחאה ועמדות",
+    "scope": "מה המוזיקה אומרת על מה שמרגישים ועל מה שמאמינים בו.",
+    "claims": [
+     {
+      "text": "במחקר על תפקידי ההאזנה למוזיקה נמצאו שלושה, ויסות של מצב רוח, מודעות עצמית וקשר חברתי. הקשר החברתי דורג כפחות חשוב משני האחרים.",
+      "quote": "People listen to music to regulate arousal and mood , to achieve self-awareness , and as an expression of social relatedness .",
+      "src": "The psychological functions of music listening (2013), Frontiers in Psychology, CC BY 3.0",
+      "url": "https://doi.org/10.3389/fpsyg.2013.00511",
+      "ev": "pre",
+      "o": "ext"
+     },
+     {
+      "text": "מילים וצליל של אמנים שאנשים אוהבים נותנים מידע על הערכים המוסריים שלהם.",
+      "quote": "Results indicate that lyrics and audio features from the artists people like inform us about their morality.",
+      "src": "Soundscapes of morality: Linking music preferences and moral values through lyrics and audio (2023), PLOS ONE, CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0294402",
+      "ev": "pre",
+      "o": "ext"
+     }
+    ],
+    "ex": [
+     {
+      "g": "",
+      "text": "מעריצים בקרנבל נגד גזענות בלידס, בזמן ההופעה של The Specials, 1981. כ־30,000 איש צעדו לפני הקונצרט נגד גזענות.",
+      "quote": "30,000 people marched to the concert site to show their opposition to racial prejudice.",
+      "src": "V&A, Fans at The Northern Carnival Against Racism during The Specials' set, Potternewton Park, Leeds (Photograph, 04/07/1981), E.319-2013, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1260718/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1260718.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O1260718.webp"
+     },
+     {
+      "g": "nueva_cancion",
+      "text": "כרזה עם הסיסמה \"העם המאוחד לעולם לא יובס\", מתוך שיר מחאה צ׳יליאני מ־1970.",
+      "quote": "Poster titled after the 1970 song \"¡El pueblo unido, jamás será vencido!\" (The people united will never be defeated), a Chilean protest song composed by Sergio Ortega with lyrics by Quilapayún of the Nueva canción genre.",
+      "src": "V&A, The people united will never be defeated (Poster, c. 1980s), E.576-2022, © Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1714362/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1714362.webp",
+      "cap": ""
+     },
+     {
+      "g": "rave",
+      "text": "סיכות סמיילי. תרבות הרייב אימצה את הסמיילי כסמל לאופוריה של המוזיקה והמסיבות.",
+      "quote": "This was a subculture that adopted the image as symbolic of the euphoria associated with the dance music, clubs and parties and their associated drug Ecstasy.",
+      "src": "V&A, Badge (Badge, mid-1980s), T.50-2014",
+      "url": "https://collections.vam.ac.uk/item/O1285703/",
+      "ev": "est",
+      "o": "ext",
+      "img": "design/img/vis/O1285703.webp",
+      "cap": "",
+      "img_local": "design/img/vis/O1285703.webp"
+     }
+    ]
+   }
+  ],
+  "multi": {
+   "title": "כמה זהויות יחד",
+   "intro": "במקורות יש דוגמאות לאנשים שמשלבים סימנים מכמה עולמות באותו מראה. זה קרוב לשאלה של הפרויקט שלך, איך ריבוי נראה שלם.",
+   "ex": [
+    {
+     "g": "",
+     "text": "המעריצים של The Specials לבשו יחד פריטים של סקינהדס, רוד בויז ומודס. לפי ה־V&A, השילוב ערער על סטריאוטיפים של התת־תרבויות האלה.",
+     "quote": "The combination of these styles challenged stereotypes associated with these subcultures, which were often perceived as racially divided.",
+     "src": "V&A, Fans at The Northern Carnival Against Racism during The Specials' set, Potternewton Park, Leeds (Photograph, 04/07/1981), E.319-2013, © Victoria and Albert Museum, London",
+     "url": "https://collections.vam.ac.uk/item/O1260718/",
+     "ev": "est",
+     "o": "ext",
+     "img": "design/img/vis/O1260718.webp",
+     "cap": "",
+     "img_local": "design/img/vis/O1260718.webp"
+    },
+    {
+     "g": "hiphop",
+     "text": "מעריצי היפ־הופ שחורים בבריקסטון, 1987, שילבו בגדי ספורט ממותגים עם פריטים מהמורשת התרבותית שלהם.",
+     "quote": "Black followers of hip hop often combined branded sports clothing with items that reflected their cultural heritage.",
+     "src": "V&A, African Homeboy - Brixton (Photograph, 1987), E.110-2012",
+     "url": "https://collections.vam.ac.uk/item/O1243176/",
+     "ev": "est",
+     "o": "ext",
+     "img": "design/img/vis/O1243176.webp",
+     "cap": "",
+     "img_local": "design/img/vis/O1243176.webp"
+    },
+    {
+     "g": "hiphop",
+     "text": "אופנת הבי־בוי כללה נעליים ממותגות ובגדי ספורט רחבים, שהותאמו אישית כדי לשקף זהות של אדם אחד.",
+     "quote": "would be customised to reflect individual identity.",
+     "src": "V&A, Islam B-Boys - Brixton (Photograph, 1987), E.111-2012, © Victoria and Albert Museum, London",
+     "url": "https://collections.vam.ac.uk/item/O1243177/",
+     "ev": "est",
+     "o": "ext",
+     "img": "design/img/vis/O1243177.webp",
+     "cap": ""
+    }
+   ]
+  }
+ }
 }
